@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fastime 时钟与频率器件商城，提供晶振选型、规格书和采购入口。">
+  <title>Fastime | 时钟与频率器件商城</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="utility"><div class="wrap utility-inner"><span>FASTIME.COM.CN <i></i> 时钟与频率器件商城</span><a href="#support">采购与选型支持 <span aria-hidden="true">↗</span></a></div></div>
+  <header class="header">
+    <div class="wrap head-inner">
+      <a class="logo" href="#" aria-label="SIMACITY Fastime 首页"><img src="assets/simacity.png" alt="SIMACITY"><span></span><b>FASTIME<span>.</span></b></a>
+      <nav aria-label="主导航"><a class="active" href="#">首页</a><a href="#catalog">产品选型</a><a href="#brands">代理品牌</a><a href="#support">采购支持</a></nav>
+      <button class="cart-button" id="open-cart"><span data-icon="cart"></span> 采购清单 <b id="cart-count">0</b></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> TIMING &amp; FREQUENCY COMPONENTS</div>
+          <h1>时钟晶振<span>，</span><br>快速选型与采购<span>。</span></h1>
+          <p>面向工程师和采购团队的频率器件商城。<br>按参数找到合适的型号，查看规格书并发起采购。</p>
+          <form class="hero-search" id="hero-search">
+            <span data-icon="search"></span>
+            <input id="hero-query" aria-label="搜索型号、品牌或频率" placeholder="搜索型号、品牌或频率，如 SiT8008">
+            <button class="primary">搜 索</button>
+          </form>
+          <div class="hot">热门搜索 <button data-query="SiT8008">SiT8008</button><button data-query="32.768 kHz">32.768 kHz</button><button data-query="TCXO">TCXO</button></div>
+        </div>
+        <div class="hero-photo" role="img" aria-label="金属封装的贴片时钟晶振"></div>
+        <div class="hero-index" aria-hidden="true"><span></span> PRECISION TIMING</div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="brands" id="brands" aria-labelledby="brands-title">
+        <div class="brands-label"><h2 id="brands-title">代理品牌</h2><span>AUTHORIZED BRANDS</span></div>
+        <button class="brand-card sitime" data-brand="SiTime" aria-pressed="false"><strong>SiTime<span>.</span></strong><small>MEMS 振荡器</small><span class="brand-arrow" data-icon="arrow"></span></button>
+        <button class="brand-card microchip" data-brand="Microchip" aria-pressed="false"><strong><i></i>Microchip</strong><small>MEMS 与时钟器件</small><span class="brand-arrow" data-icon="arrow"></span></button>
+        <button class="brand-card taitien" data-brand="Taitien" aria-pressed="false"><strong>TAITIEN</strong><small>石英晶体与振荡器</small><span class="brand-arrow" data-icon="arrow"></span></button>
+      </section>
+      <section class="catalog" id="catalog" aria-labelledby="catalog-heading">
+        <div class="section-heading">
+          <div><div class="section-kicker"><span></span> PRODUCT SELECTOR</div><h2 id="catalog-heading">产品选型</h2><p>按器件类型、品牌和频率范围筛选，快速定位型号。</p></div>
+          <button class="outline" id="clear-filters"><span data-icon="reset"></span> 重置筛选</button>
+        </div>
+        <div class="catalog-grid">
+          <aside class="filters">
+            <div class="filter-title"><span data-icon="filter"></span> 参数筛选</div>
+            <fieldset><legend>器件类型</legend><div id="category-filters"></div></fieldset>
+            <fieldset><legend>品牌</legend><div id="brand-filters"></div></fieldset>
+            <fieldset><legend><label for="band">标称频率 / 频率范围</label></legend><select id="band"><option value="">全部频率</option><option value="low">低于 1 MHz</option><option value="medium">1–50 MHz</option><option value="high">高于 50 MHz</option></select></fieldset>
+          </aside>
+          <div class="results">
+            <div class="result-toolbar">
+              <p id="result-count" aria-live="polite"></p>
+              <label class="result-search"><span data-icon="search"></span><input id="catalog-query" aria-label="搜索产品目录" placeholder="在目录中搜索"></label>
+            </div>
+            <div class="table-scroll" tabindex="0" aria-label="产品目录横向滚动区">
+              <table><thead><tr><th scope="col">型号 / 品牌</th><th scope="col">器件类型</th><th scope="col">频率</th><th scope="col">规格资料</th><th scope="col">采购</th></tr></thead><tbody id="product-rows"></tbody></table>
+            </div>
+            <div id="empty-state" hidden><strong>没有符合条件的型号</strong><p>试试其他关键词或调整筛选条件。</p><button class="outline" id="empty-reset">清除筛选</button></div>
+            <div class="table-footer"><span><i></i> 首版示例目录 · 技术参数以原厂资料为准</span><div class="pager"><button id="prev-page" aria-label="上一页">‹</button><span id="page-number"></span><button id="next-page" aria-label="下一页">›</button></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="support" id="support">
+        <div><div class="section-kicker"><span></span> PROCUREMENT SUPPORT</div><h2>准备采购？</h2><p>按型号整理所需数量，导出采购清单，或前往淘宝查找商品。</p></div>
+        <button class="primary" id="support-cart"><span data-icon="cart"></span> 查看采购清单</button>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><strong>FASTIME<span>.</span></strong><span>fastime.com.cn</span><a href="#catalog">返回产品目录 ↑</a></div></footer>
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
+  <dialog id="cart-dialog" aria-labelledby="cart-title"><div id="cart-content"></div></dialog>
+  <div role="status" id="toast" class="toast" hidden></div>
+</body>
+</html>
