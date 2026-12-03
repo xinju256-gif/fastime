@@ -1,0 +1,1 @@
+protego==0.6.0 --hash=sha256:7210e6e06a8db839502baf1bfbcb810689a58e394d31408ef1ef9e4e3d79fc44
