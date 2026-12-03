@@ -1,0 +1,17 @@
+sit1630ac-h5-dcc-16384
+sit1630ac-h5-dcc-32768
+sit1630ac-s5-dcc-16384
+sit1630ac-s5-dcc-32768
+sit1630ad-h6-dcc-16384
+sit1630ad-h6-dcc-32768
+sit1630ad-s6-dcc-16384
+sit1630ad-s6-dcc-32768
+sit1630ae-h6-dcc-32768
+sit1630ae-h6-dcc-32768d
+sit1630ae-s6-dcc-16384
+sit1630ae-s6-dcc-32768
+sit1630ai-h4-dcc-16384
+sit1630ai-h4-dcc-32768
+sit1630ai-h4-dcc-32768-0
+sit1630ai-s4-dcc-16384
+sit1630ai-s4-dcc-32768

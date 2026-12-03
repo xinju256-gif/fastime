@@ -94,7 +94,7 @@ class Crawler:
                 self.robots[origin] = Protego.parse("")
         return self.robots[origin]
 
-    def fetch(self, url, *, check_robots=True):
+    def fetch(self, url, *, check_robots=True, binary=False, byte_limit=MAX_BYTES):
         for _ in range(6):
             if not self.permits_url(url):
                 raise ValueError("URL is outside the brand's official HTTPS hosts")
@@ -113,10 +113,12 @@ class Crawler:
             sleep(max(0, self.next_request - monotonic()))
             try:
                 with self.opener.open(Request(url, headers={"User-Agent": USER_AGENT}), timeout=15) as response:
-                    content = response.read(MAX_BYTES + 1)
-                    if len(content) > MAX_BYTES:
+                    content = response.read(byte_limit + 1)
+                    if len(content) > byte_limit:
                         raise ValueError("response exceeds the discovery size limit")
                     content_type = response.headers.get_content_type()
+                    if binary:
+                        return url, content_type, content
                     charset = response.headers.get_content_charset() or "utf-8"
                     return url, content_type, content.decode(charset, errors="replace")
             except HTTPError as error:

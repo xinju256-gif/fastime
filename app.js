@@ -1,35 +1,81 @@
 import { products } from "./catalog.js";
+import { indexedPartCount } from "./data/official-products.js";
 
-const symbols = {
-  cart: '<circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h3l2.3 12h12l2-8H6"/>',
-  search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/>',
-  arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
-  reset: '<path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/>',
-  filter: '<path d="M4 6h16M7 12h10m-7 6h4"/><circle cx="8" cy="6" r="1.5" fill="white"/><circle cx="15" cy="12" r="1.5" fill="white"/>',
-  document: '<path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/>',
-};
-
-function icon(name) {
-  return '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + symbols[name] + "</svg>";
-}
-
-document.querySelectorAll("[data-icon]").forEach(element => {
-  element.innerHTML = icon(element.dataset.icon);
-});
+import { icon } from "./site.js";
 
 const get = id => document.getElementById(id);
 const byModel = new Map(products.map(product => [product.model, product]));
+const byFamily = new Map(products.filter(product => product.orderableCount).map(product => [product.model.toLowerCase(), product]));
 const pageSize = 5;
 const cartStorageKey = "fastime-procurement-v1";
 const maxQuantity = 999999;
 let page = 1;
 let toastTimeout;
+let orderableResults = [];
+let orderableStatus = "";
+let searchVersion = 0;
+const partIndexes = new Map();
+
+function escapeHtml(value) {
+  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+  return String(value).replace(/[&<>"']/g, char => entities[char]);
+}
+
+function orderingCode(slug) {
+  if (!/^[a-z0-9-]{6,100}$/.test(slug)) return null;
+  const family = byFamily.get(slug.match(/^sit[a-z]*\d+/)?.[0]);
+  if (!family && !/^(?:cs\d|endr|sct\d)/.test(slug)) return null;
+  return {
+    model: slug.toUpperCase(),
+    brand: "SiTime",
+    type: family?.type ?? "时钟器件",
+    url: "https://www.sitime.com/parts/" + slug,
+    summary: family ? family.model + " 系列 · 原厂订购料号索引" : "SiTime 原厂订购料号索引",
+    level: "型号页",
+    datasheetUrl: family?.datasheetUrl,
+    orderable: true,
+  };
+}
+
+function productByModel(model) {
+  return byModel.get(model) ?? orderingCode(model.toLowerCase());
+}
+
+async function searchOrderable() {
+  const version = ++searchVersion;
+  orderableResults = [];
+  orderableStatus = "";
+  const query = get("catalog-query").value.trim().toLowerCase().replaceAll(".", "");
+  const input = query.replace(/\*$/, "");
+  const series = (query.endsWith("*") ? input.match(/^(sit[a-z]*\d+)$/) : input.match(/^(sit[a-z]*\d+)[a-z0-9-]+$/))?.[1];
+  const index = byFamily.has(series) ? series : /^(?:cs\d|endr|sct\d)[a-z0-9-]*$/.test(input) ? "other" : null;
+  if (!index) return;
+
+  orderableStatus = "正在查找原厂订购料号…";
+  renderCatalog();
+  try {
+    if (!partIndexes.has(index)) {
+      const response = await fetch("data/sitime-parts/" + index + ".txt");
+      if (!response.ok) throw new Error("ordering index unavailable");
+      partIndexes.set(index, (await response.text()).trim().split("\n"));
+    }
+    if (version !== searchVersion) return;
+    const codes = partIndexes.get(index);
+    const matches = codes.includes(input) ? [input] : codes.filter(slug => slug.startsWith(input));
+    orderableResults = matches.map(orderingCode).filter(Boolean);
+    orderableStatus = "";
+  } catch {
+    if (version !== searchVersion) return;
+    orderableStatus = "原厂料号索引暂时无法读取，请稍后重试。";
+  }
+  renderCatalog();
+}
 
 function readCart() {
   try {
     const saved = JSON.parse(localStorage.getItem(cartStorageKey));
     return new Map(Object.entries(saved ?? {}).filter(([model, quantity]) =>
-      byModel.has(model) && Number.isInteger(quantity) && quantity > 0 && quantity <= maxQuantity));
+      productByModel(model) && Number.isInteger(quantity) && quantity > 0 && quantity <= maxQuantity));
   } catch {
     return new Map();
   }
@@ -38,6 +84,7 @@ function readCart() {
 const cart = readCart();
 
 function frequency(product) {
+  if (product.orderable) return "见原厂型号页";
   if (product.low == null) return "待核对";
   if (product.low === product.high) {
     return product.low < 1 ? (product.low * 1000) + " kHz" : product.low + " MHz";
@@ -47,8 +94,8 @@ function frequency(product) {
 
 function datasheetLink(product) {
   const target = product.datasheetUrl ?? product.url;
-  const label = product.datasheetUrl ? "规格书" : product.level === "型号页" ? "原厂资料" : product.level;
-  return `<a class="doc" href="${target}" target="_blank" rel="noopener noreferrer">${icon("document")} ${label} ↗</a>`;
+  const label = product.datasheetUrl ? "原厂规格书" : product.level === "型号页" ? "原厂资料" : product.level;
+  return `<a class="doc" href="${escapeHtml(target)}" target="_blank" rel="noopener noreferrer">${icon("document")} ${escapeHtml(label)} ↗</a>`;
 }
 
 function matchesFrequency(product, band) {
@@ -75,28 +122,30 @@ function selectedFilters(id) {
 }
 
 function renderCatalog() {
-  const search = get("catalog-query").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const search = get("catalog-query").value.trim().toLowerCase().replace(/\*$/, "").split(/\s+/).filter(Boolean);
   const types = selectedFilters("category-filters");
   const brands = selectedFilters("brand-filters");
-  const filtered = products.filter(product => {
+  const filtered = [...products, ...orderableResults].filter(product => {
     const haystack = [product.model, product.brand, product.type, frequency(product), product.summary].join(" ").toLowerCase();
-    return search.every(word => haystack.includes(word)) &&
+    const matchesSearch = search.every(word => product.orderable ? haystack.includes(word.replaceAll(".", "")) : haystack.includes(word));
+    return matchesSearch &&
       (!types.size || types.has(product.type)) &&
       (!brands.size || brands.has(product.brand)) &&
-      matchesFrequency(product, get("band").value);
+      matchesFrequency(product, get("band").value) &&
+      (!get("only-datasheets").checked || product.datasheetUrl);
   });
   const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
   page = Math.min(page, pages);
-  get("result-count").innerHTML = '共 <strong>' + filtered.length + "</strong> 个型号";
+  get("result-count").innerHTML = orderableStatus ? escapeHtml(orderableStatus) : '共 <strong>' + filtered.length + "</strong> 个型号";
   get("product-rows").innerHTML = filtered.slice((page - 1) * pageSize, page * pageSize).map(product => `
     <tr>
-      <td><button class="model" data-detail="${product.model}">${product.model}</button><span class="maker">${product.brand}</span></td>
+      <td><button class="model" data-detail="${product.model}">${product.model}</button><span class="maker">${product.brand}${product.orderableCount ? " · " + product.orderableCount.toLocaleString("zh-CN") + " 条原厂料号" : ""}</span></td>
       <td><span class="tag" data-type="${product.type}">${product.type}</span></td>
       <td class="frequency">${frequency(product)}</td>
       <td>${datasheetLink(product)}</td>
       <td><div class="row-actions"><button class="add" data-add="${product.model}" aria-label="加入清单 ${product.model}">＋ 加入清单</button><a class="doc" href="${taobao(product)}" target="_blank" rel="noopener noreferrer" aria-label="在淘宝查找 ${product.model}">淘宝 ↗</a></div></td>
     </tr>`).join("");
-  get("empty-state").hidden = filtered.length > 0;
+  get("empty-state").hidden = filtered.length > 0 || Boolean(orderableStatus);
   get("page-number").textContent = page + " / " + pages;
   get("prev-page").disabled = page <= 1;
   get("next-page").disabled = page >= pages;
@@ -107,6 +156,7 @@ function renderCatalog() {
 
 function refreshCatalog() {
   page = 1;
+  searchOrderable();
   renderCatalog();
 }
 
@@ -162,14 +212,14 @@ const closeButton = '<button class="close" data-close aria-label="关闭">×</bu
 function showDetail(product) {
   get("detail-content").innerHTML = `
     <div class="dialog-head"><div><h2 id="detail-title">${product.model}</h2><p>${product.brand} · ${product.type}</p></div>${closeButton}</div>
-    <div class="dialog-body"><p>${product.summary}</p><dl><dt>型号系列</dt><dd>${product.model}</dd><dt>频率</dt><dd>${frequency(product)}</dd><dt>规格资料</dt><dd>${datasheetLink(product)}</dd></dl><p>订购前请按具体后缀核对所需频率、封装、电压及原厂规格书版本。</p></div>
-    <div class="dialog-actions"><button class="primary" data-add="${product.model}">加入采购清单</button><a class="outline" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">${product.taobaoUrl ? "淘宝商品" : "淘宝搜索"} ↗</a></div>`;
+    <div class="dialog-body"><p>${escapeHtml(product.summary)}</p><dl><dt>产品型号</dt><dd>${product.model}</dd><dt>频率</dt><dd>${frequency(product)}</dd><dt>规格资料</dt><dd>${datasheetLink(product)}</dd>${product.orderable && product.datasheetUrl ? `<dt>原厂订购页</dt><dd><a class="doc" href="${escapeHtml(product.url)}" target="_blank" rel="noopener noreferrer">查看订购规格 ↗</a></dd>` : ""}</dl><p>订购前请按具体后缀核对所需频率、封装、电压及原厂规格书版本。</p></div>
+    <div class="dialog-actions"><button class="primary" data-add="${product.model}">加入采购清单</button><a class="outline" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">${product.taobaoUrl ? "淘宝商品" : "淘宝搜索"} ↗</a>${product.orderableCount ? `<button class="outline" data-browse-parts="${product.model}">查看订购料号</button>` : ""}</div>`;
   get("detail-dialog").showModal();
 }
 
 function renderCart() {
   const items = [...cart].map(([model, quantity]) => {
-    const product = byModel.get(model);
+    const product = productByModel(model);
     return `<li><div><strong>${model}</strong><span class="maker">${product.brand}</span></div>
       <label>数量<input data-quantity="${model}" aria-label="${model} 数量" type="number" min="1" max="${maxQuantity}" step="1" value="${quantity}" required></label>
       <a class="doc" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">淘宝 ↗</a>
@@ -188,7 +238,10 @@ function openCart() {
 }
 
 function exportCart() {
-  const rows = [...cart].map(([model, quantity]) => [model, byModel.get(model).brand, quantity, taobao(byModel.get(model))].join(","));
+  const rows = [...cart].map(([model, quantity]) => {
+    const product = productByModel(model);
+    return [model, product.brand, quantity, taobao(product)].join(",");
+  });
   const file = new Blob(["\uFEFF型号,品牌,数量,淘宝搜索\r\n" + rows.join("\r\n")], { type: "text/csv;charset=utf-8" });
   const url = URL.createObjectURL(file);
   const link = document.createElement("a");
@@ -201,10 +254,14 @@ function exportCart() {
 document.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
-  const { add, detail, query, brand, remove, close } = button.dataset;
+  const { add, detail, query, brand, remove, close, browseParts } = button.dataset;
   if (add) addToCart(add);
-  if (detail) showDetail(byModel.get(detail));
+  if (detail) showDetail(productByModel(detail));
   if (query) applySearch(query);
+  if (browseParts) {
+    get("detail-dialog").close();
+    applySearch(browseParts + "*");
+  }
   if (brand) {
     resetFilters();
     get("brand-filters").querySelector('input[value="' + brand + '"]').checked = true;
@@ -238,13 +295,29 @@ get("hero-search").addEventListener("submit", event => {
 });
 get("catalog-query").addEventListener("input", refreshCatalog);
 get("band").addEventListener("change", refreshCatalog);
+get("only-datasheets").addEventListener("change", refreshCatalog);
+get("datasheet-catalog").addEventListener("click", () => {
+  resetFilters();
+  get("only-datasheets").checked = true;
+  refreshCatalog();
+});
 get("clear-filters").addEventListener("click", resetFilters);
 get("empty-reset").addEventListener("click", resetFilters);
 get("prev-page").addEventListener("click", () => { page--; renderCatalog(); });
 get("next-page").addEventListener("click", () => { page++; renderCatalog(); });
 get("open-cart").addEventListener("click", openCart);
 get("support-cart").addEventListener("click", openCart);
+get("quick-cart").addEventListener("click", openCart);
+function openLinkedCart() {
+  if (location.hash === "#purchase-list" && !get("cart-dialog").open) openCart();
+}
+window.addEventListener("hashchange", openLinkedCart);
+get("cart-dialog").addEventListener("close", () => {
+  if (location.hash === "#purchase-list") history.replaceState(null, "", "#catalog");
+});
 mountFilters("category-filters", "type");
 mountFilters("brand-filters", "brand");
+get("indexed-parts").textContent = "SiTime 原厂索引 " + indexedPartCount.toLocaleString("zh-CN") + " 条订购料号";
 saveCart();
 renderCatalog();
+openLinkedCart();

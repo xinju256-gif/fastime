@@ -1,6 +1,6 @@
 # Fastime 时钟与频率器件商城
 
-Fastime 的静态商城首版。目录位于 `catalog.js`，采购清单保存在用户的浏览器中。每个系列可以配置 `datasheetUrl` 和 `taobaoUrl`，分别指向核对过的原厂规格书和店铺商品。
+Fastime 的静态商城。精选目录位于 `catalog.js`，原厂导入目录位于 `data/`，采购清单保存在用户的浏览器中。每个系列可以配置 `datasheetUrl` 和 `taobaoUrl`，分别指向原厂规格书和店铺商品。首页和联系我们共用页脚及右侧快捷栏，公司联系方式集中在 `site.js`。
 
 ## 本地运行
 
@@ -20,6 +20,22 @@ mkdir -p .fastime-import
 用 `--brand sitime`、`--brand microchip` 或 `--brand taitien` 单独采集。可重复指定 `--seed` 来选用已经确认的同品牌原厂目录入口。报告包含访问错误及剩余队列，适合定位权限问题和继续分批采集。任一目标品牌没有读取到 HTML 页面时，脚本返回非零状态并保留本次诊断输出。将报告中确认属于对应型号的 PDF 链接和核对过的型号参数录入 `catalog.js`。
 
 云环境需要允许访问 `sitime.com`、`www.sitime.com`、`microchip.com`、`www.microchip.com`、`ww1.microchip.com`、`taitien.com` 和 `www.taitien.com`。
+
+## 更新商城原厂目录
+
+先安装上节的 Python 依赖。以下命令逐品牌下载原厂站点地图，核对公开型号页并归档允许批量读取的 PDF。已有成功记录会被复用。Microchip 的资料下载域名限制通用爬虫，商城会保留原厂型号页和公开标注的规格书链接。
+
+```sh
+for brand in sitime microchip taitien; do
+  .venv/bin/python scripts/import_products.py "$brand" --phase index
+  .venv/bin/python scripts/import_products.py "$brand" --phase pages
+  .venv/bin/python scripts/import_products.py "$brand" --phase pdfs
+done
+.venv/bin/python scripts/import_products.py sitime --phase legacy
+.venv/bin/python scripts/publish_catalog.py
+```
+
+公开商城读取 `data/official-products.js`。SiTime 的完整订购料号按系列索引，在搜索完整料号或订购前缀时按需加载。原厂索引覆盖其公开发布的记录，可编程系列的所有定制组合以原厂配置工具为准。下载的规格书及其 SHA-256 清单位于 `.fastime-import/documents/`。
 
 ## 部署到 fastime.com.cn
 

@@ -1,0 +1,10 @@
+sit1881ae-l3-d08-ww0-32768
+sit1881ae-l3-d09-xx0-32768
+sit1881ae-l3-d10-xx0-32768
+sit1881ae-l3-dcc-ww0-32768
+sit1881ae-l3-dcc-xx0-32768
+sit1881ae-l4-d06-ww0-32768
+sit1881ae-l4-d07-ww0-32768
+sit1881ae-l4-d10-xx0-32768
+sit1881ae-l4-dcc-ww0-32768
+sit1881ae-l4-dcc-xx0-32768

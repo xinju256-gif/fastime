@@ -6,17 +6,11 @@
   <meta name="description" content="Fastime 时钟与频率器件商城，提供晶振选型、规格书和采购入口。">
   <title>Fastime | 时钟与频率器件商城</title>
   <link rel="stylesheet" href="styles.css">
+  <script type="module" src="site.js"></script>
   <script type="module" src="app.js"></script>
 </head>
-<body>
-  <div class="utility"><div class="wrap utility-inner"><span>FASTIME.COM.CN <i></i> 时钟与频率器件商城</span><a href="#support">采购与选型支持 <span aria-hidden="true">↗</span></a></div></div>
-  <header class="header">
-    <div class="wrap head-inner">
-      <a class="logo" href="#" aria-label="SIMACITY Fastime 首页"><img src="assets/simacity.png" alt="SIMACITY"><span></span><b>FASTIME<span>.</span></b></a>
-      <nav aria-label="主导航"><a class="active" href="#">首页</a><a href="#catalog">产品选型</a><a href="#brands">代理品牌</a><a href="#support">采购支持</a></nav>
-      <button class="cart-button" id="open-cart"><span data-icon="cart"></span> 采购清单 <b id="cart-count">0</b></button>
-    </div>
-  </header>
+<body id="top">
+  <div data-site-header></div>
   <main>
     <section class="hero">
       <div class="wrap hero-inner">
@@ -45,7 +39,7 @@
       </section>
       <section class="catalog" id="catalog" aria-labelledby="catalog-heading">
         <div class="section-heading">
-          <div><div class="section-kicker"><span></span> PRODUCT SELECTOR</div><h2 id="catalog-heading">产品选型</h2><p>按器件类型、品牌和频率范围筛选，快速定位型号。</p></div>
+          <div><div class="section-kicker"><span></span> PRODUCT SELECTOR</div><h2 id="catalog-heading">产品选型</h2><p>按器件类型、品牌和频率筛选，或直接搜索 SiTime 完整订购料号。</p><p id="indexed-parts"></p></div>
           <button class="outline" id="clear-filters"><span data-icon="reset"></span> 重置筛选</button>
         </div>
         <div class="catalog-grid">
@@ -54,6 +48,7 @@
             <fieldset><legend>器件类型</legend><div id="category-filters"></div></fieldset>
             <fieldset><legend>品牌</legend><div id="brand-filters"></div></fieldset>
             <fieldset><legend><label for="band">标称频率 / 频率范围</label></legend><select id="band"><option value="">全部频率</option><option value="low">低于 1 MHz</option><option value="medium">1–50 MHz</option><option value="high">高于 50 MHz</option></select></fieldset>
+            <label class="filter-option docs-filter"><input id="only-datasheets" type="checkbox">仅显示有规格书的型号</label>
           </aside>
           <div class="results">
             <div class="result-toolbar">
@@ -64,8 +59,16 @@
               <table><thead><tr><th scope="col">型号 / 品牌</th><th scope="col">器件类型</th><th scope="col">频率</th><th scope="col">规格资料</th><th scope="col">采购</th></tr></thead><tbody id="product-rows"></tbody></table>
             </div>
             <div id="empty-state" hidden><strong>没有符合条件的型号</strong><p>试试其他关键词或调整筛选条件。</p><button class="outline" id="empty-reset">清除筛选</button></div>
-            <div class="table-footer"><span><i></i> 首版示例目录 · 技术参数以原厂资料为准</span><div class="pager"><button id="prev-page" aria-label="上一页">‹</button><span id="page-number"></span><button id="next-page" aria-label="下一页">›</button></div></div>
+            <div class="table-footer"><span><i></i> 技术参数和订购后缀以原厂资料为准</span><div class="pager"><button id="prev-page" aria-label="上一页">‹</button><span id="page-number"></span><button id="next-page" aria-label="下一页">›</button></div></div>
           </div>
+        </div>
+      </section>
+      <section class="resources" id="resources" aria-labelledby="resources-title">
+        <div class="section-kicker"><span></span> TECHNICAL RESOURCES</div><h2 id="resources-title">选型与技术资料</h2>
+        <div class="resource-grid">
+          <a href="#catalog"><strong>参数选型</strong><span>按器件类型、频率和品牌筛选型号</span><span aria-hidden="true">↗</span></a>
+          <a href="#catalog" id="datasheet-catalog"><strong>原厂规格书</strong><span>查看已核对型号的原厂 PDF</span><span aria-hidden="true">↗</span></a>
+          <a href="contact.html"><strong>采购与选型咨询</strong><span>联系芯聚，沟通替代选型和项目需求</span><span aria-hidden="true">↗</span></a>
         </div>
       </section>
       <section class="support" id="support">
@@ -74,7 +77,7 @@
       </section>
     </div>
   </main>
-  <footer><div class="wrap footer-inner"><strong>FASTIME<span>.</span></strong><span>fastime.com.cn</span><a href="#catalog">返回产品目录 ↑</a></div></footer>
+  <div data-site-footer></div>
   <dialog id="detail-dialog" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
   <dialog id="cart-dialog" aria-labelledby="cart-title"><div id="cart-content"></div></dialog>
   <div role="status" id="toast" class="toast" hidden></div>
