@@ -25,7 +25,8 @@ const contact = {
   email: "sales@simacity.com.cn",
 };
 const isContactPage = document.body.dataset.page === "contact";
-const home = isContactPage ? "index.html" : "";
+const isInterior = Boolean(document.body.dataset.page);
+const home = isInterior ? "index.html" : "";
 
 function qrCodes() {
   return `<div class="qr-grid">
@@ -43,12 +44,17 @@ function contactMethods() {
 }
 
 document.querySelector("[data-site-header]").innerHTML = `
-  <div class="utility"><div class="wrap utility-inner"><span>FASTIME.COM.CN <i></i> 时钟与频率器件商城</span><a href="tel:${contact.tel}">${icon("phone")} ${contact.phone}</a></div></div>
+  <div class="utility"><div class="wrap utility-inner"><span>FASTIME.COM.CN <i></i> 一站式时钟选型采购平台</span><a href="tel:${contact.tel}">${icon("phone")} ${contact.phone}</a></div></div>
   <header class="header">
     <div class="wrap head-inner">
       <a class="logo" href="${home}#top" aria-label="SIMACITY Fastime 首页"><img src="assets/simacity.png" alt="SIMACITY"><span></span><b>FASTIME<span>.</span></b></a>
-      <nav aria-label="主导航"><a ${isContactPage ? "" : 'class="active"'} href="${home}#top">首页</a><a href="${home}#catalog">产品选型</a><a href="${home}#brands">代理品牌</a><a href="${home}#resources">技术资料</a><a ${isContactPage ? 'class="active" aria-current="page"' : ""} href="contact.html">联系我们</a></nav>
-      ${isContactPage ? '<a class="cart-button" href="index.html#purchase-list">' + icon("cart") + ' 采购清单</a>' : '<button class="cart-button" id="open-cart">' + icon("cart") + ' 采购清单 <b id="cart-count">0</b></button>'}
+      <nav aria-label="主导航">${[
+        ["首页", home + "#top", !isInterior],
+        ...Object.entries({ products:"产品中心", solutions:"应用方案", technical:"技术资源", service:"采购服务" }).map(([key,title]) =>
+          [title, "guide.html?section=" + key, document.body.dataset.page === "guide" && (new URLSearchParams(location.search).get("section") || "products") === key]),
+        ["联系我们","contact.html",isContactPage]
+      ].map(([title,link,active]) => `<a ${active ? 'class="active" aria-current="page"' : ""} href="${link}">${title}</a>`).join("")}</nav>
+      ${isInterior ? '<a class="cart-button" href="index.html#purchase-list">' + icon("cart") + ' 采购清单</a>' : '<button class="cart-button" id="open-cart">' + icon("cart") + ' 采购清单 <b id="cart-count">0</b></button>'}
     </div>
   </header>`;
 
@@ -62,11 +68,11 @@ document.querySelector("[data-site-footer]").innerHTML = `
       </div>
       <nav class="footer-links" aria-label="选型与采购">
         <h2>选型与采购</h2>
-        <a href="${home}#catalog">产品选型</a><a href="${home}#brands">代理品牌</a><a href="${home}#purchase-list">采购清单</a>
+        <a href="${home}#catalog">产品选型</a><a href="${home}#brands">厂商索引</a><a href="${home}#purchase-list">采购清单</a>
       </nav>
       <nav class="footer-links" aria-label="技术与服务">
         <h2>技术与服务</h2>
-        <a href="${home}#resources">技术资料</a><a href="contact.html">联系我们</a>
+        <a href="guide.html?section=solutions">应用方案</a><a href="guide.html?section=technical&topic=pdf">原厂规格书</a><a href="guide.html?section=service&topic=sample">样品申请</a><a href="guide.html?section=service&topic=invoice">开票与交付</a><a href="contact.html">联系我们</a>
       </nav>
       <div class="footer-qr"><h2>微信联系</h2>${qrCodes()}</div>
     </div>
@@ -74,7 +80,7 @@ document.querySelector("[data-site-footer]").innerHTML = `
   </footer>
   <aside class="quick-actions" aria-label="快捷操作">
     <button type="button" id="open-contact">${icon("chat")}<span>微信客服</span></button>
-    ${isContactPage ? '<a href="index.html#purchase-list">' + icon("cart") + '<span>采购清单</span></a>' : '<button type="button" id="quick-cart">' + icon("cart") + '<span>采购清单</span></button>'}
+    ${isInterior ? '<a href="index.html#purchase-list">' + icon("cart") + '<span>采购清单</span></a>' : '<button type="button" id="quick-cart">' + icon("cart") + '<span>采购清单</span></button>'}
     <a href="#top">${icon("top")}<span>返回顶部</span></a>
   </aside>
   <dialog id="contact-dialog" aria-labelledby="quick-contact-title">

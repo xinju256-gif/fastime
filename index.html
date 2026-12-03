@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fastime 时钟与频率器件商城，提供晶振选型、规格书和采购入口。">
-  <title>Fastime | 时钟与频率器件商城</title>
+  <meta name="description" content="Fastime 一站式时钟选型采购平台，提供晶振选型、规格书和采购入口。">
+  <title>Fastime | 一站式时钟选型采购平台</title>
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="site.js"></script>
   <script type="module" src="app.js"></script>
@@ -15,9 +15,8 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <div class="eyebrow"><span></span> TIMING &amp; FREQUENCY COMPONENTS</div>
-          <h1>时钟晶振<span>，</span><br>快速选型与采购<span>。</span></h1>
-          <p>面向工程师和采购团队的频率器件商城。<br>按参数找到合适的型号，查看规格书并发起采购。</p>
+          <h1 class="slogan">晶振，<br>FASTIME.<br><span>就是快！</span></h1>
+          <p class="slogan-subtitle">快速选型 · 快速响应 · 快速供应</p>
           <form class="hero-search" id="hero-search">
             <span data-icon="search"></span>
             <input id="hero-query" aria-label="搜索型号、品牌或频率" placeholder="搜索型号、品牌或频率，如 SiT8008">
@@ -31,8 +30,14 @@
     </section>
 
     <div class="wrap">
+      <nav class="home-paths" aria-label="商城服务">
+        <a href="guide.html?section=products"><strong>产品分类</strong><span>晶体、振荡器与时钟芯片</span></a>
+        <a href="guide.html?section=solutions"><strong>应用方案</strong><span>从系统需求出发选型</span></a>
+        <a href="guide.html?section=technical&topic=pdf"><strong>规格书中心</strong><span>按型号检索原厂 PDF</span></a>
+        <a href="guide.html?section=service&topic=sample"><strong>样品申请</strong><span>填写型号、数量和验证需求</span></a>
+      </nav>
       <section class="brands" id="brands" aria-labelledby="brands-title">
-        <div class="brands-label"><h2 id="brands-title">代理品牌</h2><span>AUTHORIZED BRANDS</span></div>
+        <div class="brands-label"><h2 id="brands-title">按厂商选型</h2></div>
         <button class="brand-card sitime" data-brand="SiTime" aria-pressed="false"><strong>SiTime<span>.</span></strong><small>MEMS 振荡器</small><span class="brand-arrow" data-icon="arrow"></span></button>
         <button class="brand-card microchip" data-brand="Microchip" aria-pressed="false"><strong><i></i>Microchip</strong><small>MEMS 与时钟器件</small><span class="brand-arrow" data-icon="arrow"></span></button>
         <button class="brand-card taitien" data-brand="Taitien" aria-pressed="false"><strong>TAITIEN</strong><small>石英晶体与振荡器</small><span class="brand-arrow" data-icon="arrow"></span></button>

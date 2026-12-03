@@ -213,7 +213,7 @@ function showDetail(product) {
   get("detail-content").innerHTML = `
     <div class="dialog-head"><div><h2 id="detail-title">${product.model}</h2><p>${product.brand} · ${product.type}</p></div>${closeButton}</div>
     <div class="dialog-body"><p>${escapeHtml(product.summary)}</p><dl><dt>产品型号</dt><dd>${product.model}</dd><dt>频率</dt><dd>${frequency(product)}</dd><dt>规格资料</dt><dd>${datasheetLink(product)}</dd>${product.orderable && product.datasheetUrl ? `<dt>原厂订购页</dt><dd><a class="doc" href="${escapeHtml(product.url)}" target="_blank" rel="noopener noreferrer">查看订购规格 ↗</a></dd>` : ""}</dl><p>订购前请按具体后缀核对所需频率、封装、电压及原厂规格书版本。</p></div>
-    <div class="dialog-actions"><button class="primary" data-add="${product.model}">加入采购清单</button><a class="outline" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">${product.taobaoUrl ? "淘宝商品" : "淘宝搜索"} ↗</a>${product.orderableCount ? `<button class="outline" data-browse-parts="${product.model}">查看订购料号</button>` : ""}</div>`;
+    <div class="dialog-actions">${product.orderable ? "" : `<a class="outline" href="guide.html?section=products&amp;sku=${encodeURIComponent(product.model)}">型号详情页</a>`}<a class="outline" href="guide.html?section=service&amp;topic=sample&amp;model=${encodeURIComponent(product.model)}">申请样品</a><button class="primary" data-add="${product.model}">加入采购清单</button><a class="outline" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">${product.taobaoUrl ? "淘宝商品" : "淘宝搜索"} ↗</a>${product.orderableCount ? `<button class="outline" data-browse-parts="${product.model}">查看订购料号</button>` : ""}</div>`;
   get("detail-dialog").showModal();
 }
 
@@ -318,6 +318,13 @@ get("cart-dialog").addEventListener("close", () => {
 mountFilters("category-filters", "type");
 mountFilters("brand-filters", "brand");
 get("indexed-parts").textContent = "SiTime 原厂索引 " + indexedPartCount.toLocaleString("zh-CN") + " 条订购料号";
+const initial = new URLSearchParams(location.search);
+for (const [parameter, container] of [["type","category-filters"], ["brand","brand-filters"]]) {
+  const values = initial.getAll(parameter);
+  for (const option of get(container).querySelectorAll("input")) option.checked = values.includes(option.value);
+}
+get("catalog-query").value = initial.get("q") || "";
+get("only-datasheets").checked = initial.get("pdf") === "1";
 saveCart();
-renderCatalog();
+refreshCatalog();
 openLinkedCart();
