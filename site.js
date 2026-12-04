@@ -68,11 +68,11 @@ document.querySelector("[data-site-footer]").innerHTML = `
       </div>
       <nav class="footer-links" aria-label="选型与采购">
         <h2>选型与采购</h2>
-        <a href="${home}#catalog">产品选型</a><a href="${home}#brands">厂商索引</a><a href="${home}#purchase-list">采购清单</a>
+        <a href="guide.html?view=directory">全站栏目索引</a><a href="${home}#catalog">产品选型</a><a href="${home}#brands">厂商索引</a><a href="${home}#purchase-list">采购清单</a><a href="guide.html?section=service&topic=orders">订单与售后查询</a>
       </nav>
       <nav class="footer-links" aria-label="技术与服务">
         <h2>技术与服务</h2>
-        <a href="guide.html?section=solutions">应用方案</a><a href="guide.html?section=technical&topic=pdf">原厂规格书</a><a href="guide.html?section=service&topic=sample">样品申请</a><a href="guide.html?section=service&topic=invoice">开票与交付</a><a href="contact.html">联系我们</a>
+        <a href="guide.html?section=service&topic=programming">可编程晶振烧录</a><a href="guide.html?section=solutions">应用方案</a><a href="guide.html?section=technical&topic=pdf">原厂规格书</a><a href="guide.html?section=service&topic=sample">样品申请</a><a href="guide.html?section=service&topic=invoice">开票与交付</a><a href="contact.html">联系我们</a>
       </nav>
       <div class="footer-qr"><h2>微信联系</h2>${qrCodes()}</div>
     </div>

@@ -32,27 +32,35 @@ const selectedProduct = sectionKey === "products" ? products.find(p => p.model =
 function productUrl(model) {
   return topicUrl("products") + "&sku=" + encodeURIComponent(model);
 }
-const title = selectedProduct?.model || topic?.title || section.name;
+const isDirectory = params.get("view") === "directory";
+const title = isDirectory ? "全站栏目索引" : selectedProduct?.model || topic?.title || section.name;
 document.title = title + " | Fastime 一站式时钟选型采购平台";
 document.getElementById("guide-title").textContent = title;
-document.getElementById("guide-intro").textContent = selectedProduct?.summary || (topic || section).intro;
+document.getElementById("guide-intro").textContent = isDirectory ? "按栏目名称、应用或型号系列查找页面。" : selectedProduct?.summary || (topic || section).intro;
 const crumbs = document.getElementById("breadcrumbs");
 crumbs.append(link("首页","index.html")," / ",link(section.name,topicUrl(sectionKey)));
+const parent = section.topics.find(item => item.id === topic?.parent);
+if (parent) crumbs.append(" / ", link(parent.title,topicUrl(sectionKey,parent.id)));
 if (selectedProduct || topic) crumbs.append(" / ", title);
 const side = document.getElementById("topic-links");
 side.append(link(section.name,topicUrl(sectionKey),"side-title"));
-for (const entry of section.topics) {
+const roots = section.topics.filter(item => !item.parent);
+const children = topic ? section.topics.filter(item => item.parent === topic.id) : [];
+const siblings = parent ? section.topics.filter(item => item.parent === parent.id) : roots;
+for (const entry of siblings) {
   const item = link(entry.title,topicUrl(sectionKey,entry.id));
   if (entry === topic) item.setAttribute("aria-current","page");
   side.append(item);
 }
 
-function overview() {
+function overview(entries = roots) {
   const grid = el("div","","topic-grid");
-  for (const entry of section.topics) {
+  for (const entry of entries) {
     const card = link("",topicUrl(sectionKey,entry.id),"topic-card");
     card.append(el("h2",entry.title),el("p",entry.intro));
-    if (sectionKey === "products") {
+    if (entry.models) {
+      card.append(el("small","查看系列与规格书 →"));
+    } else if (sectionKey === "products" && entry.types) {
       const count = products.filter(p => entry.types.includes(p.type)).length;
       card.append(el("small",count + " 个型号 / 系列 →"));
     } else card.append(el("small","查看详情 →"));
@@ -104,7 +112,10 @@ function datasheets() {
 function inquiryForm() {
   const subject = topic.title;
   const form = el("form","","inquiry-form");
-  const fields = [
+  const fields = topic.id === "programming" ? [
+    ["model","目标系列或封装（待选可填「待选」）","text"], ["qty","烧录数量","number"],
+    ["frequency","目标输出频率及单位","text"], ["details","供电、输出格式、温区及验证要求","textarea"]
+  ] : [
     ["model","完整料号或系列","text"], ["qty","需求数量","number"], ["details","应用、频率或交期要求","textarea"]
   ];
   for (const [name,caption,type] of fields) {
@@ -125,7 +136,7 @@ function inquiryForm() {
   form.addEventListener("submit",event=>{
     event.preventDefault();
     const data = new FormData(form);
-    const body = subject + "\n型号：" + data.get("model") + "\n数量：" + data.get("qty") + "\n需求：" + (data.get("details") || "待沟通");
+    const body = [subject, ...fields.map(([name,caption]) => caption + "：" + (data.get(name) || "待沟通"))].join("\n");
     const message = el("pre",body);
     const address = "sales@simacity.com.cn";
     const send = link("打开邮箱发送给芯聚","mailto:" + address + "?subject=" + encodeURIComponent(subject+" · "+data.get("model")) + "&body=" + encodeURIComponent(body),"outline");
@@ -135,6 +146,28 @@ function inquiryForm() {
 }
 
 function article() {
+  if (children.length) overview(children);
+  if (topic.models) {
+    const panel = el("section","","article-box");
+    panel.append(el("h2","系列与原厂资料"));
+    for (const model of topic.models) {
+      const product = products.find(p => p.model.toUpperCase() === model.toUpperCase());
+      const row = el("div","","doc-row");
+      if (product) {
+        row.append(link(product.model,productUrl(product.model)),el("span",product.brand + " · " + product.type));
+        if (product.datasheetUrl) row.append(link("原厂规格书 ↗",product.datasheetUrl,"doc"));
+      } else {
+        row.append(el("strong",model),link("向芯聚核对资料",topicUrl("service","quote") + "&model=" + encodeURIComponent(model)));
+      }
+      panel.append(row);
+    }
+    content.append(panel);
+  }
+  if (topic.actions) {
+    const actions = el("div","","guide-chips");
+    for (const [label,url] of topic.actions) actions.append(link(label,url,"outline"));
+    content.append(actions);
+  }
   if (topic.checks) {
     const box = el("section","","article-box");
     box.append(el("h2",sectionKey === "service" ? "办理要点" : "选型要点"));
@@ -158,11 +191,11 @@ function article() {
     content.append(box);
   }
   if (topic.id === "pdf") return datasheets();
-  if (["sample","quote","replace"].includes(topic.id)) inquiryForm();
+  if (["sample","quote","replace","programming"].includes(topic.id)) inquiryForm();
   const actions = el("div","","guide-chips");
   if (sectionKey === "technical") actions.append(link("检索原厂规格书",topicUrl("technical","pdf"),"outline"));
   if (sectionKey === "service") actions.append(link("打开采购清单","index.html#purchase-list","outline"));
-  actions.append(link("联系芯聚","contact.html","outline"));
+  if (!topic.actions?.some(([,url]) => url === "contact.html")) actions.append(link("联系芯聚","contact.html","outline"));
   content.append(actions);
 }
 function productPage(p) {
@@ -194,6 +227,54 @@ function productPage(p) {
   buying.append(actions);
   content.append(overview,resources,buying);
 }
-if (selectedProduct) productPage(selectedProduct);
+function directory() {
+  crumbs.replaceChildren(link("首页","index.html"), " / ", title);
+  const input = el("input");
+  input.type = "search";
+  input.placeholder = "例如：光模块、SiT8008、烧录、交付";
+  input.setAttribute("aria-label","检索栏目");
+  const controls = el("div","","doc-controls");
+  controls.append(input);
+  const result = el("div","","directory");
+  const total = el("p","","doc-count");
+  total.setAttribute("aria-live","polite");
+  content.append(controls,total,result);
+  side.replaceChildren();
+  function renderDirectory() {
+    const term = input.value.trim().toLowerCase();
+    result.replaceChildren();
+    side.replaceChildren(link("全站栏目索引","guide.html?view=directory","side-title"));
+    let count = 0;
+    for (const [key,category] of Object.entries(sections)) {
+      const group = el("section","","article-box");
+      group.id = "directory-" + key;
+      group.append(el("h2",category.name));
+      let visible = false;
+      for (const entry of category.topics.filter(row => !row.parent)) {
+        const children = category.topics.filter(row => row.parent === entry.id);
+        const matches = row => [category.name,row.title,row.intro,...(row.models || [])].join(" ").toLowerCase().includes(term);
+        const parentMatches = matches(entry);
+        const hits = parentMatches ? children : children.filter(matches);
+        if (!parentMatches && !hits.length) continue;
+        visible = true;
+        group.append(link(entry.title,topicUrl(key,entry.id),"directory-group"));
+        const links = el("div","","directory-links");
+        for (const row of hits) links.append(link(row.title,topicUrl(key,row.id)));
+        if (hits.length) group.append(links);
+        count += hits.length + (parentMatches ? 1 : 0);
+      }
+      if (visible) {
+        side.append(link(category.name,"#"+group.id));
+        result.append(group);
+      }
+    }
+    total.textContent = count ? "共 " + count + " 个匹配栏目" : "没有匹配栏目，可换用器件类别、接口或应用名称。";
+  }
+  input.addEventListener("input",renderDirectory);
+  renderDirectory();
+}
+
+if (isDirectory) directory();
+else if (selectedProduct) productPage(selectedProduct);
 else if (topic) article();
 else overview();

@@ -1,3 +1,7 @@
+import { selectionGroups } from "./guide-products.js";
+import { applicationGroups } from "./guide-applications.js";
+import { libraryGroups } from "./guide-library.js";
+
 // Product names match the classifications in the manufacturer's catalog.
 export const sections = {
   products: {
@@ -51,3 +55,91 @@ export const sections = {
     ]
   }
 };
+
+for (const { id, title, intro, groups } of selectionGroups) {
+  if (!sections.products.topics.some(topic => topic.id === id)) {
+    sections.products.topics.push({ id, title, intro });
+  }
+  for (const [key, label, models] of groups) {
+    sections.products.topics.push({
+      id: id + "-" + key, parent: id, title: label, intro, models,
+      actions: [["申请验证样品", "guide.html?section=service&topic=sample"]]
+    });
+  }
+}
+
+for (const [id, title, intro, applications] of applicationGroups) {
+  sections.solutions.topics.push({ id, title, intro });
+  for (const [key, name, summary, check, family] of applications) {
+    const target = sections.products.topics.find(item => item.id === family);
+    const actions = target
+      ? [["查看" + target.title, "guide.html?section=products&topic=" + family]]
+      : [["核对项目文件", "contact.html"]];
+    sections.solutions.topics.push({
+      id: id + "-" + key, parent: id, title: name, intro: summary, checks: [check], actions
+    });
+  }
+}
+
+sections.service.topics.unshift({
+  id: "programming", title: "可编程晶振烧录服务",
+  intro: "提交目标频率与电气要求，由芯聚核对可烧录系列、空白器件和适配座，再安排样品确认。",
+  checks: [
+    "确认配置：提供目标频率及单位、输出制式、供电电压、精度、温区和封装尺寸。",
+    "样品验证：核对完整配置记录，在目标板上验证频率、电平、启动时间和使能状态。",
+    "批量交付：样品确认后再约定数量、标记、包装和交期，按批次保留烧录配置。"
+  ]
+});
+
+function nextStep(target) {
+  if (!target) return [];
+  const destinations = {
+    contact: ["联系芯聚", "contact.html"],
+    cart: ["打开采购清单", "index.html#purchase-list"],
+    catalog: ["进入参数选型", "index.html#catalog"]
+  };
+  if (destinations[target]) return [destinations[target]];
+  if (target.startsWith("brand:")) {
+    const brand = target.slice(6);
+    return [["浏览 " + brand + " 型号", "index.html?brand=" + encodeURIComponent(brand) + "#catalog"]];
+  }
+  const [key, id] = target.split("/");
+  const section = sections[key];
+  const title = id ? section.topics.find(topic => topic.id === id)?.title : section.name;
+  return [[title || "查看相关服务", "guide.html?section=" + key + (id ? "&topic=" + id : "")]];
+}
+
+// Register all routes before resolving a link to a topic in a later group.
+for (const [key, id, title, intro, entries] of libraryGroups) {
+  sections[key].topics.push({ id, title, intro });
+  for (const [entry, name, summary, check] of entries) {
+    sections[key].topics.push({ id: entry, parent: id, title: name, intro: summary, checks: [check] });
+  }
+}
+for (const [key, , , , entries] of libraryGroups) {
+  for (const [entry, , , , target] of entries) {
+    sections[key].topics.find(topic => topic.id === entry).actions = nextStep(target);
+  }
+}
+
+const technicalReadingLists = [
+  ["structure", "振荡器组成与工作原理", "沿谐振、驱动与输出三级查看器件内部构成。", ["architecture","resonance"]],
+  ["fabrication", "制造、密封与封装", "从谐振结构到成品焊盘，核对每个工艺环节对应的原厂文件。", ["process","seal","assembly"]],
+  ["compare", "MEMS 与石英器件比较", "从电路连接、抗振、抗扰与温漂评估两种方案。", ["quartz","passive-active","shock","sensitivity","emi"]],
+  ["innovation", "精密时钟技术专题", "按系统架构、保持精度和长期老化查阅设计要点。", ["clock-tree","holdover","reliability","timekeeping"]],
+  ["configurable", "可编程器件与供货", "将目标配置、样品记录、空白料和量产需求关联起来。", ["small-power","blank","supply","programmer"]],
+  ["community", "技术资料与设计问答", "从当前问题进入封装、电气指标、应用笔记和上板验证。", ["glossary","design-faq","app-notes","evaluation"]],
+  ["performance", "时钟性能与测量", "先约定量纲、测试条件和积分带宽，再对比两个型号。", ["frequency","noise","output","sensitivity"]]
+];
+for (const [id,title,intro,ids] of technicalReadingLists) {
+  sections.technical.topics.push({
+    id, parent: id === "community" || id === "performance" ? "tools" : "principles",
+    title, intro, actions: ids.flatMap(key => nextStep("technical/" + key))
+  });
+}
+
+sections.service.topics.push({
+  id: "purchasing-center", parent: "orders", title: "采购工作台",
+  intro: "按采购阶段打开本机采购清单、生成询价邮件，或向销售核对已经确认的订单。",
+  actions: ["cart","service/quote","service/transit","service/invoice"].flatMap(nextStep)
+});
