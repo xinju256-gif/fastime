@@ -1,5 +1,4 @@
 import { products } from "./catalog.js";
-import { indexedPartCount } from "./data/official-products.js";
 
 import { icon } from "./site.js";
 
@@ -317,7 +316,6 @@ get("cart-dialog").addEventListener("close", () => {
 });
 mountFilters("category-filters", "type");
 mountFilters("brand-filters", "brand");
-get("indexed-parts").textContent = "SiTime 原厂索引 " + indexedPartCount.toLocaleString("zh-CN") + " 条订购料号";
 const initial = new URLSearchParams(location.search);
 for (const [parameter, container] of [["type","category-filters"], ["brand","brand-filters"]]) {
   const values = initial.getAll(parameter);
