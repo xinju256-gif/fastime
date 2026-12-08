@@ -5,7 +5,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
-from urllib.parse import urljoin, urlsplit, urldefrag
+from urllib.parse import urljoin, urlsplit, urldefrag, urlencode
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from bs4 import BeautifulSoup
@@ -156,6 +156,29 @@ def article(item):
         return None
 
 
+def sitime_press_feed():
+    endpoint = "https://news.sitime.com/feed/PressRelease.svc/GetPressReleaseList"
+    params = dict(LanguageId=1, bodyType=2, pressReleaseDateFilter=3,
+                  categoryId="1cb807d2-208f-4bc3-9133-6a9ad45ac3b0", pageSize=-1,
+                  pageNumber=0, tagList="", includeTags="true", year=-1,
+                  excludeSelection=1)
+    payload = json.loads(get(endpoint + "?" + urlencode(params)))
+    rows = []
+    for record in payload["GetPressReleaseListResult"]:
+        url = urljoin("https://news.sitime.com/", record["LinkToDetailPage"])
+        published = datetime.strptime(record["PressReleaseDate"], "%m/%d/%Y %H:%M:%S").date().isoformat()
+        body = BeautifulSoup(record.get("Body") or "", "lxml")
+        for element in body.select("style, script, nav, footer"):
+            element.decompose()
+        paragraphs = [clean(p.get_text(" ", strip=True)) for p in body.select("p")]
+        paragraphs = [p for p in paragraphs if len(p) > 45 and "@" not in p]
+        rows.append(dict(id=sha256(url.encode()).hexdigest()[:20], brand="SiTime",
+                         title=clean(BeautifulSoup(record["Headline"], "lxml").get_text()),
+                         date=published, kind="原厂新闻", url=url,
+                         summary=paragraphs[0][:460] if paragraphs else "", body=paragraphs))
+    return rows
+
+
 def main():
     CACHE.mkdir(exist_ok=True,parents=True)
     entries=listings()
@@ -184,6 +207,12 @@ def main():
                 row["body"] = older["body"]
             archive[row["url"]] = row
         rows = list(archive.values())
+    try:
+        press = sitime_press_feed()
+        rows = list({row["url"]: row for row in [*rows, *press]}.values())
+        print("SiTime press releases", len(press), flush=True)
+    except (OSError, ValueError, KeyError) as error:
+        print("Press feed unavailable", str(error), flush=True)
     rows.sort(key=lambda r:(r["date"],r["title"]),reverse=True)
     if set(r["brand"] for r in rows)!=set(ORIGINS):
         raise ValueError("one or more manufacturer archives missing")

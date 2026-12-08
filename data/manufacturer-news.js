@@ -123,6 +123,30 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "695554395cc4317badd5",
+    "brand": "SiTime",
+    "title": "SiTime Addresses $2 Billion Opportunity in Data Center Bandwidth Upgrades with Two New Clock Families",
+    "date": "2026-11-17",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Addresses-2-Billion-Opportunity-in-Data-Center-Bandwidth-Upgrades-with-Two-New-Clock-Families/default.aspx",
+    "summary": "FemtoClock 4 and VersaClock 8 Bring 20 Years of Heritage to 2X Faster Ethernet and Connectivity Standards",
+    "body": [
+      "FemtoClock 4 and VersaClock 8 Bring 20 Years of Heritage to 2X Faster Ethernet and Connectivity Standards",
+      "SANTA CLARA, Calif.--(BUSINESS WIRE)-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today introduced FemtoClock™ 4 and VersaClock® 8, two clock families designed for the latest connectivity protocols that double bandwidth over previous generations. The families are designed for networking and computing applications in the data center rack. Together they address a $2 billion serviceable addressable market (SAM) over the next five years.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20261117222922/en/",
+      "FemtoClock 4 and VersaClock 8 Bring 20 Years of Heritage to 2X Faster Ethernet and Connectivity Standards",
+      "“Insatiable demand for AI, along with rising performance requirements, is driving the need for greater density and speed,” said Piyush Sevalia, executive vice president and chief business officer of SiTime. “The FemtoClock and VersaClock families have a 20-year heritage and multiple generations of products. Over this period, they have led the industry in performance, density and shipments, and have become the default choice for many customer designs. Engineers know these architectures well. This familiarity enables them to design with confidence, get the most from these programmable clocks and reuse existing software. The result is higher-performance, denser AI hardware that generates revenue sooner. Built on this successful track record, FemtoClock 4 and VersaClock 8 extend SiTime’s lead in Precision Timing.”",
+      "These clocks are built to solve the bandwidth challenge and the industry is tackling it right now; 224G serializer-deserializer (SerDes) links are being rapidly adopted in data center switches and AI servers to double Ethernet bandwidth, and PCI Express® (PCIe®) 7 is doing the same for interconnectivity between CPUs, xPUs, memory, storage and smart network interface cards (SmartNICs). In faster, denser systems, the margin for error is smaller. FemtoClock 4 delivers resilient clock signals for Ethernet networking with ultra-low jitter and high clock density in a single device. VersaClock 8 serves PCIe interconnectivity with a flexible, compact, low-power design that is ideal for hot and dense compute trays.",
+      "According to Dell’Oro Group, 1.6 Tbps ports in AI back-end switches are expected to ramp at least five times faster than 800 Gbps, driven by adoption across scale-up, scale-out and scale-across networks. This bandwidth is critical to maximizing utilization of expensive xPU resources.",
+      "“The AI infrastructure build-out is exposing bottlenecks that go well beyond GPU compute performance,” said Dave Altavilla, president and principal analyst at HotTech Vision and Analysis. “Moving data efficiently across increasingly complex systems is becoming a critical design challenge, particularly as Ethernet and PCIe bandwidth requirements continue to climb. Precision Timing plays an important role here, especially as higher signaling speeds leave less margin for jitter and signal degradation. SiTime’s latest clock families reflect how these underlying technologies are evolving to meet the precise needs of the next generation of AI data center architectures.”",
+      "FemtoClock 4 is a jitter attenuator and clock generator for top-of-rack and spine switches built on 224G SerDes. Key features include:",
+      "VersaClock 8 is a programmable clock generator providing reference clocks for CPUs, xPUs, memory and storage. Key features include:",
+      "FemtoClock 4 and VersaClock 8 are in production and available now. FemtoClock 4 part numbers: RC38616 , RC38412 , RC32418 and RC32412 . VersaClock 8 part numbers: RC31312A, RC31309A and RC31305A .",
+      "SiTime is the Precision Timing company. Our people and products help engineers build the impossible. Customers trust SiTime solutions in more than 400 applications, including AI hardware, autonomous vehicles, low Earth orbit satellites and wearables. Built on decades of innovation, our oscillators, clocks, resonators and software deliver higher system performance, greater resilience and better reliability. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com: https://www.businesswire.com/news/home/20261117222922/en/"
+    ]
+  },
+  {
     "id": "74ab6e56b3f8aca3fbc5",
     "brand": "SiTime",
     "title": "Product Spotlight: FemtoClock 4 and VersaClock 8 Keep Pace as Data Center Bandwidth Doubles",
@@ -253,6 +277,33 @@ export const manufacturerNews = [
       "When standard frequencies do not meet platform requirements , TAITIEN offers custom frequency synthesis and helps confirm available specification combinations . Reviewing frequency , output and supply conditions alongside the system architecture helps the team establish a feasible timing configuration before finalizing the circuit , reducing the risk of later design changes .",
       "TAITIEN can provide vibration phase-noise validation reports according to project needs , helping customers begin timing evaluation earlier . Engineers can help compare platform vibration conditions , per-axis response and phase-noise requirements . This gives customers concrete evidence before system validation and helps identify timing issues that could affect communication or sensing quality , reducing subsequent revisions and retesting .",
       "Share your target frequency , output interface , power and size limits , together with platform vibration conditions or holdover requirements . Work with TAITIEN engineers to identify suitable products , customization options and evaluation approaches that support your validation and product-launch plans ."
+    ]
+  },
+  {
+    "id": "e24052050d6e7fb8771b",
+    "brand": "SiTime",
+    "title": "SiTime Reports Third Quarter 2026 Financial Results",
+    "date": "2026-11-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Nov. 04, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the third quarter ended September 30, 2026 .",
+    "body": [
+      "SANTA CLARA, Calif. , Nov. 04, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the third quarter ended September 30, 2026 .",
+      "Net revenue in the third quarter of 2026 was $298.7 million , as compared to $83.6 million in the year ago quarter.",
+      "“With its rapid organic growth and the addition of TPD, SiTime is now operating at a new level of scale and financial performance,” said Rajesh Vashist , chairman and CEO of SiTime. “In Q3, growth was broad-based, demonstrating strength well beyond any single market. Simultaneously, core CED revenue grew 202% year over year as the AI infrastructure buildout continued to drive demand for differentiated timing. TPD integration has gone exceptionally well across our teams, customers and roadmap. We exited the quarter with an annualized revenue run rate above $1 billion and substantial opportunity still ahead.”",
+      "In the third quarter of 2026, GAAP gross profit was $154.1 million , or 51.6% of revenue, GAAP operating expenses were $145.8 million , GAAP income from operations was $8.3 million , and GAAP net income was $4.4 million , or $0.14 per diluted share.",
+      "In the third quarter of 2026, non-GAAP gross profit was $211.1 million , or 70.7% of revenue, non-GAAP operating expenses were $81.6 million , non-GAAP income from operations was $129.5 million and non-GAAP net income was $130.3 million , or $4.01 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $324 .3 million on September 30, 2026 .",
+      "SiTime plans to discuss its business outlook as part of today’s scheduled conference call.",
+      "SiTime also announced a three-for-one forward stock split of SiTime’s issued common stock to make stock ownership more accessible to employees and investors. The split will be effected through an amendment to SiTime’s Amended and Restated Certificate of Incorporation, which will result in a proportionate increase in the number of shares of authorized common stock. Each record holder of common stock as of the close of market on Thursday, December 3, 2026 , will receive two additional shares of common stock for each one share of common stock owned, to be distributed after the close of market on Friday, December 4, 2026 . Trading is expected to commence on a split-adjusted basis at market open on Monday, December 7, 2026 .",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, amortization of inventory step-up costs, amortization of financing related transaction costs, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on November 2, 2026 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to the employment of 71 newly hired individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 47,976 RSUs. For these newly hired individuals, one-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 , falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16 th of the RSUs will vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the RSU grants and SiTime’s Amended and Restated 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its third quarter of 2026 via conference call today, November 4, 2026 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime is the Precision Timing company. Our people and products help engineers build the impossible. Customers trust SiTime solutions in more than 400 applications, including AI hardware, autonomous vehicles, low Earth orbit satellites and wearables. Built on decades of innovation, our oscillators, clocks, resonators and software deliver higher system performance, greater resilience and better reliability. For more information, visit www.sitime.com .",
+      "This press release and the earnings call referencing this press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but are not limited to our expectations and trends relating to the growth of our new products, our product differentiation and market acceptance of our products, and our ability to accurately forecast our future performance, business and growth. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission (the “SEC”) and other filings SiTime makes with the SEC from time to time, including SiTime's Annual Report on Form 10-K that has been filed for the year ended December 31, 2025 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 and SiTime’s other filings with the SEC . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares in certain periods due to non-GAAP net income reported.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares in certain periods due to non-GAAP net income reported."
     ]
   },
   {
@@ -496,6 +547,25 @@ export const manufacturerNews = [
       "With support for customer driven IEC 60730 Class B functional safety certification, the MTCH3380P and MTCH3240P devices help manufacturers work towards meeting regulatory requirements. Microchip's touch-sensing ecosystem and turnkey controllers are designed to provide the hardware, software and development resources needed to accelerate design, evaluation and testing. Support includes the mTouch® Studio development environment and evaluation hardware, including host drivers for Linux ® and Zephyr ® . Visit the website for information about Microchip’s portfolio of turnkey capacitive-touch controllers .",
       "Pricing and Availability The MTCH3380P is available starting at $1.06 with the MTCH3240P available starting at $0.80 each in 10,000-unit quantities. You can purchase directly from Microchip or contact a Microchip sales representative or authorized worldwide distributor .",
       "Resources High-res images available through Flickr or editorial contact (feel free to publish):"
+    ]
+  },
+  {
+    "id": "1a0e0fec1f40f9a29d96",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Third Quarter 2026 Financial Results on November 4, 2026",
+    "date": "2026-10-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Corporation-to-Announce-Third-Quarter-2026-Financial-Results-on-November-4-2026-10-07-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 7, 2026-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its third quarter 2026 financial results on Wednesday, November 4, 2026 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 7, 2026-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its third quarter 2026 financial results on Wednesday, November 4, 2026 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, November 4, 2026 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Register Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "Timing is the heartbeat of all electronic systems, ensuring reliable operation over their lifetime. For decades, quartz-based devices, built on non-semiconductor technology, have delivered this critical function, but they struggle in harsh, demanding environments. SiTime’s Precision Timing, based on semiconductor MEMS technology, delivers superior performance, greater resilience, smaller size and higher reliability. Today, it powers more than 400 applications, including those in high-growth segments such as AI data centers, industrial and humanoid robots, mobile, wearables, IoT and automated driving.",
+      "View source version on businesswire.com: https://www.businesswire.com/news/home/20261007354264/en/"
     ]
   },
   {
@@ -786,6 +856,22 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "53b9bc2ea4f0f9c0fcde",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Goldman Sachs Communacopia + Technology Conference on September 9, 2026",
+    "date": "2026-09-02",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-to-Present-at-the-Goldman-Sachs-Communacopia--Technology-Conference-on-September-9-2026-09-02-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 2, 2026-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that the Company will participate at the Goldman Sachs Communacopia + Technology Conference to be held at the Palace Hotel , San Francisco . SiTime management is scheduled to host a fireside chat at 3:45 p.m. Pacific Time on Wednesday, September 9, 2026 .",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 2, 2026-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that the Company will participate at the Goldman Sachs Communacopia + Technology Conference to be held at the Palace Hotel , San Francisco . SiTime management is scheduled to host a fireside chat at 3:45 p.m. Pacific Time on Wednesday, September 9, 2026 .",
+      "A live and archived webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "Timing is the heartbeat of all electronic systems, ensuring reliable operation over their lifetime. For decades, quartz-based devices, built on non-semiconductor technology, have delivered this critical function, but they struggle in harsh, demanding environments. SiTime’s Precision Timing, based on semiconductor MEMS technology, delivers superior performance, greater resilience, smaller size and higher reliability. Today, it powers more than 400 applications, including those in high-growth segments such as AI data centers, industrial and humanoid robots, mobile, wearables, IoT and automated driving.",
+      "View source version on businesswire.com: https://www.businesswire.com/news/home/20260902953485/en/"
+    ]
+  },
+  {
     "id": "66cf971414a3cfdb70fa",
     "brand": "SiTime",
     "title": "Oscillator Aging and Frequency Stability",
@@ -874,6 +960,34 @@ export const manufacturerNews = [
       "SiTime MEMS oscillators reduce dependence on continuous external timing inputs and ensure that when reference time is lost, system clocks preserve mission continuity and system-level coherence.",
       "As defense systems evolve from standalone platforms into interconnected networks of sensors, communications systems and autonomous assets, timing is becoming as fundamental to system design as power and memory management. Precision timing enables everything from PNT to secure communications, sensor fusion and synchronized operations across distributed missions.",
       "The future belongs to timing solutions that deliver precision, resilience and performance while minimizing SWaP and system complexity. The VIAVI µPNT-GDO-1000 with a SiTime MEMS oscillator on board, provides a powerful path forward, combining accurate synchronization with robust holdover performance in a compact, power-efficient design—a solid foundation for mission success."
+    ]
+  },
+  {
+    "id": "b064f1fcf3be6ce07204",
+    "brand": "SiTime",
+    "title": "SiTime Reports Second Quarter 2026 Financial Results",
+    "date": "2026-08-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Reports-Second-Quarter-2026-Financial-Results-08-05-2026/default.aspx",
+    "summary": "Q2 Net Revenue Increased 127% to $157.4 Million",
+    "body": [
+      "Q2 Net Revenue Increased 127% to $157.4 Million",
+      "SANTA CLARA, Calif. , Aug. 05, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the second quarter ended June 30, 2026 .",
+      "Net revenue in the second quarter of 2026 was $157.4 million , as compared to $69.5 million in the year ago quarter.",
+      "\"SiTime delivered exceptional results in the second quarter, with revenue increasing 127% year over year to $157.4 million and gross margin of 67.1%,\" said Rajesh Vashist , chairman and CEO of SiTime. \"While every segment grew by at least 50%, CED grew by 181%. On July 1 , we completed the acquisition of Renesas' Timing Business, adding over 550 clocking products to our portfolio. Only SiTime offers the full breadth of Precision Timing solutions — and that unmatched capability is accelerating our industry leadership across every end market we serve.\"",
+      "In the second quarter of 2026, GAAP gross profit was $99.1 million , or 63.0% of revenue, GAAP operating expenses were $90.9 million , GAAP income from operations was $8.2 million , and GAAP net income was $18.2 million , or $0.66 per diluted share.",
+      "In the second quarter of 2026, non-GAAP gross profit was $105.6 million , or 67.1% of revenue, non-GAAP operating expenses were $52.1 million , non-GAAP income from operations was $53.5 million and non-GAAP net income was $65.6 million , or $2.34 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $1 ,921 million on June 30, 2026 . The balance includes net proceeds from the convertible senior notes offering that were used to fund the acquisition of certain assets from Renesas Electronics Corporation which was completed on July 1, 2026 .",
+      "SiTime plans to discuss its business outlook as part of today’s scheduled conference call.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, amortization of financing related transaction costs, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on August 3, 2026 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to the employment of 168 newly hired individuals globally, including 126 employees, hired in connection with SiTime’s acquisition of certain assets from Renesas Electronics Corporation. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 109,689 RSUs. For employees hired in connection with the acquisition of certain assets of Renesas Electronics Corporation, 1/16 th of the RSUs will vest on August 20, 2026 , and then 1/16 th of the RSUs will vest in equal quarterly installments on each November 20 , February 20 , May 20 , and August 20 thereafter, subject to each such employee’s continued service on each vesting date. For the other newly hired individuals, one-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 , falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16 th of the RSUs will vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the RSU grants and SiTime’s Amended and Restated 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its second quarter of 2026 via conference call today, August 5, 2026 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI data centers, automated driving, industrial and humanoid robots, wearables and IoT.",
+      "This press release and the earnings call referencing this press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but are not limited to our expectations and trends relating to the growth of our new products, our product differentiation and market acceptance of our products, and our ability to accurately forecast our future performance, business and growth. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including SiTime's Annual Report on Form 10-K that has been filed for the year ended December 31, 2025 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Quarterly Report on Form 10-Q for the quarter ended June 30, 2026 and SiTime’s other filings with the Securities and Exchange Commission. Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares in certain periods due to non-GAAP net income reported.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares in certain periods due to non-GAAP net income reported."
     ]
   },
   {
@@ -1078,6 +1192,24 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "8f079666f5c735126ec2",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Second Quarter 2026 Financial Results on August 5, 2026",
+    "date": "2026-07-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Corporation-to-Announce-Second-Quarter-2026-Financial-Results-on-August-5-2026-07-09-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , July 09, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its second quarter 2026 financial results on Wednesday, August 5, 2026 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , July 09, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its second quarter 2026 financial results on Wednesday, August 5, 2026 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, August 5, 2026 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Register Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI datacenters, automated driving, industrial and humanoid robots, wearables and IoT."
+    ]
+  },
+  {
     "id": "7edb7500cd3dda3a74ea",
     "brand": "Microchip",
     "title": "Microchip Expands Developer Access with Free MPLAB® XC Compilers and MPLAB Machine Learning Development Suite",
@@ -1094,6 +1226,28 @@ export const manufacturerNews = [
       "Updates and priority technical support for compiler-related queries are included at no additional cost. Visit the website for more information about Microchip’s full suite of VS Code extensions .",
       "Pricing and Availability MPLAB XC Compilers and the MPLAB Machine Learning Development Suite are available at no cost. For more information, contact a Microchip sales representative or authorized worldwide distributor .",
       "Resources High-res images available through Flickr or editorial contact (feel free to publish):"
+    ]
+  },
+  {
+    "id": "9f144e225196d462e012",
+    "brand": "SiTime",
+    "title": "SiTime Completes Acquisition of Renesas’ Timing Business",
+    "date": "2026-07-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Completes-Acquisition-of-Renesas-Timing-Business-07-01-2026/default.aspx",
+    "summary": "Accelerates Path to $1 Billion of Revenue as the Premier Pure-Play Precision Timing Company",
+    "body": [
+      "Accelerates Path to $1 Billion of Revenue as the Premier Pure-Play Precision Timing Company",
+      "SANTA CLARA, Calif. & TOKYO --(BUSINESS WIRE)--Jul. 1, 2026--",
+      "SiTime Corporation (Nasdaq: SITM) (“SiTime” or the “Company”), the Precision Timing company, today announced that it has completed the acquisition of certain assets from Renesas Electronics Corporation (TSE: 6723) (“Renesas”).",
+      "Rajesh Vashist , chairman and CEO of SiTime, said, “SiTime has created the Precision Timing category, and is the only semiconductor company fully dedicated to all aspects of timing. The acquisition of Renesas’ timing business marks a monumental milestone that will transform SiTime. We are accelerating our path to $1B in revenue, growing our clocking portfolio by 10x, expanding our presence in the high-growth AI datacenter market and scaling our gross margins to the higher end of our target range. As we continue to innovate to provide the most compelling system solutions that solve difficult timing problems, we expect to get even closer to our customers and become the default timing choice, not just for oscillators but also for clocks and resonators. The opportunity ahead is massive, we are just getting started, and we look forward to delivering exceptional value to our shareholders.\"",
+      "SiTime announced the acquisition in February 2026 . With the transaction, the company has acquired from Renesas the preeminent brand in clocking with a 30-year legacy of highly differentiated clocking products and an enviable financial profile. It has delivered sustained financial performance of approximately 70% gross margin. It serves over 10,000 customers, with nearly 75% of revenue in the AI-Datacenter-Comms segment and the remainder in industrial and automotive. In the 12 months following this acquisition, the business is expected to generate at least $300 million in revenue, catalyzed by SiTime’s sales and go-to-market expertise.",
+      "Hidetoshi Shibata , CEO of Renesas, said, “The completion of this transaction marks an important milestone, but it is just the beginning of our journey with SiTime. Together, we will explore a strategic collaboration to integrate SiTime's MEMS resonators into Renesas' embedded computing products for the next generation of intelligent devices.”",
+      "The companies signed a partnership MOU in February 2026 , alongside the acquisition announcement, to explore strategic collaboration. Hidetoshi Shibata is expected to join SiTime's Board of Directors.",
+      "SiTime is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "Timing is the heartbeat of all electronic systems, ensuring reliable operation over their lifetime. For decades, quartz-based devices, built on non-semiconductor technology, have delivered this critical function, but they struggle in harsh, demanding environments. SiTime’s Precision Timing, based on semiconductor MEMS technology, delivers superior performance, greater resilience, smaller size and higher reliability. Today, it powers more than 400 applications, including those in high-growth segments such as AI data centers, industrial and humanoid robots, mobile, wearables, IoT and automated driving.",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934 that involve risks and uncertainties. Forward-looking statements include, without limitation, any statement that may predict, forecast, indicate or imply future events, results or achievements, including, but not limited to, revenue forecasts for the 12 months following the acquisition. Actual events, results or achievements may differ materially from those contemplated in this press release. Forward-looking statements are only predictions and are subject to risks, uncertainties and assumptions that are difficult to predict, including those described in the \"Risk Factors\" section of our most recent Quarterly Report on Form 10-Q that has been filed with the Securities and Exchange Commission, and other filings SiTime makes with the Securities and Exchange Commission from time to time, including SiTime's Annual Report on Form 10-K that has been filed for the year ended December 31, 2025. Forward-looking statements speak only as of the date they are made. Readers are cautioned not to put undue reliance on forward-looking statements, and no person assumes any obligation to update or revise any such forward-looking statements, whether as a result of new information, future events or otherwise.",
+      "View source version on businesswire.com: https://www.businesswire.com/news/home/20260701948919/en/"
     ]
   },
   {
@@ -1294,6 +1448,21 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "fc6be605cdac81c54f68",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Evercore Global TMT Conference on June 3, 2026",
+    "date": "2026-05-28",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-to-Present-at-the-Evercore-Global-TMT-Conference-on-June-3-2026-05-28-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , May 28, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief financial officer, Beth Howe , will participate at the Evercore Global TMT Conference to be held at The Omni Hotel , San Francisco . SiTime management is scheduled to host a fireside chat at 10:25 a.m. Pacific Time on Wednesday, June 3, 2026 .",
+    "body": [
+      "SANTA CLARA, Calif. , May 28, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief financial officer, Beth Howe , will participate at the Evercore Global TMT Conference to be held at The Omni Hotel , San Francisco . SiTime management is scheduled to host a fireside chat at 10:25 a.m. Pacific Time on Wednesday, June 3, 2026 .",
+      "A live and archived webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "Timing is the heartbeat of all electronic systems, ensuring reliable operation over their lifetime. For decades, quartz-based devices, built on non-semiconductor technology, have delivered this critical function, but they struggle in harsh, demanding environments. SiTime’s Precision Timing, based on semiconductor MEMS technology, delivers superior performance, greater resilience, smaller size, and higher reliability. Today, it powers more than 400 applications, including those in high-growth segments such as AI data centers, industrial and humanoid robots, mobile, wearables, IoT, and automated driving."
+    ]
+  },
+  {
     "id": "09cbc9f13cf3e2e555f8",
     "brand": "Taitien",
     "title": "Mission-Critical Design. Delivered with Speed & Precision.",
@@ -1420,6 +1589,57 @@ export const manufacturerNews = [
     "body": []
   },
   {
+    "id": "66bb7dda35a9a4473a95",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Pricing of Upsized Offering of $1.2 Billion of Convertible Senior Notes",
+    "date": "2026-05-20",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Corporation-Announces-Pricing-of-Upsized-Offering-of-1-2-Billion-of-Convertible-Senior-Notes-05-20-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 20, 2026-- SiTime Corporation (“SiTime”) (NASDAQ: SITM), the Precision Timing company, today announced the pricing of its underwritten offering (the “Offering”) of $1.2 billion aggregate principal amount of 0% Convertible Senior Notes due 2031 (the “Notes”). The aggregate principal amount of the Offering was increased from the previously announced offering size of $1.1 billion . The sale of the Notes to the underw",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 20, 2026-- SiTime Corporation (“SiTime”) (NASDAQ: SITM), the Precision Timing company, today announced the pricing of its underwritten offering (the “Offering”) of $1.2 billion aggregate principal amount of 0% Convertible Senior Notes due 2031 (the “Notes”). The aggregate principal amount of the Offering was increased from the previously announced offering size of $1.1 billion . The sale of the Notes to the underwriters is expected to close on May 22, 2026 , subject to customary closing conditions. SiTime also granted the underwriters of the Notes a right to purchase, within a 13-day period beginning on, and including, the date on which the Notes are first issued, up to an additional $150 million aggregate principal amount of Notes, solely to cover over-allotments, if any.",
+      "The Notes will be general unsecured obligations of SiTime and will not bear regular interest and the principal amount of the Notes will not accrete. The Notes will mature on June 15, 2031 , unless earlier converted, redeemed or repurchased.",
+      "SiTime estimates that the net proceeds from the Offering will be approximately $1.17 billion (or approximately $1.32 billion if the underwriters exercise their over-allotment option in full), after deducting the underwriters’ discounts and commissions and estimated Offering expenses payable by SiTime.",
+      "SiTime expects to use the net proceeds from the Offering (i) to pay for a portion of the cash consideration of the acquisition of certain assets related to the timing business of Renesas Electronics Corporation as announced on February 4, 2026 (the “Acquisition”), (ii) to pay the $108.0 million cost of the capped call transactions described below and (iii) the remainder, if any, for general corporate purposes, which may include working capital, operating expenses, capital expenditures and general and administrative expenses. If the underwriters exercise their over-allotment option, SiTime expects to use a portion of the net proceeds from the sale of the additional Notes to enter into additional capped call transactions and the remainder for general corporate purposes as described above.",
+      "Noteholders may convert all or any portion of their Notes at their option at any time prior to the close of business on the business day immediately preceding March 15, 2031 only if one or more specific conditions are met. On or after March 15, 2031 until the close of business on the second scheduled trading day immediately preceding the maturity date, the Notes will be convertible in integral multiples of $1,000 principal amount at the option of the noteholders at any time regardless of these conditions. Upon conversion, SiTime will pay or deliver, as the case may be, cash, shares of SiTime’s common stock, par value $0.0001 per share (the “common stock”), or a combination of cash and shares of common stock, at its election.",
+      "The conversion rate will initially be 0.9611 shares of common stock per $1,000 principal amount of Notes (equivalent to an initial conversion price of approximately $1,040.47 per share of common stock, which represents a conversion premium of approximately 50.0% to the last reported sale price of the common stock on the Nasdaq Global Market on May 19, 2026 ). The conversion rate will be subject to adjustment in some events but will not be adjusted for any accrued and unpaid special interest. In addition, following certain corporate events that occur prior to the maturity date of the Notes or if SiTime delivers a notice of redemption, SiTime will, in certain circumstances, increase the conversion rate of the Notes for a noteholder who elects to convert its Notes in connection with such a corporate event or convert its Notes called (or deemed called, in the case of an optional redemption) for redemption during the related redemption period, as the case may be.",
+      "SiTime may not redeem the Notes prior to June 20, 2029 , except in the event of a cleanup redemption as described below. SiTime may redeem for cash all or any portion of the Notes (subject to the partial redemption limitation described below), at its option, on a redemption date on or after June 20, 2029 if the last reported sale price of the common stock has been at least 130% of the conversion price then in effect for at least 20 trading days (whether or not consecutive) during any 30 consecutive trading day period (including the last trading day of such period) ending on, and including, the trading day immediately preceding the date on which SiTime provides notice of redemption at a redemption price equal to 100% of the principal amount of the Notes to be redeemed, plus accrued and unpaid special interest, if any, to, but excluding, the redemption date. In addition, SiTime may redeem for cash all but not part of the Notes, at its option, if the principal amount of the Notes outstanding at such time is less than 25% of the aggregate principal amount of the Notes initially issued under the indenture at a redemption price equal to 100% of the principal amount of the Notes to be redeemed, plus accrued and unpaid special interest, if any, to, but excluding, the redemption date. If SiTime redeems fewer than all of the outstanding Notes in an optional redemption, at least $150 million aggregate principal amount of Notes must be outstanding and not subject to redemption as of, and after giving effect to, delivery of the relevant notice of redemption.",
+      "If SiTime undergoes a “fundamental change” (as defined in the indenture that will govern the Notes), then, subject to certain conditions and limited exceptions, noteholders may require SiTime to repurchase for cash all or any portion of their Notes at a fundamental change repurchase price equal to 100% of the principal amount of the Notes to be repurchased, plus accrued and unpaid special interest, if any, to, but excluding, the fundamental change repurchase date.",
+      "Concurrently with the pricing of the Notes, SiTime entered into capped call transactions with the underwriters or their affiliates and certain other financial institutions (the “Option Counterparties”). The capped call transactions cover, subject to customary adjustments, the number of shares of common stock initially underlying the Notes. The capped call transactions are expected generally to reduce the potential dilution to the common stock upon any conversion of Notes and/or offset any cash payments SiTime is required to make in excess of the principal amount of converted Notes, as the case may be, with such reduction and/or offset subject to a cap.",
+      "The cap price of the capped call transactions relating to the Notes will initially be $1,734.15 , which represents a premium of 150% over the last reported sale price of the common stock on the Nasdaq Global Market on May 19, 2026 , and is subject to certain adjustments under the terms of the capped call transactions.",
+      "In connection with establishing their initial hedges of the capped call transactions, SiTime expects the Option Counterparties or their respective affiliates will enter into various derivative transactions with respect to the common stock concurrently with or shortly after the pricing of the Notes, including with certain investors in the Notes. This activity could increase (or reduce the size of any decrease in) the market price of the common stock or the Notes at that time.",
+      "In addition, the Option Counterparties or their respective affiliates may modify their hedge positions by entering into or unwinding various derivatives with respect to the common stock and/or purchasing or selling common stock or other securities of SiTime in secondary market transactions following the pricing of the Notes and prior to the maturity of the Notes (and are likely to do so during the 40-trading day period beginning on the 41 st scheduled trading day prior to the maturity date of the Notes, or, to the extent SiTime exercises the relevant election under the capped call transactions, following any repurchase, redemption or conversion of the Notes). This activity could also cause or avoid an increase or a decrease in the market price of the common stock or the Notes which could affect a noteholder’s ability to convert the Notes and, to the extent the activity occurs during any observation period related to a conversion of Notes, it could affect the number of shares, if any, and value of the consideration that a noteholder will receive upon conversion of its Notes.",
+      "Wells Fargo Securities , Goldman Sachs & Co. LLC , Barclays, UBS Investment Bank and Morgan Stanley are acting as book-running managers for the Offering. HudsonWest LLC is acting as financial advisor to SiTime.",
+      "This press release is neither an offer to sell nor a solicitation of an offer to buy any of these securities nor shall there be any sale of these securities in any state or jurisdiction in which such an offer, solicitation or sale would be unlawful prior to the registration or qualification thereof under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry.",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI datacenters, automated driving, industrial and humanoid robots, wearables and IoT.",
+      "The information set forth in this press release contains certain “forward-looking statements,” within the meaning of Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934, as amended, regarding, among other things, statements concerning the completion of the Offering, the anticipated use of proceeds from the Offering, the closing of the Acquisition, and the potential impact of the foregoing or related transactions on dilution to holders of the common stock and the market price of the common stock or the Notes. These forward-looking statements are based on SiTime’s current assumptions, expectations and beliefs and are subject to substantial risks, uncertainties, assumptions and changes in circumstances that may cause SiTime’s actual results, performance or achievements to differ materially from those expressed or implied in any forward-looking statement. These risks include, but are not limited to market risks, trends and conditions. Other risk factors include those that are discussed under the heading “Risk Factors” in SiTime’s Annual Report on Form 10-K for the year ended December 31, 2025 and Quarterly Report on Form 10-Q for the quarter ended March 31, 2026 , and other filings made with the Securities and Exchange Commission. You should not place undue reliance on forward-looking statements in this press release, which speak only as of the date they are made and are qualified in their entirety by reference to the cautionary statements herein.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20260519586624/en/"
+    ]
+  },
+  {
+    "id": "5c1cf1a80af41e37df63",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Proposed Convertible Senior Notes Offering",
+    "date": "2026-05-19",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Corporation-Announces-Proposed-Convertible-Senior-Notes-Offering-05-19-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , May 19, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (“SiTime”) (NASDAQ: SITM), the Precision Timing company, today announced its intent to offer, subject to market conditions and other factors, $1.1 billion aggregate principal amount of Convertible Senior Notes due in 2031 (the “Notes”) in an underwritten offering (the “Offering”). SiTime also intends to grant the underwriters of the Notes a right to purchase, within a 13-day period b",
+    "body": [
+      "SANTA CLARA, Calif. , May 19, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (“SiTime”) (NASDAQ: SITM), the Precision Timing company, today announced its intent to offer, subject to market conditions and other factors, $1.1 billion aggregate principal amount of Convertible Senior Notes due in 2031 (the “Notes”) in an underwritten offering (the “Offering”). SiTime also intends to grant the underwriters of the Notes a right to purchase, within a 13-day period beginning on, and including, the date on which the Notes are first issued, up to an additional $150 million aggregate principal amount of Notes, solely to cover over-allotments, if any.",
+      "The Notes will be general unsecured obligations of SiTime, with any interest payable semiannually in arrears and will mature on June 15, 2031 , unless earlier converted, redeemed or repurchased. Upon conversion, SiTime will pay or deliver cash, shares of SiTime’s common stock, par value $0.0001 per share (“common stock”), or a combination of cash and shares of common stock, at its election. The interest rate, initial conversion rate and other terms of the Notes will be determined at the time of pricing of the Offering.",
+      "SiTime expects to use the net proceeds from the Offering (i) to pay for a portion of the cash consideration of the acquisition of certain assets related to the timing business of Renesas Electronics Corporation as announced on February 4, 2026 (the “Acquisition”), (ii) to pay the cost of the capped call transactions described below and (iii) the remainder, if any, for general corporate purposes, which may include working capital, operating expenses, capital expenditures and general and administrative expenses. If the underwriters exercise their over-allotment option, SiTime expects to use a portion of the net proceeds from the sale of the additional Notes to enter into additional capped call transactions and the remainder for general corporate purposes as described above.",
+      "In connection with the pricing of the Notes, including the potential over-allotment Notes, SiTime expects to enter into capped call transactions with one or more of the underwriters or affiliates thereof and/or other financial institutions (the “Option Counterparties”). The capped call transactions will cover, subject to customary adjustments, the number of shares of common stock initially underlying the Notes. The capped call transactions are expected generally to reduce the potential dilution to the common stock upon any conversion of Notes and/or offset any cash payments SiTime is required to make in excess of the principal amount of converted Notes, as the case may be, with such reduction and/or offset subject to a cap.",
+      "In connection with establishing their initial hedges of the capped call transactions, SiTime expects the Option Counterparties or their respective affiliates will enter into various derivative transactions with respect to the common stock concurrently with or shortly after the pricing of the Notes, including with certain investors in the Notes. This activity could increase (or reduce the size of any decrease in) the market price of the common stock or the Notes at that time.",
+      "In addition, the Option Counterparties or their respective affiliates may modify their hedge positions by entering into or unwinding various derivatives with respect to the common stock and/or purchasing or selling common stock or other securities of SiTime in secondary market transactions following the pricing of the Notes and prior to the maturity of the Notes (and are likely to do so during the 40-trading day period beginning on the 41st scheduled trading day prior to the maturity date of the Notes, or, to the extent SiTime exercises the relevant election under the capped call transactions, following any repurchase, redemption or conversion of the Notes). This activity could also cause or avoid an increase or a decrease in the market price of the common stock or the Notes which could affect a noteholder’s ability to convert the Notes and, to the extent the activity occurs during any observation period related to a conversion of Notes, it could affect the number of shares, if any, and value of the consideration that a noteholder will receive upon conversion of its Notes.",
+      "Wells Fargo Securities , Goldman Sachs & Co. LLC , Barclays, UBS Investment Bank and Morgan Stanley are acting as book-running managers for the Offering. HudsonWest LLC is acting as financial advisor to SiTime.",
+      "This press release is neither an offer to sell nor a solicitation of an offer to buy any of these securities nor shall there be any sale of these securities in any state or jurisdiction in which such an offer, solicitation or sale would be unlawful prior to the registration or qualification thereof under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry.",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI datacenters, automated driving, industrial and humanoid robots, wearables and IoT.",
+      "The information set forth in this press release contains certain “forward-looking statements,” within the meaning of Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934, as amended, regarding, among other things, the proposed Offering, including statements concerning the proposed and the anticipated completion, timing and size of the proposed Offering of the Notes, the capped call transactions, the anticipated use of proceeds from the Offering, the closing of the Acquisition, and the potential impact of the foregoing or related transactions on dilution to holders of the common stock and the market price of the common stock or the Notes or the conversion price of the Notes. These forward-looking statements are based on SiTime’s current assumptions, expectations and beliefs and are subject to substantial risks, uncertainties, assumptions and changes in circumstances that may cause SiTime’s actual results, performance or achievements to differ materially from those expressed or implied in any forward-looking statement. These risks include, but are not limited to market risks, trends and conditions. Other risk factors include those that are discussed under the heading “Risk Factors” in SiTime’s Annual Report on Form 10-K for the year ended December 31, 2025 and Quarterly Report on Form 10-Q for the quarter ended March 31, 2026 , and other filings made with the Securities and Exchange Commission. You should not place undue reliance on forward-looking statements in this press release, which speak only as of the date they are made and are qualified in their entirety by reference to the cautionary statements herein."
+    ]
+  },
+  {
     "id": "96aaf5a104e85331cf1f",
     "brand": "SiTime",
     "title": "Why Smart Gas Meters Require Precision Timing",
@@ -1523,6 +1743,23 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "7453eb6b9d6f553177a7",
+    "brand": "SiTime",
+    "title": "SiTime Announces Expiration of Hart-Scott-Rodino Waiting Period",
+    "date": "2026-05-11",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Announces-Expiration-of-Hart-Scott-Rodino-Waiting-Period-05-11-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 11, 2026-- SiTime Corporation (Nasdaq: SITM) (“SiTime” or the “Company”), the Precision Timing company, today announced that the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended (“HSR Act”), expired at 11:59 p.m. Eastern Time on May 8, 2026 , in connection with its pending acquisition of certain assets from Renesas Electronics America Inc. , a subsidiary of Renesas Electron",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 11, 2026-- SiTime Corporation (Nasdaq: SITM) (“SiTime” or the “Company”), the Precision Timing company, today announced that the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended (“HSR Act”), expired at 11:59 p.m. Eastern Time on May 8, 2026 , in connection with its pending acquisition of certain assets from Renesas Electronics America Inc. , a subsidiary of Renesas Electronics Corporation (TSE: 6723) (“Renesas”), pursuant to the previously announced Asset Purchase Agreement dated February 4, 2026 . The expiration of the HSR Act waiting period satisfies a key condition to closing the acquisition (the “Closing”). Completion of the acquisition remains subject to the satisfaction or waiver of other customary closing conditions.",
+      "As previously announced, in connection with the acquisition, SiTime has obtained a financing commitment from Wells Fargo for up to $900 million to fund a portion of the cash consideration, in the form of a 364-day senior secured bridge loan facility (the “Bridge Facility”). Subject to market conditions, SiTime may replace all or a portion of the Bridge Facility with bank or capital markets financing prior to the closing of the acquisition. The Closing is not conditioned on the availability of the Bridge Facility or any alternative financing.",
+      "SiTime is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit http://www.sitime.com .",
+      "Timing is the heartbeat of all electronic systems, ensuring reliable operation over their lifetime. For decades, quartz-based devices, built on non-semiconductor technology, have delivered this critical function, but they struggle in harsh, demanding environments. SiTime’s Precision Timing, based on semiconductor MEMS technology, delivers superior performance, greater resilience, smaller size, and higher reliability. Today, it powers more than 400 applications, including those in high-growth segments such as AI data centers, industrial and humanoid robots, mobile, wearables, IoT, and automated driving.",
+      "The information set forth in this press release contains certain “forward-looking statements,” within the meaning of Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934, which include information concerning the structure, timing, and the Closing, the Company’s cash position and business strategy following the Closing and cash runway, the Company’s plans, objectives, goals, strategies, future revenues, financial position, capital expenditures, and other information that is not historical information. Forward-looking statements can be identified by words such as “outlook,” “forecast,” “estimates,” “expects,” “anticipates,” “projects,” “plans,” “intends,” “believes,” “will,” and variations of such words or similar expressions. All forward-looking statements are based upon current expectations and beliefs and various assumptions. There can be no assurance that the Company will realize these expectations or that these beliefs will prove correct. There are a number of risks and uncertainties that could cause actual results to differ materially from the results expressed or implied by the forward-looking statements contained herein. These include, but are not limited to: the Company’s ability to satisfy closing conditions to the acquisition and related transactions (collectively, the “Transactions”), the timing of the Closing thereof, unexpected costs, charges or expenses resulting from the Transactions, potential adverse reactions or changes to business relationships resulting from announcements relating to the Transactions and the Closing, and the Company’s ability to realize the anticipated benefits of the Transactions. Numerous other factors, many of which are beyond the Company’s control could cause actual results to differ materially from those expressed as forward-looking statements. Other risk factors include those that are discussed under the heading “Risk Factors” in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025 , and other filings made with the Securities and Exchange Commission. Any forward-looking statement speaks only as of the date on which it is made, and the Company undertakes no obligation to update any forward-looking statements to reflect events or circumstances after the date on which it is made or to reflect the occurrence of anticipated or unanticipated events or circumstances. Nothing in this press release should be regarded as a representation by any person that the forward-looking statements set forth therein will be achieved or that any of the contemplated results of such forward-looking statements will be achieved. You should not place undue reliance on forward-looking statements in this press release, which speak only as of the date they are made and are qualified in their entirety by reference to the cautionary statements herein.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20260511730156/en/"
+    ]
+  },
+  {
     "id": "07c46f7a5fa7743da436",
     "brand": "SiTime",
     "title": "2025 Corporate Sustainability Report",
@@ -1556,6 +1793,57 @@ export const manufacturerNews = [
       "The LAN878x and LAN888x PHY transceivers are supported by comprehensive hardware evaluation platforms; SGMII, USB and PCIe ® plug-in boards and Linux ® software drivers.",
       "The LAN878x and LAN888x families are available in limited sampling. To learn more, please contact a Microchip sales representative .",
       "High-res images available through Flickr or editorial contact (feel free to publish):"
+    ]
+  },
+  {
+    "id": "1973a7ed79daad5b45d0",
+    "brand": "SiTime",
+    "title": "SiTime Reports First Quarter 2026 Financial Results",
+    "date": "2026-05-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Reports-First-Quarter-2026-Financial-Results-05-06-2026/default.aspx",
+    "summary": "Q1 Net Revenue Increased 88% to $113.6 Million",
+    "body": [
+      "Q1 Net Revenue Increased 88% to $113.6 Million",
+      "SANTA CLARA, Calif. , May 06, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the first quarter ended March 31, 2026 .",
+      "Net revenue in the first quarter of 2026 was $113.6 million , an increase of 88.3% from $60.3 million in the year ago quarter.",
+      "\"Our strong start to 2026, with revenue growing 88 percent year over year, reflects the scale and momentum of the Precision Timing category we created,” said Rajesh Vashist , CEO of SiTime. “As AI infrastructure and high-performance systems grow, precision timing is becoming a system-level requirement. Here, our differentiated platforms are driving higher ASPs and margins, along with deeper customer engagement. I believe that we are executing from a position of strength for the next phase of SiTime’s growth and am excited about the opportunities ahead.”",
+      "In the first quarter of 2026, GAAP gross profit was $67.0 million , or 59.0% of revenue, GAAP operating expenses were $79.3 million , GAAP loss from operations was $12.3 million , and GAAP net loss was $5.2 million , or $0.20 per diluted share.",
+      "In the first quarter of 2026, non-GAAP gross profit was $73.3 million , or 64.5% of revenue, non-GAAP operating expenses were $41.5 million , non-GAAP income from operations was $31.8 million and non-GAAP net income was $38.9 million , or $1.44 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $788 .7 million on March 31, 2026 .",
+      "SiTime plans to discuss its business outlook as part of today’s scheduled conference call.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on May 4, 2026 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to employment of 42 newly hired individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 41,471 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s Amended and Restated 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its first quarter of 2026 via conference call today, May 6, 2026 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com. Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI data centers, automated driving, industrial and humanoid robots, wearables and IoT.",
+      "This press release and the earnings call referencing this press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but are not limited to our expectations and trends relating to the growth of our new products, our product differentiation and market acceptance of our products, and our ability to accurately forecast our future performance, business and growth. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including SiTime's Annual Report on Form 10-K that has been filed for the year ended December 31, 2025 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Quarterly Report on Form 10-Q for the quarter ended March 31, 2026 and SiTime’s other filings with the Securities and Exchange Commission. Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares due to non-GAAP net income reported."
+    ]
+  },
+  {
+    "id": "adb19b8db94ae0860aac",
+    "brand": "SiTime",
+    "title": "SiTime Boosts GPU Utilization in AI Data Centers with Elite 2 Super-TCXO",
+    "date": "2026-05-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Boosts-GPU-Utilization-in-AI-Data-Centers-with-Elite-2-Super-TCXO-05-04-2026/default.aspx",
+    "summary": "Built for Time Synchronization—Addresses a Cumulative $1.5 Billion Market by 2030",
+    "body": [
+      "Built for Time Synchronization—Addresses a Cumulative $1.5 Billion Market by 2030",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 4, 2026-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced the Elite 2 Super-TCXO ® to increase GPU utilization and compute efficiency in AI data centers by delivering better time synchronization. The product targets a $1.5 billion cumulative market by 2030.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20260504575197/en/",
+      "SiTime’s Elite 2 Super-TCXO delivers sub-nanosecond time synchronization across AI clusters, improving GPU utilization and compute efficiency.",
+      "“Industry reports show GPU utilization in AI clusters can be as low as 20 to 40 percent—a large and largely hidden tax on AI infrastructure,” said Piyush Sevalia , chief business officer at SiTime. “AI workloads are distributed across GPUs in tightly orchestrated time slots. Even small timing errors force wait cycles to avoid data corruption, and in extreme cases can trigger GPU timeouts and system restarts. Poor synchronization directly caps GPU utilization.”",
+      "Sevalia continued, “To address this, the industry is driving towards a target of 10 nanoseconds time synchronization across an AI cluster, down from 1 microsecond today. We collaborated closely with leading AI system architects at hyperscalers and silicon providers and concluded that the right oscillator can significantly improve cluster‑wide synchronization. That’s why we developed the Elite 2 Super-TCXO. The device delivers sub-nanosecond synchronization, 10X better than target, which is enabled by its exceptional thermal and short-term stability. With these characteristics, Elite 2 minimizes time errors between GPUs, unlocking higher system utilization, greater throughput and better performance per watt. This is the result of SiTime leadership and systems thinking, applied to one of AI’s hardest problems.”",
+      "“AI networks must operate with extremely high efficiency to fully utilize expensive GPU resources,” said Sameh Boujelbene, vice president at Dell’Oro Group. “As AI back-end infrastructure refreshes at a much faster cadence than traditional non-accelerated infrastructure, time synchronization accuracy becomes increasingly important to sustaining performance across rapidly evolving data center architectures.”",
+      "Elite 2 Super-TCXO delivers better synchronization in the industry's smallest footprint",
+      "The Elite 2 Super-TCXO is sampling now, with commercial production expected in Q3 2026.",
+      "The Elite 2 Super-TCXO is available in 3.2 mm × 2.5 mm plastic and 5.0 mm × 3.2 mm ceramic packages. Part numbers: SiT5234 , SiT5235 , SiT5434 and SiT5435 .",
+      "SiTime is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI data centers, automated driving, industrial and humanoid robots, wearables and IoT.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20260504575197/en/"
     ]
   },
   {
@@ -1805,6 +2093,24 @@ export const manufacturerNews = [
       "It depends on the deployment environment, but many scenarios are highly suitable. Outdoor-deployed Base Stations (streetlight poles, traffic signal cabinets, bridge structures) are subjected to sustained wind-induced vibration, vehicle-generated ground vibration, and traffic shock, with G-RMS reaching 0.5–2.0g depending on location. The 5G synchronization specification (IEEE 1588 / SyncE) requires timing accuracy better than ±1.5 μs; in urban environments where GNSS signal quality is unstable, vibration-stable holdover capability is the key to maintaining synchronization. The ultra-compact package and low power consumption of the Low G-sensitivity TCXO also directly address the space-constrained and power-budget-sensitive design requirements of Base Station deployments.",
       "Yes, and several automotive scenarios deserve particular attention. Engine vibration and road shock cover broadband vibration from 10–1000 Hz; the higher the speed and the worse the road conditions, the greater the G-RMS. In Automotive systems, the radar front-end (77 GHz / 24 GHz) LO is highly sensitive to phase noise — vibration-induced frequency deviation, amplified through frequency multiplication, directly affects target ranging accuracy and velocity resolution. V2X communication modules require precise timing synchronization, and vibration interference is equally important here. Additionally, automotive components must comply with AEC-Q200; Taitien's Low G-sensitivity TCXO design and qualification process meets automotive-grade requirements.",
       "Discuss your design scenario with a Taitien application engineer and receive a G-sensitivity evaluation tailored to your platform."
+    ]
+  },
+  {
+    "id": "7a7be509a8a2e34a9b6f",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce First Quarter 2026 Financial Results on May 6, 2026",
+    "date": "2026-04-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Corporation-to-Announce-First-Quarter-2026-Financial-Results-on-May-6-2026-04-09-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , April 09, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its first quarter 2026 financial results on Wednesday, May 6, 2026 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , April 09, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its first quarter 2026 financial results on Wednesday, May 6, 2026 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, May 6, 2026 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Register Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI datacenters, automated driving, industrial and humanoid robots, wearables and IoT."
     ]
   },
   {
@@ -2270,6 +2576,21 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "2225d178d31c29245e14",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Morgan Stanley Technology, Media & Telecom Conference on March 4, 2026",
+    "date": "2026-02-26",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-to-Present-at-the-Morgan-Stanley-Technology-Media-Telecom-Conference-on-March-4-2026-02-26-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Feb. 26, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist , and chief financial officer, Beth Howe , will participate at the Morgan Stanley Technology, Media & Telecom Conference to be held at The Palace Hotel in San Francisco, CA. SiTime management is scheduled to host a fireside chat at 12:20 p.m. Pacific Time on Wednesday,",
+    "body": [
+      "SANTA CLARA, Calif. , Feb. 26, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist , and chief financial officer, Beth Howe , will participate at the Morgan Stanley Technology, Media & Telecom Conference to be held at The Palace Hotel in San Francisco, CA. SiTime management is scheduled to host a fireside chat at 12:20 p.m. Pacific Time on Wednesday, March 4, 2026 .",
+      "A live and archived webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI datacenters, automated driving, industrial and humanoid robots, wearables and IoT."
+    ]
+  },
+  {
     "id": "e99fc971167078200c41",
     "brand": "SiTime",
     "title": "What Is G-Sensitivity in Timing Devices?",
@@ -2430,6 +2751,83 @@ export const manufacturerNews = [
       "To learn more about Microchip’s Single Pair Ethernet solutions, visit the company’s website .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "· Application image: www.flickr.com/photos/microchiptechnology/55075347077/sizes/l"
+    ]
+  },
+  {
+    "id": "a4084c05b47f3e5a2589",
+    "brand": "SiTime",
+    "title": "SiTime to Acquire Renesas’ Timing Business",
+    "date": "2026-02-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-to-Acquire-Renesas-Timing-Business-02-04-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. and TOKYO , Feb. 04, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM) (“SiTime” or the “Company”), the Precision Timing company, and Renesas Electronics Corporation (TSE: 6723) (“Renesas”), a premier supplier of advanced semiconductors, today announced that SiTime and Renesas’ consolidated subsidiary, Renesas Electronics America Inc. , have signed a definitive agreement whereby SiTime will acquire certain assets related to Ren",
+    "body": [
+      "SANTA CLARA, Calif. and TOKYO , Feb. 04, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM) (“SiTime” or the “Company”), the Precision Timing company, and Renesas Electronics Corporation (TSE: 6723) (“Renesas”), a premier supplier of advanced semiconductors, today announced that SiTime and Renesas’ consolidated subsidiary, Renesas Electronics America Inc. , have signed a definitive agreement whereby SiTime will acquire certain assets related to Renesas’ timing business. The acquisition accelerates SiTime’s path to $1 billion of revenue as the premier pure-play Precision Timing company with an industry leading portfolio to fully meet customers’ needs for high-performance timing products. Additionally, the companies have signed a partnership MOU to explore SiTime’s MEMS resonator integration into Renesas’ embedded computing products.",
+      "Rajesh Vashist , chairman and CEO of SiTime, said, “This acquisition is a monumental milestone toward fulfilling our vision to transform the timing market and solve our customers’ toughest timing challenges. With Renesas’ timing business, we will increase our clocking portfolio by more than 10x and extend our reach in the fastest growing applications in the timing market, including comms, enterprise and datacenter. Notably, these applications are expected to represent more than 60% of SiTime’s revenue, post-acquisition. We are confident that the acquisition will deliver exceptional value for our shareholders as we build on our strong record of financial performance as underscored by our 2025 results announced today.”",
+      "The business being acquired is the preeminent brand in clocking with a 30-year legacy of highly differentiated clocking products and an enviable financial profile. It has delivered sustained financial performance of approximately 70% gross margin. It serves over 10,000 customers, with nearly 75% of revenue in the AI-Datacenter-Comms segment and the remainder in industrial and automotive. In the 12 months following the close of the transaction, the business is expected to generate $300 million in revenue, catalyzed by SiTime’s sales and go-to-market expertise.",
+      "Hidetoshi Shibata , CEO of Renesas, said, “This transaction allows Renesas to sharpen its focus on embedded compute leadership while ensuring our customers have access to SiTime’s cutting-edge MEMS timing technology. We look forward to exploring opportunities for strategic collaboration with SiTime to deliver integrated solutions that power the next generation of intelligent devices that demand performance and efficiency. This milestone is another step forward toward our 2035 Aspiration and becoming a top-three embedded semiconductor solution supplier. Throughout this process, we remain fully committed to supporting our employees, customers and partners and ensuring a smooth transition.”",
+      "Rajesh Vashist , CEO of SiTime continued, “One of SiTime’s strategies is to integrate our resonators into MCUs and power management ICs, among other SoCs, to provide size, performance and power benefits to semiconductor companies. We are excited about the additional value that could be created for customers and the start of this multi-year revenue opportunity for SiTime.”",
+      "SiTime’s Titan MEMS resonators uniquely enable integration where the bare die can be combined with Renesas’ MCU or SoC die into a single package. This eliminates the complications associated with having the resonator on the system board and also saves space and simplifies design. The resulting next-generation products could unlock new possibilities in many applications in AI datacenters, industrial equipment including robots, ADAS systems in cars, and wearables, where performance, energy efficiency and miniaturization are critical.",
+      "With the acquisition of assets related to Renesas’ timing business, SiTime is substantially increasing its scale across its customer and product portfolio and strengthening its financial profile.",
+      "Under the terms of the asset purchase agreement, SiTime will acquire certain assets related to Renesas’ timing business for $1.5 billion in cash and approximately 4.13 million shares of common stock, $0.0001 par value per share of SiTime, subject to a potential adjustment and a collar determined by the 10-day volume weighted average price (“VWAP”) as of three trading days prior to the execution of the asset purchase agreement. The stock consideration will be paid in the form of newly issued SiTime common stock based on SiTime’s 10-day VWAP as of three trading days prior to closing, subject to a floor price of $308.6686 and a ceiling price of $417.6104 .",
+      "SiTime intends to fund the cash consideration with cash on hand and $900 million of fully committed debt financing from Wells Fargo Bank, N.A . SiTime’s strong cash flows, including following the closing of the transaction, are expected to support rapid de-levering to less than 2x within 24 months post-close. The transaction is not subject to any financing conditions.",
+      "The SiTime and Renesas boards of directors have each unanimously approved the acquisition, which is expected to close by the end of 2026, subject to customary closing conditions and regulatory approvals.",
+      "Hidetoshi Shibata , CEO of Renesas, will join SiTime’s Board of Directors after the close of the transaction.",
+      "Qatalyst Partners is serving as financial advisor to SiTime in connection with the transaction, Cooley LLP is serving as legal counsel and Joele Frank is serving as strategic communications advisor. Wells Fargo Bank, N.A . is providing committed debt financing for the transaction. J.P. Morgan is serving as financial advisor to Renesas and Sidley Austin LLP is serving as legal counsel.",
+      "SiTime Conference Call and Fourth Quarter and Fiscal Year 2025 Results",
+      "SiTime separately announced financial results for the fourth quarter and financial year ended December 31, 2025 . The Company will hold a conference call today, February 4, 2026 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) to discuss this acquisition, the Company’s financial results and Q1 2026 outlook. A presentation related to the acquisition is available in the Events section of SiTime’s Investor Relations website.",
+      "Analysts and investors are invited to attend the conference call using the following information:",
+      "Live webcast: Click Here Register for dial-in number: Register Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit http://www.sitime.com .",
+      "About Precision Timing – Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more demanding environments. MEMS-based Precision Timing delivers greater accuracy, smaller size and resilience. Today, MEMS timing powers over 400 applications, including high-growth ones in AI datacenters, automated driving, industrial and humanoid robots, wearables and IoT.",
+      "About Renesas Electronics Corporation Renesas Electronics Corporation (TSE: 6723) empowers a safer, smarter and more sustainable future where technology helps make our lives easier. A leading global provider of microcontrollers, Renesas combines our expertise in embedded processing, analog, power and connectivity to deliver complete semiconductor solutions. These Winning Combinations accelerate time to market for automotive, industrial, infrastructure and IoT applications, enabling billions of connected, intelligent devices that enhance the way people work and live. Learn more at renesas.com . Follow us on LinkedIn , Facebook , X , YouTube , and Instagram .",
+      "The information set forth in this press release contains certain “forward-looking statements,” within the meaning of Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934, which include information concerning the structure, timing, and completion of the proposed transaction, the Company’s cash position and business strategy following the closing of the transaction and cash runway, the Company’s plans, objectives, goals, strategies, future revenues, financial position, capital expenditures; the anticipated timing of closing and other information that is not historical information. Forward-looking statements can be identified by words such as “outlook,” “forecast,” “estimates,” “expects,” “anticipates,” “projects,” “plans,” “intends,” “believes,” “will,” and variations of such words or similar expressions. All forward-looking statements are based upon current expectations and beliefs and various assumptions. There can be no assurance that the Company will realize these expectations or that these beliefs will prove correct. There are a number of risks and uncertainties that could cause actual results to differ materially from the results expressed or implied by the forward-looking statements contained herein. These include, but are not limited to: the Company’s ability to obtain regulatory approval for, and satisfy closing conditions to, the transactions, the timing of closing thereof, unexpected costs, charges or expenses resulting from the transaction, potential adverse reactions or changes to business relationships resulting from the announcement or completion of the transaction, and the Company’s ability to realize the anticipated benefits of the transactions described herein. Numerous other factors, many of which are beyond the Company’s control could cause actual results to differ materially from those expressed as forward-looking statements. Other risk factors include those that are discussed under the heading “Risk Factors” in the Company’s Annual Report on Form 10-K for the year ended December 31, 2024 and other filings made with the Securities and Exchange Commission. Any forward-looking statement speaks only as of the date on which it is made, and the Company undertakes no obligation to update any forward-looking statements to reflect events or circumstances after the date the on which it is made or to reflect the occurrence of anticipated or unanticipated events or circumstances. Nothing in this press release should be regarded as a representation by any person that the forward-looking statements set forth therein will be achieved or that any of the contemplated results of such forward-looking statements will be achieved. You should not place undue reliance on forward-looking statements in this press release, which speak only as of the date they are made and are qualified in their entirety by reference to the cautionary statements herein.",
+      "Source: SiTime; Renesas Electronics Corporation"
+    ]
+  },
+  {
+    "id": "1cdbdd188674a4b0854f",
+    "brand": "SiTime",
+    "title": "SiTime Reports Fourth Quarter and Fiscal Year 2025 Financial Results",
+    "date": "2026-02-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results-02-04-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Feb. 04, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the fourth quarter and financial year ended December 31, 2025 .",
+    "body": [
+      "SANTA CLARA, Calif. , Feb. 04, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the fourth quarter and financial year ended December 31, 2025 .",
+      "Net revenue in the fourth quarter of 2025 was $113.3 million , a 36% increase from $83.6 million in the prior quarter and an increase of 66% from the year ago period.",
+      "Net revenue for fiscal year 2025 was $326.7 million , an increase of 61% from $202.7 million in fiscal year 2024.",
+      "“Driven by AI, Q4 2025 was the seventh consecutive quarter of over 100% year-over-year growth for our Communications, Enterprise and Datacenter (CED) business,\" said Rajesh Vashist , chairman and CEO of SiTime. \"Growth in both Q4 2025 and FY2025 was broad-based, across all end customer segments, and regions. In addition to 61% year-on-year growth, I am also pleased that we achieved 61.2% gross margin in the fourth quarter, which exceeded the forecast that we made at the beginning of the year. Looking forward into 2026, we expect our broad-based growth to continue, again driven by CED.\"",
+      "In the fourth quarter of 2025, GAAP gross profit was $63.9 million , or 56.4% of revenue, GAAP operating expenses were $62.1 million , GAAP income from operations was $1.8 million , and GAAP net income was $9.2 million , or $0.34 per diluted share.",
+      "In the fourth quarter of 2025, non-GAAP gross profit was $69.4 million , or 61.2% of revenue, non-GAAP operating expenses were $35.5 million , non-GAAP income from operations was $33.9 million and non-GAAP net income was $41.3 million , or $1.53 per diluted share.",
+      "For the twelve months ended December 31, 2025 , GAAP gross profit was $175.0 million , or 53.6% of revenue, GAAP operating expenses were $242.0 million , GAAP loss from operations was $67.0 million , and GAAP net loss was $42.9 million , or $1.72 per diluted share.",
+      "For the twelve months ended December 31, 2025 , non-GAAP gross profit was $193.5 million , or 59.3% of revenue, non-GAAP operating expenses were $135.0 million , non-GAAP income from operations was $58.6 million and non-GAAP net income was $82.6 million , or $3.20 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $808.4 million on December 31, 2025 .",
+      "The company plans to discuss its business outlook as part of today’s scheduled conference call.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, and acquisition-related expenses, which include transaction and certain other cash costs associated with business acquisitions as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on February 2, 2026 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to employment of 26 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 19,373 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Amended and Restated Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its fourth quarter of 2025 via conference call today, February 4, 2026 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release and the earnings call referencing this press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but are not limited to our expectations and trends relating to the growth of our new products, our product differentiation and market acceptance of our products, and our ability to accurately forecast our future performance, business and growth. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including the Form 10-K to be filed for the year ended December 31, 2025 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Annual Report on Form 10-K for the year ended December 31, 2025 and SiTime’s other filings with the Securities and Exchange Commission. Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements."
+    ]
+  },
+  {
+    "id": "de62c440161fba80d8be",
+    "brand": "SiTime",
+    "title": "SiTime Confirms Discussions with Renesas Regarding Potential Acquisition of Renesas’ Timing Business",
+    "date": "2026-02-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Confirms-Discussions-with-Renesas-Regarding-Potential-Acquisition-of-Renesas-Timing-Business-02-03-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Feb. 3, 2026-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today confirmed that it is in discussions with Renesas Electronics Corporation (“Renesas”) regarding a potential acquisition of Renesas’ timing business.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Feb. 3, 2026-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today confirmed that it is in discussions with Renesas Electronics Corporation (“Renesas”) regarding a potential acquisition of Renesas’ timing business.",
+      "No agreement has been reached, and there can be no assurance that any transaction will result from these discussions or on what terms any transaction may occur.",
+      "The Company does not intend to make further comments with respect to the discussions unless and until required to do so.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. All statements contained in this press release that do not relate to matters of historical fact should be considered forward-looking statements, including, without limitation, statements regarding any transaction that the company may pursue, statements regarding future expectations, outcomes or results of the company, goals and objectives, and other similar expressions concerning matters that are not historical facts. The company undertakes no obligation to update or revise any of the forward-looking statements contained herein, whether as a result of new information, future events or otherwise.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20260203844046/en/"
     ]
   },
   {
@@ -2606,6 +3004,25 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "01db8600d2578b2161ea",
+    "brand": "SiTime",
+    "title": "SiTime Expands Board of Directors with the Appointment of Faraj Aalaei",
+    "date": "2026-01-21",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Expands-Board-of-Directors-with-the-Appointment-of-Faraj-Aalaei-01-21-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jan. 21, 2026-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced it is expanding the company’s Board of Directors with the appointment of Mr. Faraj Aalaei , founder, chairman and CEO of Cognichip, Inc.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jan. 21, 2026-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced it is expanding the company’s Board of Directors with the appointment of Mr. Faraj Aalaei , founder, chairman and CEO of Cognichip, Inc.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20260120336374/en/",
+      "Faraj Aalaei , Founder, Chairman and CEO of Cognichip, Inc.",
+      "“Faraj is a proven entrepreneur, having envisioned, built and successfully scaled several semiconductor businesses—Centillium and Aquantia stand out as prime examples of his leadership,” said Rajesh Vashist , chairman and CEO of SiTime. “Faraj’s expertise in AI, networking and communications aligns with SiTime’s ambitions. As of Q3, we have grown our communications, enterprise and data center business (CED) by over 100% year-over-year (YoY) in each of the past 6 quarters, and CED is our fastest-growing segment. I am pleased to welcome him to our board and look forward to benefiting from his guidance as we accelerate our growth.”",
+      "“SiTime is uniquely positioned in the semiconductor industry, focused on addressing the timing complexity of the next generation technologies, especially AI,” said Faraj Aalaei , Chairman and CEO of Cognichip. “As AI workloads scale, performance hinges on Precision Timing—low jitter, tight synchronization, and resilient clocks across distributed systems. SiTime brings the precision and agility AI demands—so customers can move faster without compromising reliability. I am excited to join SiTime’s board of directors as the company further advances its industry leadership.”",
+      "Mr. Aalaei’s exemplary career is marked by groundbreaking contributions as a technology innovator, leading critical advancements from developing the world’s first optical ring communication system to pioneering solutions for cable modems, broadband DSL and autonomous driving Ethernet communications. Holding multiple patents and an honorary doctorate in Engineering, Mr. Aalaei’s academic achievements include degrees from Wentworth Institute of Technology , the University of Massachusetts , and the University of New Hampshire . In 2024, he was honored with the prestigious United States Ellis Island Medal of Honor.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20260120336374/en/"
+    ]
+  },
+  {
     "id": "47a52470af4481b137ea",
     "brand": "Microchip",
     "title": "Microchip Introduces 600V Gate Driver Family for High-Voltage Power Management Applications",
@@ -2648,6 +3065,23 @@ export const manufacturerNews = [
       "Quartz clocks have long kept technology in sync, but modern electronics are pushing them to their limits. Sensitivity to environmental stress and aging calls for timing devices built for a new era.",
       "Semiconductor-based solutions, such as MEMS timing devices, not only meet demands for advanced precision but they are also smaller and more resilient to meet the needs of AI, mobile devices, robotics and autonomous EVs and energy networks. In the race for next-generation tech, mastering time itself delivers a key competitive edge.",
       "This article is based Precision Timing Runs Your Electronics, Even If You Don't Realize It written by Markus Lutz, initially published by Forbes."
+    ]
+  },
+  {
+    "id": "733c28a218325465544a",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Fourth Quarter 2025 Financial Results on February 4, 2026",
+    "date": "2026-01-15",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Corporation-to-Announce-Fourth-Quarter-2025-Financial-Results-on-February-4-2026-01-15-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Jan. 15, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its fourth quarter 2025 financial results on Wednesday, February 4, 2026 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , Jan. 15, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its fourth quarter 2025 financial results on Wednesday, February 4, 2026 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, February 4, 2026 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Register Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 4 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -2705,6 +3139,20 @@ export const manufacturerNews = [
       "The JANPTX devices are available in production quantities. You can purchase directly from Microchip or contact a Microchip sales representative or authorized worldwide distributor .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "· Application image: www.flickr.com/photos/microchiptechnology/54966276214/sizes/l"
+    ]
+  },
+  {
+    "id": "2947211340541b14bb01",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Needham Growth Conference on January 13, 2026",
+    "date": "2026-01-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2026/SiTime-to-Present-at-the-Needham-Growth-Conference-on-January-13-2026-01-08-2026/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Jan. 08, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist , will participate at the 28 th Annual Needham Growth Conference to be held at the Lotte New York Palace Hotel . SiTime management is scheduled to host a fireside chat on Tuesday, January 13, 2026 at 2:15 p.m. EST and will be available to meet with attending investors ",
+    "body": [
+      "SANTA CLARA, Calif. , Jan. 08, 2026 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist , will participate at the 28 th Annual Needham Growth Conference to be held at the Lotte New York Palace Hotel . SiTime management is scheduled to host a fireside chat on Tuesday, January 13, 2026 at 2:15 p.m. EST and will be available to meet with attending investors throughout the day.",
+      "A live and archived audio webcast of the company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -2859,6 +3307,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "46f4b42fe23dcfca7600",
+    "brand": "SiTime",
+    "title": "SiTime Takes on GNSS Threats, Unveiling Jamming- and Spoofing-Resilient Precision Timing Solution",
+    "date": "2025-12-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Takes-on-GNSS-Threats-Unveiling-Jamming-and-Spoofing-Resilient-Precision-Timing-Solution-12-03-2025/default.aspx",
+    "summary": "Endura Super-TCXO Delivers Superior Holdover and Ruggedized Performance for Aerospace, Defense and Industrial Applications",
+    "body": [
+      "Endura Super-TCXO Delivers Superior Holdover and Ruggedized Performance for Aerospace, Defense and Industrial Applications",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 3, 2025-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today launched the Endura® temperature compensated oscillator (Super-TCXO ® ), ENDR-TTT , for position, navigation and timing (PNT) applications. Engineered for superior holdover – uninterrupted operation when GNSS is not available – and resistance to jamming and spoofing, ENDR-TTT is an ultra-stable, low-power product for GNSS receivers in aerospace, defense, and industrial markets.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20251203819068/en/",
+      "Engineered for superior holdover – uninterrupted operation when GNSS is not available – and resistance to jamming and spoofing, ENDR-TTT is an ultra-stable, low-power product for GNSS receivers in aerospace, defense, and industrial markets.",
+      "“SiTime’s Endura Super-TCXO, ENDR-TTT, allows us to create a multi-layer anti-spoofing methodology,” said Paul McBurney , GNSS expert, CTO and co-founder at OneNav. “The first layer minimizes the search window, preventing spoofing because signals outside the window are never tracked. The second layer addresses exceptionally large search windows, such as in first acquisition, where spoofers can be tracked. In this case, the spoofer signals can be identified and removed due to SiTime’s ultra-stable reference clock.”",
+      "When GNSS signals are dropped due to unavailability or degradation—including signal jamming or extreme environmental conditions—holdover maintains timing stability locally to enable uninterrupted network operation. The ENDR-TTT Endura Super-TCXO provides up to 20x longer holdover and 20x better PNT accuracy, dramatically improving spoofing resistance.",
+      "“SiTime’s ENDR-TTT Endura Super-TCXO accelerates GNSS recovery by narrowing the resynchronization window, reducing spoofing and setting a new standard for ruggedized Precision Timing,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Our latest product delivers a powerful combination of superior performance, low power, and small size, that leads the industry for PNT applications.”",
+      "Additional features for SiTime ENDR-TTT Endura Super-TCXO include:",
+      "SiTime’s ENDR-TTT is sampling now. Mass production is expected in 1Q2026.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20251203819068/en/"
+    ]
+  },
+  {
     "id": "c6be4dcc75a57c3bff14",
     "brand": "Microchip",
     "title": "Microchip Halves the Power Required to Measure How Much Power Portable Devices Consume",
@@ -2910,6 +3380,21 @@ export const manufacturerNews = [
       "As we head into the holiday season, SiTime is excited to prioritize global volunteering, bringing employees together to make a meaningful impact aligned with health and wellbeing, education and environmental sustainability. From in-person events in Malaysia, the Netherlands and Santa Clara to virtual opportunities spanning continents, we’re focused on creating local impact where we live and work. Our employees are more passionate than ever to help our communities. With food insecurity top of mind, our November canned food drive is in full swing. In December, we’ll continue the momentum with toy drives in Santa Clara and Ukraine.",
       "Thanksgiving also offers us a chance to be gentle with ourselves. Traditions may look different, and that’s okay. Giving yourself permission to simplify, rest or celebrate in new ways is its own form of compassion. When we practice kindness toward ourselves, we naturally have more to give to others.",
       "This season, may we celebrate the goodness that continues to thrive around us. Together, we’re proving that small actions create big change. Let’s notice the helpers, be the encouragers, and share the warmth that makes Thanksgiving meaningful. Kindness—quiet, steady and beautifully contagious—remains one of our greatest sources of hope."
+    ]
+  },
+  {
+    "id": "548715a8c57b3489a3ea",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the UBS Global Technology and AI Conference",
+    "date": "2025-11-20",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-to-Present-at-the-UBS-Global-Technology-and-AI-Conference-11-20-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 20, 2025-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s CEO, Rajesh Vashist , and CFO, Beth Howe , will participate at the UBS Global Technology and AI Conference to be held at the Phoenician Hotel in Scottsdale, AZ. SiTime management is scheduled to host a fireside chat at 1:35 p.m. MST on Tuesday, December 2, 2025 .",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 20, 2025-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s CEO, Rajesh Vashist , and CFO, Beth Howe , will participate at the UBS Global Technology and AI Conference to be held at the Phoenician Hotel in Scottsdale, AZ. SiTime management is scheduled to host a fireside chat at 1:35 p.m. MST on Tuesday, December 2, 2025 .",
+      "A live and archived webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20251119472054/en/"
     ]
   },
   {
@@ -2977,6 +3462,32 @@ export const manufacturerNews = [
       "By combining reliable technical and sourcing information, the MCP Server can enhance design productivity, streamline automation and empower engineers to develop faster and make more informed decisions.",
       "This launch underscores Microchip’s ongoing commitment to advancing digital transformation and AI enablement across enterprise ecosystems. The Microchip MCP Server is publicly available at no cost to the user. Visit the website to access the endpoint HTML and get started: http://www.microchip.com/en-us/resources/model-context-protocol-server",
       "Resources High-res images available through Flickr or editorial contact (feel free to publish):"
+    ]
+  },
+  {
+    "id": "ed582ff94705a2a05156",
+    "brand": "SiTime",
+    "title": "SiTime Reports Third Quarter 2025 Financial Results",
+    "date": "2025-11-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Reports-Third-Quarter-2025-Financial-Results-11-05-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Nov. 05, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the third quarter ended September 30, 2025 .",
+    "body": [
+      "SANTA CLARA, Calif. , Nov. 05, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the third quarter ended September 30, 2025 .",
+      "Net revenue in the third quarter of 2025 was $83.6 million , as compared to $57.7 million in the year ago quarter.",
+      "“AI growth powered milestone revenue of $83.6 million in the third quarter with increased adoption of our high-performance, resilient and reliable Precision Timing solutions,” said Rajesh Vashist , chairman and CEO of SiTime. “Given the strength of our Communications-Enterprise-Datacenter business, we expect our rapid growth to continue in upcoming quarters, and to exceed 50% year-over-year for 2025.”",
+      "In the third quarter of 2025, GAAP gross profit was $44.7 million , or 53.5% of revenue, GAAP operating expenses were $60.7 million , GAAP loss from operations was $16.0 million , and GAAP net loss was $8.0 million , or $0.31 per diluted share.",
+      "In the third quarter of 2025, non-GAAP gross profit was $49.1 million , or 58.8% of revenue, non-GAAP operating expenses were $33.7 million , non-GAAP income from operations was $15.4 million and non-GAAP net income was $23.4 million , or $0.87 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $809 .6 million on September 30, 2025 .",
+      "The company plans to discuss its business outlook as part of today’s scheduled conference call.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on November 3, 2025 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to employment of 19 newly hired individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 27,923 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Amended and Restated Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its third quarter of 2025 via conference call today, November 5, 2025 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release and the earnings call referencing this press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but are not limited to our expectations and trends relating to the growth of our new products, our product differentiation and market acceptance of our products, and our ability to accurately forecast our future performance, business and growth. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including SiTime's Annual Report on Form 10-K that has been filed for the year ended December 31, 2024 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Quarterly Report on Form 10-Q for the quarter ended September 30, 2025 and SiTime’s other filings with the Securities and Exchange Commission. Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares due to non-GAAP net income reported.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares due to non-GAAP net income reported."
     ]
   },
   {
@@ -3107,6 +3618,26 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "9ef60055fc1db1724299",
+    "brand": "SiTime",
+    "title": "SiTime Appoints Ganesh Moorthy to Board of Directors; Tom Yiu Steps Down",
+    "date": "2025-10-17",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Appoints-Ganesh-Moorthy-to-Board-of-Directors-Tom-Yiu-Steps-Down-10-17-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 17, 2025-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced that Ganesh Moorthy has been appointed to the company’s Board of Directors, succeeding Tom Yiu .",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 17, 2025-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced that Ganesh Moorthy has been appointed to the company’s Board of Directors, succeeding Tom Yiu .",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20251017480925/en/",
+      "Ganesh Moorthy , president and CEO at Microchip Technology Inc., until his retirement in November 2024 .",
+      "“Tom Yiu’s more than four decades of experience in the global semiconductor industry have been invaluable to SiTime. Under his guidance, our company grew from approximately $280 million market cap at the IPO in 2019 to over $7 billion market cap today,” said chairman and CEO Rajesh Vashist . “Tom’s insights and his experience working with six companies and board positions have boosted our leadership in Precision Timing. On behalf of the SiTime team and stakeholders, I express our gratitude for Tom’s many contributions. As we enter our next phase of growth, I am excited to welcome Ganesh Moorthy , whose expertise in scaling an organization to multi-billion-dollar revenue will be a tremendous asset.”",
+      "Ganesh Moorthy served as CEO, president and board member at Microchip Technology Inc. until his retirement at the end of November 2024 . He was appointed as president and CEO of Microchip in March 2021 and joined Microchip's Board of Directors in January 2021 . Prior to this role, he held several senior executive positions at Microchip, including COO and executive vice president of various Microchip businesses. Before joining Microchip in 2001, he held successive engineering and executive leadership roles at Intel over a period of 19 years.",
+      "“Joining SiTime's board comes at a pivotal moment of growth and expansion for the company,” said Ganesh Moorthy , retired president and CEO of Microchip. “SiTime is not just disrupting a century-old industry—it has created the Precision Timing category and is setting the standard for what's possible in timing technology to meet the demands of AI and data centers, robotics, mobile, automotive, intelligent IoT devices and others. In advanced digital electronics, timing and clock ICs play a critical role by delivering precise signals that coordinate data flow—acting like a metronome to ensure synchronized processing and transmission, and helping prevent errors in fast, complex systems.”",
+      "Mr. Moorthy currently serves as the chair of the Board of Directors for Ralliant, a global test and measurement and safety and sensor systems company. He also serves on the Board of Directors of Celanese, a global chemical and specialty materials company, and on the Board of Directors of Ayar Labs , a private venture-funded company that is the leader in optical interconnect solutions for large-scale AI workloads.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20251017480925/en/"
+    ]
+  },
+  {
     "id": "81ad73ed121f60f97a89",
     "brand": "Microchip",
     "title": "SkyWire™ Technology From Microchip Makes It Easier to Align and Compare Clocks Within Nanoseconds Across Geographic Locations",
@@ -3146,6 +3677,24 @@ export const manufacturerNews = [
       "Pricing and Availability Switchtec Gen 6 PCIe switches are available for sampling to qualified customers. Contact a Microchip sales representative or authorized worldwide distributor for more information.",
       "Resources High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is committed to making innovative design easier through total system solutions that address critical challenges at the intersection of emerging technologies and durable end markets. Its easy-to-use development tools and comprehensive product portfolio support customers throughout the design process, from concept to completion. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support and delivers solutions across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "c90ac71c2a6baba72911",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Third Quarter 2025 Financial Results on November 5, 2025",
+    "date": "2025-10-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Corporation-to-Announce-Third-Quarter-2025-Financial-Results-on-November-5-2025-10-08-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 8, 2025-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its third quarter 2025 financial results on Wednesday, November 5, 2025 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 8, 2025-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its third quarter 2025 financial results on Wednesday, November 5, 2025 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, November 5, 2025 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Register Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20251008075186/en/"
     ]
   },
   {
@@ -3267,6 +3816,31 @@ export const manufacturerNews = [
       "The LAN9645xF and LAN9645xS switches are now available in limited sample quantities. You can purchase directly from Microchip or contact a Microchip sales representative or authorized worldwide distributor .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is committed to making innovative design easier through total system solutions that address critical challenges at the intersection of emerging technologies and durable end markets. Its easy-to-use development tools and comprehensive product portfolio support customers throughout the design process, from concept to completion. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support and delivers solutions across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "658664e560eab10b1b5b",
+    "brand": "SiTime",
+    "title": "SiTime Enters $4B Resonator Market with Titan Platform™",
+    "date": "2025-09-17",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Enters-4B-Resonator-Market-with-Titan-Platform-09-17-2025/default.aspx",
+    "summary": "Titan Is the Timing Market's Smallest Resonator and Enables the Highest Levels of Integration",
+    "body": [
+      "Titan Is the Timing Market's Smallest Resonator and Enables the Highest Levels of Integration",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 17, 2025-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today launched the Titan Platform™ , a breakthrough family of MEMS resonators that are at least 4x smaller than the smallest legacy quartz alternatives. Titan enables unprecedented miniaturization and integration in small, battery-powered, connected devices, powering the next wave of innovation in wearables, medical devices, smart home and industrial IoT. Titan expands SiTime’s Serviceable Addressable Market (SAM) by $400 million now, growing to $1 billion annually within three years.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20250917202887/en/",
+      "Titan is built on SiTime’s sixth-generation MEMS technology, FujiMEMS™, delivering unmatched size, performance and reliability.",
+      "“Titan fulfills our vision of being the only provider of complete timing components— oscillators, clocks and now, resonators,” said Rajesh Vashist , CEO of SiTime. “Titan is the result of over a decade of innovation in MEMS design, materials science and semiconductor process engineering. SiTime's proprietary MEMS technology, now in its sixth generation with FujiMEMS™, is the foundation for Titan, which is years ahead of competitors. By integrating resonators into SoCs, MCUs, and wireless chip packages at scale, customers can capture more system value and revenue with their products. This integration is transformative for the entire electronics industry.”",
+      "Built for Integration. Designed for Disruption.",
+      "In electronic systems, resonators are the heartbeat of the clock tree. Titan offers two flexible implementation paths:",
+      "This flexibility allows OEMs and semiconductor partners to shrink product size and add new features for superior designs.",
+      "Titan is engineered for the most demanding edge applications:",
+      "“SiTime’s Titan resonators are a game-changer,” said Scott Hanson , founder and CTO of Ambiq. “Our partnership with SiTime allows us to deliver a uniquely integrated solution—combining ultra-low power processing with Precision Timing. This collaboration empowers our customers to build intelligent, connected products that push the boundaries of what’s possible, especially in Edge AI applications where performance and efficiency are critical.”",
+      "Titan is built on SiTime’s sixth-generation MEMS technology, FujiMEMS™, delivering unmatched performance and reliability compared to legacy quartz resonators:",
+      "This press release may contain forward-looking statements regarding future events within the meaning of the federal securities laws. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to, any statement that may predict, forecast, indicate, or imply future events results, or achievements; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission. More information about these and other risks that may impact our business is set forth in our Annual Report on Form 10-K, Quarterly Reports on Form 10-Q, and other documents filed by us from time to time with the Securities and Exchange Commission. All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20250917202887/en/"
     ]
   },
   {
@@ -3485,6 +4059,66 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "5160be7eb93e54eeb89b",
+    "brand": "SiTime",
+    "title": "SiTime Reports Second Quarter 2025 Financial Results",
+    "date": "2025-08-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Reports-Second-Quarter-2025-Financial-Results-08-06-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Aug. 6, 2025-- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the second quarter ended June 30, 2025 .",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Aug. 6, 2025-- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the second quarter ended June 30, 2025 .",
+      "Net revenue in the second quarter of 2025 was $69.5 million , as compared to $43.9 million in the year ago quarter.",
+      "“SiTime’s continued momentum across our end markets demonstrates that our focus on high performance applications is working,\" said Rajesh Vashist , CEO and chairman of SiTime. \"Revenue from our Communications, Enterprise, and Data Center market (CED) grew 137% year over year, fueled by AI that created strong demand for our Precision Timing solutions.\"",
+      "In the second quarter of 2025, GAAP gross profit was $36.1 million , or 51.9% of revenue, GAAP operating expenses were $60.7 million , GAAP loss from operations was $24.6 million , and GAAP net loss was $20.2 million , or $0.84 per diluted share.",
+      "In the second quarter of 2025, non-GAAP gross profit was $40.5 million , or 58.2% of revenue, non-GAAP operating expenses were $33.3 million , non-GAAP income from operations was $7.2 million and non-GAAP net income was $11.6 million , or $0.47 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $796.7 million on June 30, 2025 .",
+      "The company plans to discuss its business outlook as part of today’s scheduled conference call.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on August 4, 2025 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to employment of 24 newly hired individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 50,654 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Amended and Restated Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its second quarter of 2025 via conference call today, August 6, 2025 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release and the earnings call referencing this press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but are not limited to our expectations and trends relating to the growth of our new products, our product differentiation and market acceptance of our products, and our ability to accurately forecast our future performance, business and growth. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including SiTime's Annual Report on Form 10-K that has been filed for the year ended December 31, 2024 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Quarterly Report on Form 10-Q for the quarter ended June 30, 2025 and SiTime’s other filings with the Securities and Exchange Commission . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements.",
+      "Unaudited GAAP Condensed Consolidated Statements of Operations",
+      "Net loss attributable to common stockholders and comprehensive loss",
+      "Net loss per share attributable to common stockholders, basic",
+      "Net loss per share attributable to common stockholders, diluted",
+      "Weighted-average shares used to compute basic net loss per share",
+      "Weighted-average shares used to compute diluted net loss per share",
+      "Unaudited GAAP Condensed Consolidated Statements of Operations",
+      "Net loss attributable to common stockholders and comprehensive loss",
+      "Net loss per share attributable to common stockholders, basic",
+      "Net loss per share attributable to common stockholders, diluted",
+      "Weighted-average shares used to compute basic net loss per share",
+      "Weighted-average shares used to compute diluted net loss per share",
+      "Unaudited Reconciliation of Non-GAAP Adjustments",
+      "Reconciliation of GAAP gross profit and margin to non-GAAP",
+      "Reconciliation of GAAP operating expenses to non-GAAP",
+      "GAAP sales, general and administrative expenses",
+      "Non-GAAP sales, general and administrative expenses",
+      "Reconciliation of GAAP loss from operations to non-GAAP income (loss) from operations",
+      "Non-GAAP income (loss) from operations as a percentage of revenue",
+      "Reconciliation of GAAP net loss to non-GAAP net income",
+      "Weighted-average shares used to compute diluted net income per share (1)",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares due to non-GAAP net income reported.",
+      "Unaudited Reconciliation of Non-GAAP Adjustments",
+      "Reconciliation of GAAP gross profit and margin to non-GAAP",
+      "Reconciliation of GAAP operating expenses to non-GAAP",
+      "GAAP sales, general and administrative expenses",
+      "Non-GAAP sales, general and administrative expenses",
+      "Reconciliation of GAAP loss from operations to non-GAAP income (loss) from operations",
+      "Non-GAAP income (loss) from operations as a percentage of revenue",
+      "Reconciliation of GAAP net loss to non-GAAP net income",
+      "Weighted-average shares used to compute diluted net income per share (1)",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares due to non-GAAP net income reported.",
+      "Unaudited GAAP Condensed Consolidated Balance Sheets",
+      "Short-term investments in held-to-maturity securities",
+      "Accrued expenses and other current liabilities",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20250806262067/en/"
+    ]
+  },
+  {
     "id": "819214a2a19127d56cf4",
     "brand": "SiTime",
     "title": "Precision Timing & Evolution of Transport",
@@ -3666,6 +4300,24 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "d70e8258ae308093a1ef",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Second Quarter 2025 Financial Results on August 6, 2025",
+    "date": "2025-07-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Corporation-to-Announce-Second-Quarter-2025-Financial-Results-on-August-6-2025-07-09-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jul. 9, 2025-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its second quarter 2025 financial results on Wednesday, August 6, 2025 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jul. 9, 2025-- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its second quarter 2025 financial results on Wednesday, August 6, 2025 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, August 6, 2025 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Register Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20250709749184/en/"
+    ]
+  },
+  {
     "id": "6a108d3c1cb6778dbca4",
     "brand": "SiTime",
     "title": "Summer Series: Precision Timing for Automotive",
@@ -3745,6 +4397,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "7a10c11ae2db00507eac",
+    "brand": "SiTime",
+    "title": "SiTime Enhances AI Data Center Performance and Utilization with TimeFabric Software Suite",
+    "date": "2025-06-30",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Enhances-AI-Data-Center-Performance-and-Utilization-with-TimeFabric-Software-Suite-06-30-2025/default.aspx",
+    "summary": "End-to-End Hardware and Software Solution Delivers the Most Accurate and Reliable Timing for Data Centers, Networking and Communication Systems",
+    "body": [
+      "End-to-End Hardware and Software Solution Delivers the Most Accurate and Reliable Timing for Data Centers, Networking and Communication Systems",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jun. 30, 2025-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced its TimeFabric™ software suite . TimeFabric, combined with SiTime’s oscillators and clocks, delivers up to 9X more accurate time synchronization than quartz-based solutions, enabling higher system performance and utilization in AI data centers. The TimeFabric software suite consists of two modules: IEEE 1588 standards-compliant synchronization software, as well as proprietary technology to extend critical holdover performance to 24 hours.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20250630891790/en/",
+      "TimeFabric, combined with SiTime’s oscillators and clocks, delivers up to 9X more accurate time synchronization than quartz-based solutions, enabling higher system performance and utilization in AI data centers – under harsh environmental conditions.",
+      "“At SiTime, we help our customers resolve their complex timing problems for the world’s most advanced technologies,” said Rajesh Vashist , chairman and CEO of SiTime. “As the only semiconductor company exclusively focused on Precision Timing, we deliver a comprehensive portfolio of solutions—including our innovative oscillators, clocks, and now, TimeFabric software. By partnering with SiTime, customers can accelerate their time to market, enhance product reliability, and extend product lifecycles. With the introduction of TimeFabric, SiTime further strengthens its role as an indispensable partner, delivering enduring value to our customers and driving our leadership in the timing industry.”",
+      "In addition to AI data center applications such as smart network interface cards (SmartNIC), switches, routers and accelerators, TimeFabric can also be used in 5G infrastructure, including remote radio units and base stations, fixed wireless access (FWA) equipment and core network equipment.",
+      "The TimeFabric software suite has two software modules:",
+      "TimeFabric is now available for SiTime OCXOs, TCXOs and network synchronizers.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events within the meaning of the federal securities laws. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to, any statement that may predict, forecast, indicate, or imply future events results, or achievements; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our Annual Report on Form 10-K, Quarterly Reports on Form 10-Q, and other documents filed by us from time to time with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20250630891790/en/"
+    ]
+  },
+  {
     "id": "a61bd573a48d718fda06",
     "brand": "SiTime",
     "title": "Summer Series: Precision Timing for Industry & Robotics",
@@ -3757,6 +4431,38 @@ export const manufacturerNews = [
       "The synchronized networks powering advanced robotics, machine vision and factory automation rely on unwavering accuracy. Without it, there are significant risks of failures, production halts and safety compromises. As industrial and robotics systems become increasingly complex and interconnected, Precision Timing remains the heartbeat. Unlike traditional quartz timing solutions that are more susceptible to shock, vibration and extreme temperatures, MEMS-based Precision Timing ensures greater resiliency in a smaller footprint.",
       "Here are a few insightful articles that delve into industrial and robotics applications:",
       "Our Summer Series continues next week to uncover Precision Timing’s importance in other groundbreaking technological fields. You can find more information on Precision Timing in Industrial and Robotics applications by visiting our Industrial page ."
+    ]
+  },
+  {
+    "id": "a348795910fae65d349f",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Completion of Follow-on Public Offering",
+    "date": "2025-06-27",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Corporation-Announces-Completion-of-Follow-on-Public-Offering-06-27-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , June 27, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced the completion of its follow-on public offering of 2,012,500 shares of its common stock, including the full exercise of the underwriters’ option to purchase additional shares, at a price to the public of $200.00 per share. After deducting underwriting discounts and commissions and estimated offering expenses payable by Si",
+    "body": [
+      "SANTA CLARA, Calif. , June 27, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced the completion of its follow-on public offering of 2,012,500 shares of its common stock, including the full exercise of the underwriters’ option to purchase additional shares, at a price to the public of $200.00 per share. After deducting underwriting discounts and commissions and estimated offering expenses payable by SiTime, the net proceeds to SiTime were approximately $387.4 million .",
+      "UBS Investment Bank and Stifel were joint lead book-running managers for the offering. Needham & Company and Goldman Sachs & Co. LLC were joint book-running managers for the offering. Raymond James and Roth Capital Partners were co-managers for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry."
+    ]
+  },
+  {
+    "id": "98d97e986326fe5021d0",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Pricing of Follow-on Public Offering",
+    "date": "2025-06-26",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Corporation-Announces-Pricing-of-Follow-on-Public-Offering-06-26-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , June 26, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced the pricing of its follow-on public offering of 1,750,000 shares of its common stock at a price to the public of $200.00 per share. The gross proceeds of the offering to SiTime, before deducting underwriting discounts and commissions and other offering expenses, are expected to be $350 million , excluding any exercise of ",
+    "body": [
+      "SANTA CLARA, Calif. , June 26, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced the pricing of its follow-on public offering of 1,750,000 shares of its common stock at a price to the public of $200.00 per share. The gross proceeds of the offering to SiTime, before deducting underwriting discounts and commissions and other offering expenses, are expected to be $350 million , excluding any exercise of the underwriters’ option. The offering is expected to close on June 27, 2025, subject to customary closing conditions.",
+      "SiTime has granted the underwriters a 30-day option to purchase up to 262,500 additional shares of its common stock at the public offering price, less underwriting discounts and commissions.",
+      "UBS Investment Bank and Stifel are joint lead book-running managers for the offering. Needham & Company and Goldman Sachs & Co. LLC are joint book-running managers for the offering. Raymond James and Roth Capital Partners are co-managers for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry.",
+      "This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including statements relating to SiTime’s expectations regarding the public offering. SiTime cautions investors not to place undue reliance on the forward-looking statements contained in this release. These statements are subject to significant risks and uncertainties, and actual results could differ materially from those projected. These risks and uncertainties include, without limitation, risks and uncertainties related to market conditions and that the closing of the offering is subject to the satisfaction of customary closing conditions. Risks and uncertainties relating to SiTime and its business can be found in the “Risk Factors” section of SiTime’s Form 10-Q for the quarter ended March 31, 2025 , filed with the SEC on May 8, 2025 , and in the preliminary prospectus supplement related to the public offering filed with the SEC on June 24, 2025 . SiTime undertakes no duty or obligation to update any forward-looking statements contained in this release as a result of new information, future events or changes in SiTime’s expectations, except as required by law."
     ]
   },
   {
@@ -3778,6 +4484,22 @@ export const manufacturerNews = [
       "The SA15-28 DC-DC power converter and SF100-28 external EMI filter are now available to purchase. You can purchase directly from Microchip or contact a Microchip sales representative or authorized worldwide distributor .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control and processing solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve over 100,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "a064d7bc0d64dbd3d1ea",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Launch of Follow-on Public Offering",
+    "date": "2025-06-24",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Corporation-Announces-Launch-of-Follow-on-Public-Offering-06-24-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , June 24, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, announced today it has publicly filed a preliminary prospectus supplement with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of $350,000,000 of shares of its common stock. In addition, SiTime intends to grant the underwriters a 30-day option to purchase up to an aggregate of an additional $52",
+    "body": [
+      "SANTA CLARA, Calif. , June 24, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, announced today it has publicly filed a preliminary prospectus supplement with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of $350,000,000 of shares of its common stock. In addition, SiTime intends to grant the underwriters a 30-day option to purchase up to an aggregate of an additional $52,500,000 of shares of its common stock. The offering is subject to market conditions, and there can be no assurance as to whether or when the offering may be completed or as to the actual size or terms of the offering.",
+      "UBS Investment Bank and Stifel are joint lead book-running managers for the offering. Needham & Company is also a joint book-running manager for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3.5 billion devices shipped, SiTime is changing the timing industry.",
+      "This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including statements relating to SiTime’s expectations regarding the proposed public offering. SiTime cautions investors not to place undue reliance on the forward-looking statements contained in this release. These statements are subject to significant risks and uncertainties and actual results could differ materially from those projected. These risks and uncertainties include, without limitation, risks and uncertainties related to market conditions, the risk that the proposed public offering will not be consummated on the terms or in the amounts contemplated or otherwise, and the satisfaction of customary closing conditions related to the proposed public offering. Risks and uncertainties relating to SiTime and its business can be found in the “Risk Factors” section of SiTime’s Form 10-Q for the quarter ended March 31, 2025, filed with the SEC on May 8, 2025, and in the preliminary prospectus supplement related to the proposed public offering filed with the SEC on June 24, 2025. SiTime undertakes no duty or obligation to update any forward-looking statements contained in this release as a result of new information, future events or changes in SiTime’s expectations, except as required by law."
     ]
   },
   {
@@ -3974,6 +4696,31 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "06616595a43bcabdafc9",
+    "brand": "SiTime",
+    "title": "SiTime Reports First Quarter 2025 Financial Results",
+    "date": "2025-05-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Reports-First-Quarter-2025-Financial-Results-05-07-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , May 07, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the first quarter ended March 31, 2025 .",
+    "body": [
+      "SANTA CLARA, Calif. , May 07, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the first quarter ended March 31, 2025 .",
+      "Net revenue in the first quarter of 2025 was $60.3 million , as compared to $33.0 million in the year ago quarter.",
+      "“Our Q1 revenue growth of 83% year-over-year highlights the strength of our business across our end markets,” said Rajesh Vashist , CEO and chairman of SiTime. \"Customer enthusiasm for our newest products, including the Elite RF Super-TCXO and Symphonic mobile clock generator, underscore our Precision Timing leadership from the datacenter to the edge. We anticipate continued strong growth in Q2.”",
+      "In the first quarter of 2025, GAAP gross profit was $30.3 million , or 50.3% of revenue, GAAP operating expenses were $58.4 million , GAAP loss from operations was $28.1 million , and GAAP net loss was $23.9 million , or $1.01 per diluted share.",
+      "In the first quarter of 2025, non-GAAP gross profit was $34.6 million , or 57.4% of revenue, non-GAAP operating expenses were $32.5 million , non-GAAP income from operations was $2.1 million and non-GAAP net income was $6.3 million , or $0.26 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $398 .9 million on March 31, 2025 . The first quarter of 2025 also included a payment of $5.0 million related to the Aura transaction.",
+      "The company plans to discuss its business outlook as part of today’s scheduled conference call.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on May 5, 2025 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to employment of 15 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 47,238 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Amended and Restated Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its first quarter of 2025 via conference call today, May 7, 2025 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but not limited to the impact of acquisitions. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including SiTime's Annual Report on Form 10-K that has been filed for the fiscal year ended December 31, 2024 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Quarterly Report on Form 10-Q for the fiscal period ending March 31, 2025 and SiTime’s other filings with the Securities and Exchange Commission . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements.",
+      "(1) Non-GAAP diluted weighted average shares are calculated using the treasury stock method and differ from GAAP diluted weighted average shares due to non-GAAP net income reported."
+    ]
+  },
+  {
     "id": "0488ba05b28af2044efe",
     "brand": "SiTime",
     "title": "Smarter Clock Generator for 5G & GNSS Designs",
@@ -3994,6 +4741,27 @@ export const manufacturerNews = [
       "Engineered for Real-World Conditions Maintains performance across –30°C to +90°C with strong resilience to airflow and thermal shock.",
       "As technology advances, driven by AI, the Symphonic clock generator is built to support this shift. Precision timing is a critical enabler —offering designers a practical path to highly resilient wireless performance.",
       "Ready to simplify your timing architecture while improving precision? Learn more about how the Symphonic clock generator (SiT30100) fits into your next-gen design."
+    ]
+  },
+  {
+    "id": "3a55709a0fa6a62400d3",
+    "brand": "SiTime",
+    "title": "SiTime Symphonic Mobile Clock Generator Enables Advanced Wireless Connectivity",
+    "date": "2025-05-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Symphonic-Mobile-Clock-Generator-Enables-Advanced-Wireless-Connectivity-05-06-2025/default.aspx",
+    "summary": "SiT30100 Delivers Superior Thermal Resilience in a Tiny Footprint; Unlocks $2 Billion SAM Over the Next Five Years",
+    "body": [
+      "SiT30100 Delivers Superior Thermal Resilience in a Tiny Footprint; Unlocks $2 Billion SAM Over the Next Five Years",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 6, 2025-- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced Symphonic ™ , its first mobile clock generator with an integrated MEMS resonator (SiT30100). Symphonic provides accurate and resilient clock signals for 5G and GNSS chipsets and enables efficient power consumption in mobile and IoT devices such as smartphones, tablets, laptops, and asset trackers. This product unlocks a cumulative $2 billion served addressable market (SAM) in the next five years.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20250506093502/en/",
+      "Symphonic SiT30100 delivers superior thermal resilience in a tiny footprint; unlocks $2 billion SAM over the next five years.",
+      "“Every generation of mobile devices becomes smarter, delivering greater functionality, personalization and automation,” said Rajesh Vashist , CEO and chairman of SiTime. “Timing devices must withstand thermal and mechanical stressors as processing and connectivity speeds increase. Our newest mobile clock generator delivers the precision timing required for advanced connectivity of next-generation mobile devices.”",
+      "The Symphonic clock generator has an integrated MEMS resonator and provides the functionality of up to four discrete timing devices. This approach simplifies system design, reducing space on the board. An integrated temperature sensor delivers accurate information that is used by compensation algorithms to provide superior stability. This enables better GPS accuracy and faster lock time at the system level, delivering a more stable performance under harsh environmental conditions.",
+      "“Ensuring that wireless and GPS protocol-dependent systems and services run reliably is essential for meeting the requirements of increasingly sophisticated wireless devices and use cases,” said Dave Altavilla , president and principal analyst at HotTech Vision & Analysis. “SiTime’s new clock generator is an example of how precision timing technology is a critical enabler of AI-first mobile experiences.”",
+      "The Symphonic mobile clock generator is available now.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20250506093502/en/"
     ]
   },
   {
@@ -4201,6 +4969,23 @@ export const manufacturerNews = [
       "The MCP16701 device is available for $3.00 each in 10,000-unit quantities. For additional information and to purchase, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s Purchasing and Client Services website, www.microchipdirect.com .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control and processing solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve over 100,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "ed74d5e34b7ff25bf907",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce First Quarter 2025 Financial Results on May 7, 2025",
+    "date": "2025-04-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Corporation-to-Announce-First-Quarter-2025-Financial-Results-on-May-7-2025-04-09-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , April 09, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its first quarter 2025 financial results on Wednesday, May 7, 2025 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , April 09, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its first quarter 2025 financial results on Wednesday, May 7, 2025 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, May 7, 2025 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -4451,6 +5236,20 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "d3b477df327222bdc49c",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Morgan Stanley Technology, Media & Telecom Conference on March 4",
+    "date": "2025-03-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-to-Present-at-the-Morgan-Stanley-Technology-Media-Telecom-Conference-on-March-4-03-03-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , March 03, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s CEO, Rajesh Vashist , and CFO, Beth Howe , will present at the Morgan Stanley Technology, Media & Telecom Conference to be held at the Palace Hotel in San Francisco, CA. SiTime management is scheduled to host a fireside chat at 4:50 p.m. PST on Tuesday, March 4, 2025 .",
+    "body": [
+      "SANTA CLARA, Calif. , March 03, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s CEO, Rajesh Vashist , and CFO, Beth Howe , will present at the Morgan Stanley Technology, Media & Telecom Conference to be held at the Palace Hotel in San Francisco, CA. SiTime management is scheduled to host a fireside chat at 4:50 p.m. PST on Tuesday, March 4, 2025 .",
+      "A live and archived webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "f1d34335ddea16237fb7",
     "brand": "Microchip",
     "title": "Introducing SAMA7D65 Microprocessors Available in System-in-Package and System-on-Chip with Advanced Graphics and Connectivity Features",
@@ -4616,6 +5415,32 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "fd67244b1b46e58426e2",
+    "brand": "SiTime",
+    "title": "SiTime Reports Fourth Quarter and Fiscal Year 2024 Financial Results",
+    "date": "2025-02-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Financial-Results-02-05-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Feb. 05, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the fourth quarter and financial year ended December 31, 2024 .",
+    "body": [
+      "SANTA CLARA, Calif. , Feb. 05, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the fourth quarter and financial year ended December 31, 2024 .",
+      "Net revenue in the fourth quarter of 2024 was $68.1 million , an 18% increase from $57.7 million in the prior quarter and an increase of 61% from the year ago period.",
+      "Net revenue for fiscal year 2024 was $202.7 million , an increase of 41% from $144.0 million in fiscal year 2023.",
+      "“In Q4, we surpassed revenue expectations highlighting our market diversification, and entered 2025 with strong momentum,” said Rajesh Vashist , CEO and chairman of SiTime. “We reported over 30% growth across all customer segments, with our Communications, Enterprise, and Datacenter business experiencing significant gains due to the critical role of precision timing in AI.”",
+      "In the fourth quarter of 2024, GAAP gross profit was $35.8 million , or 52.6% of revenue, GAAP operating expenses were $58.9 million , GAAP loss from operations was $23.0 million , and GAAP net loss was $18.8 million , or $0.80 per diluted share.",
+      "In the fourth quarter of 2024, non-GAAP gross profit was $40.1 million , or 58.8% of revenue, non-GAAP operating expenses were $32.5 million , non-GAAP income from operations was $7.6 million and non-GAAP net income was $11.8 million , or $0.48 per diluted share.",
+      "For the twelve months ended December 31, 2024 , GAAP gross profit was $104.5 million , or 51.6% of revenue, GAAP operating expenses were $219.7 million , GAAP loss from operations was $115.2 million , and GAAP net loss was $93.6 million , or $4.05 per diluted share.",
+      "For the twelve months ended December 31, 2024 , non-GAAP gross profit was $118.0 million , or 58.2% of revenue, non-GAAP operating expenses were $117.5 million , non-GAAP income from operations was $0.6 million and non-GAAP net income was $22.2 million , or $0.93 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $418.8 million on December 31, 2024 . The fourth quarter of 2024 also included the payment of $7.3 million related to the Aura transaction.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of earn out liabilities and accretion of acquisition consideration payable. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on February 3, 2025 that were approved by the Compensation and Talent Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to employment of 17 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 16,940 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Amended and Restated Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its fourth quarter of 2024 via conference call today, February 5, 2025 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but not limited to the impact of acquisitions. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including the Form 10-K to be filed for the year ended December 31, 2024 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Annual Report on Form 10-K for the year ended December 31, 2024 and SiTime’s other filings with the Securities and Exchange Commission . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements."
+    ]
+  },
+  {
     "id": "1005981f66d2d10c929a",
     "brand": "Taitien",
     "title": "Power-Saving Precision : Why Engineers Choose Taitien’s 1.2V TCXO",
@@ -4699,6 +5524,32 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "10c5005a3a2dbda42221",
+    "brand": "SiTime",
+    "title": "SiTime Precision Timing Enables New Architectures for More Efficient AI Datacenters",
+    "date": "2025-01-15",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Precision-Timing-Enables-New-Architectures-for-More-Efficient-AI-Datacenters-01-15-2025/default.aspx",
+    "summary": "Uniquely Enables 3X Better Synchronization and 800G Network Connectivity in a 4X Smaller Footprint Solution",
+    "body": [
+      "Uniquely Enables 3X Better Synchronization and 800G Network Connectivity in a 4X Smaller Footprint Solution",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jan. 15, 2025-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced the differential-ended SiT5977 Super-TCXO®, the newest member of the SiTime Elite RF™ family. This is the only single-chip timing solution that delivers the most resilient performance for AI compute-nodes with high bandwidth and network synchronization. Applications include smart network interface cards (Smart NICs), acceleration cards, switches and compute nodes in the $200 billion datacenter infrastructure market. 1",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20250115539112/en/",
+      "SiT5977 Super-TCXO, the newest member of the SiTime Elite RF family, uniquely enables 3X better synchronization and 800G network connectivity in a 4X smaller footprint solution. (Photo: Business Wire)",
+      "According to the IDC press release , IDC Report Reveals AI-Driven Growth in Datacenter Energy Consumption, Predicts Surge in Datacenter Facility Spending Amid Rising Electricity Costs, “IDC expects the surging demand for AI workloads will lead to a significant increase in datacenter capacity, energy consumption and carbon emissions, with AI datacenter capacity projected to have a compound annual growth rate (CAGR) of 40.5% through 2027.”",
+      "“Improving AI workload efficiency to reduce energy consumption and carbon emissions is an industry-wide challenge. Precision timing is one of the approaches to help solve this problem,” said Dave Altavilla , president and principal analyst at HotTech Vision & Analysis. “SiTime is the only semiconductor company fully dedicated to developing innovative timing solutions required for the complex scaling of today’s AI datacenters.”",
+      "An AI cluster’s efficiency results in lower total cost of ownership (TCO) and energy consumption. Efficient clusters require high-bandwidth interconnects and tightly synchronized orchestration to minimize AI accelerator idle time. Tighter synchronization also provides precise network telemetry for AI operations. This network telemetry improves performance and reliability by identifying and mitigating underperforming hardware before it fails.",
+      "The SiT5977 replaces multiple timing components. It optimizes the efficiency of AI compute clusters with 3X tighter synchronization for data transmission and communications in real-world environments. In addition, its 4X smaller size, compared to competing architectures, enables larger processors in compact systems. This allows system architects to fully leverage high-speed 800G bandwidth network connectivity and maximize utilization of the AI cluster.",
+      "“AI training and inference are fundamentally distributed computing applications, which require accurate timing to synchronize activities,” said Piyush Sevalia , executive vice president of marketing at SiTime. “By enabling a new, more efficient architecture, the Elite RF timing solution uniquely supports more efficient AI workload processing, which may lead to higher revenue and lower TCO for datacenters.”",
+      "SiTime SiT5977 Timing Solution Simplifies AI System Architecture",
+      "The SiT5977 Super-TCXO streamlines AI system architecture. This new timing chip is an ultra-stable, low-jitter TCXO with the industry’s highest frequency differential output. This chip further integrates digital control to provide additional system-level programmability.",
+      "The SiT5977 Super-TCXO is in production and samples are available now.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "1 Dell 'Oro Group, “Data Center IT Capex and Infrastructure Market Update, 2nd quarter '24.”",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20250115539112/en/"
+    ]
+  },
+  {
     "id": "5e0329e1437819eb0d01",
     "brand": "SiTime",
     "title": "SiT5977 Super-TCXO: Boost AI Efficiency",
@@ -4762,6 +5613,37 @@ export const manufacturerNews = [
       "To learn more about the history of timing, read our series on the Story of Timekeeping , or download the eBook.",
       "The Story of Timekeeping: Measuring Time in Ancient Civilizations (Part 1 of 3)",
       "The Story of Timekeeping: How Mechanical Clocks Redefined Our World (Part 2 of 3)"
+    ]
+  },
+  {
+    "id": "9404c93d4fc13b9d91b3",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Fourth Quarter 2024 Financial Results on February 5, 2025",
+    "date": "2025-01-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-Corporation-to-Announce-Fourth-Quarter-2024-Financial-Results-on-February-5-2025-01-08-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Jan. 08, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its fourth quarter 2024 financial results on Wednesday, February 5, 2025 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , Jan. 08, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its fourth quarter 2024 financial results on Wednesday, February 5, 2025 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, February 5, 2025 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
+    "id": "d5d5c419428918c8ca7c",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Needham Growth Conference on January 17, 2025",
+    "date": "2025-01-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2025/SiTime-to-Present-at-the-Needham-Growth-Conference-on-January-17-2025-01-06-2025/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Jan. 06, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist , and chief financial officer, Beth Howe , will participate at the 27 th Annual Needham Growth Conference on Friday, January 17, 2025 . Management is scheduled to host a fireside chat at 1:30 p.m. EST and will conduct virtual meetings with investors participating in th",
+    "body": [
+      "SANTA CLARA, Calif. , Jan. 06, 2025 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist , and chief financial officer, Beth Howe , will participate at the 27 th Annual Needham Growth Conference on Friday, January 17, 2025 . Management is scheduled to host a fireside chat at 1:30 p.m. EST and will conduct virtual meetings with investors participating in the conference.",
+      "A live and archived audio webcast of the company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -4936,6 +5818,20 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "f32cc93dbe06b9478cef",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Raymond James TMT and Consumer Conference on December 10",
+    "date": "2024-12-02",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-to-Present-at-the-Raymond-James-TMT-and-Consumer-Conference-on-December-10-12-02-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Dec. 02, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime will present at the Raymond James TMT and Consumer Conference to be held at the Lotte Palace Hotel in New York, NY . SiTime management is scheduled to host a fireside chat at 10:00 a.m. EST on Tuesday, December 10, 2024 and will hold meetings with participating investors throughout the day.",
+    "body": [
+      "SANTA CLARA, Calif. , Dec. 02, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, today announced that SiTime will present at the Raymond James TMT and Consumer Conference to be held at the Lotte Palace Hotel in New York, NY . SiTime management is scheduled to host a fireside chat at 10:00 a.m. EST on Tuesday, December 10, 2024 and will hold meetings with participating investors throughout the day.",
+      "A live and archived webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "db22ba5a8b19d30e6037",
     "brand": "SiTime",
     "title": "Embracing Gratitude: Thanksgiving Traditions Reimagined",
@@ -5008,6 +5904,29 @@ export const manufacturerNews = [
       "The variants of the IGBT 7 portfolio are available to purchase in production quantities. For additional information and to purchase, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s Purchasing and Client Services website, www.microchipdirect.com .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control and processing solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company’s solutions serve approximately 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "639342b45b55e2a3bcff",
+    "brand": "SiTime",
+    "title": "SiTime Reports Third Quarter 2024 Financial Results",
+    "date": "2024-11-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Reports-Third-Quarter-2024-Financial-Results-11-06-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Nov. 06, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the third quarter ended September 30, 2024 .",
+    "body": [
+      "SANTA CLARA, Calif. , Nov. 06, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the third quarter ended September 30, 2024 .",
+      "Net revenue in the third quarter of 2024 was $57.7 million , a 32% increase from $43.9 million in the prior quarter and an increase of 62% from the year ago period.",
+      "“We saw strong revenue and profit growth in Q3,” said Rajesh Vashist , CEO and chairman of SiTime. “All of our market segments grew by double-digit percentages sequentially. Our strategy of focusing on high-value applications with differentiated product offerings is delivering results and continues to fuel our growth.”",
+      "In the third quarter of 2024, GAAP gross profit was $29.5 million , or 51.1% of revenue, GAAP operating expenses were $54.3 million , GAAP loss from operations was $24.9 million , and GAAP net loss was $19.3 million , or $0.83 per diluted share.",
+      "In the third quarter of 2024, non-GAAP gross profit was $33.5 million , or 58.1% of revenue, non-GAAP operating expenses were $29.5 million , non-GAAP income from operations was $4.0 million and non-GAAP net income was $9.6 million , or $0.40 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $434 .8 million on September 30, 2024 . The third quarter of 2024 also included the payment of $12.9 million related to the Aura transaction.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of contingent consideration and earn out liabilities. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on November 4, 2024 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment of 19 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 39,673 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its third quarter of 2024 via conference call today, November 6, 2024 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but not limited to the impact of acquisitions. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including the Form 10-K that has been filed for the fiscal year ended December 31, 2023 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Form 10-Q for the fiscal period ending September 30, 2024 and SiTime’s other filings with the Securities and Exchange Commission . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements."
     ]
   },
   {
@@ -5193,6 +6112,23 @@ export const manufacturerNews = [
       "Offering similar precision to CSAC at a fraction of the cost, the DTQ-100A brings high-precision synchronization within reach, optimizing budgets for large-scale deployments.",
       "From Ocean Bottom Nodes (OBN) to smart grids and battery-powered systems, the DTQ-100A is engineered for tough environments. Its compact design and RS232 interface ensure seamless integration, saving time and resources.",
       "The DTQ-100A is more than just an oscillator—it’s a strategic investment in the efficiency, precision, and reliability of your critical operations. For high performance, lower costs, and seamless synchronization, trust the DTQ-100A to deliver."
+    ]
+  },
+  {
+    "id": "43fd46c54b0791ca3115",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Third Quarter 2024 Financial Results on November 6, 2024",
+    "date": "2024-10-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Corporation-to-Announce-Third-Quarter-2024-Financial-Results-on-November-6-2024-10-09-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Oct. 09, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its third quarter 2024 financial results on Wednesday, November 6, 2024 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , Oct. 09, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the Precision Timing company, will announce its third quarter 2024 financial results on Wednesday, November 6, 2024 , after market close.",
+      "Rajesh Vashist , chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, November 6, 2024 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -5429,6 +6365,29 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "704a4c1776702daec32f",
+    "brand": "SiTime",
+    "title": "SiTime Reports Second Quarter 2024 Financial Results",
+    "date": "2024-08-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Reports-Second-Quarter-2024-Financial-Results-08-07-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Aug. 07, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the second quarter ended June 30, 2024 .",
+    "body": [
+      "SANTA CLARA, Calif. , Aug. 07, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the second quarter ended June 30, 2024 .",
+      "Net revenue in the second quarter of 2024 was $43.9 million , a 33% increase from $33.0 million in the prior quarter and an increase of 58% from the year ago period.",
+      "“Q2 results exceeded our outlook,” said Rajesh Vashist , CEO and chairman of SiTime. “Demand grew across all market segments, fueled by the highest growth segment, communications, enterprise and datacenters (CED). Our investments over the past five years have given us a diversified product portfolio — one that meets the industry’s precision timing needs. This, coupled with our strong customer relationships, positions us well to continue capitalizing on the rising demand for AI.”",
+      "In the second quarter of 2024, GAAP gross profit was $21.5 million , or 49.1% of revenue, GAAP operating expenses were $53.8 million , GAAP loss from operations was $32.3 million , and GAAP net loss was $26.8 million , or $1.16 per diluted share.",
+      "In the second quarter of 2024, non-GAAP gross profit was $25.3 million , or 57.7% of revenue, non-GAAP operating expenses were $28.1 million , non-GAAP loss from operations was $2.8 million and non-GAAP net income was $2.8 million , or $0.12 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $452 .5 million on June 30, 2024 . The second quarter of 2024 also included the payment of $68.6 million related to the Aura transaction.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of contingent consideration and earn out liabilities. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on August 5, 2024 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment of 15 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 36,366 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its second quarter of 2024 via conference call today, August 7, 2024 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but not limited to the impact of acquisitions. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including the Form 10-K that has been filed for the fiscal year ended December 31, 2023 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Form 10-Q for the fiscal period ending June 30, 2024 and SiTime’s other filings with the Securities and Exchange Commission . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements."
+    ]
+  },
+  {
     "id": "b6110ea476b87f694304",
     "brand": "SiTime",
     "title": "Low SWaP MEMS OCXOs Enhance A-PNT with Superior Holdover",
@@ -5590,6 +6549,23 @@ export const manufacturerNews = [
       "Subclasses, first introduced with JESD204B, was a breakthrough for the standard. Some of the many benefits of the subclasses include:",
       "Before the advent of JESD204B subclasses, designers often faced challenges in managing multiple interfaces between data converters and other components. The subclasses have streamlined this process to reduce the interface complexity and enhance system reliability.",
       "As technology evolves, so do the requirements for high-speed data systems. The JESD204B subclasses provide a framework that is adaptable, helping ensure that systems can keep pace with emerging technologies. From enhancing synchronization and timing accuracy to streamlining system design and ensuring data integrity, these subclasses are integral to modern electronic system design. They highlight the dynamic nature of technology and the constant need for innovation in high-speed data communication. Subclasses help ensure backward compatibility and illustrates JEDECs commitment to evolving with an advancing industry and future proofing the standard."
+    ]
+  },
+  {
+    "id": "8990eb15c14507e82db2",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Second Quarter 2024 Financial Results on August 7, 2024",
+    "date": "2024-07-11",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Corporation-to-Announce-Second-Quarter-2024-Financial-Results-on-August-7-2024-07-11-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , July 11, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its second quarter 2024 financial results on Wednesday, August 7, 2024 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , July 11, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its second quarter 2024 financial results on Wednesday, August 7, 2024 , after market close.",
+      "Rajesh Vashist , SiTime’s chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, August 7, 2024 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -5889,6 +6865,30 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "d3188d64ba7180304937",
+    "brand": "SiTime",
+    "title": "SiTime Reports First Quarter 2024 Financial Results",
+    "date": "2024-05-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Reports-First-Quarter-2024-Financial-Results-05-08-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , May 08, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the first quarter ended March 31, 2024 .",
+    "body": [
+      "SANTA CLARA, Calif. , May 08, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the Precision Timing company, today announced financial results for the first quarter ended March 31, 2024 .",
+      "Net revenue in the first quarter of 2024 was $33.0 million , a 22% decrease from $42.4 million in the prior quarter.",
+      "“SiTime is a leading provider of precision timing chips in electronics markets such as datacenter, AI and industrial,” said Rajesh Vashist , CEO and chairman of SiTime. “Our investments to expand our product portfolio, including our latest Chorus clock generators, have positioned us well for sustained growth in Q2 and beyond.”",
+      "In the first quarter of 2024, GAAP gross margins were $17.7 million , or 53.5% of revenue, GAAP operating expenses were $52.7 million , GAAP loss from operations was $35.0 million , and GAAP net loss was $28.7 million , or $1.26 per diluted share.",
+      "In the first quarter of 2024, non-GAAP gross margins were $19.1 million , or 57.9% of revenue, non-GAAP operating expenses were $27.4 million , non-GAAP loss from operations was $8.3 million and non-GAAP net loss was $1.9 million , or $0.08 per diluted share.",
+      "Total cash, cash equivalents and short-term investments were $517.3 million on March 31, 2024 .",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of contingent consideration and earn out liabilities. The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In December 2023 , SiTime closed the acquisition of certain assets and an exclusive license to certain intellectual property, subject to certain covenants and restrictions, from Aura Semiconductor Pvt. Ltd. and certain of its affiliates relating to Aura's timing business and clock products. The purchase price has been allocated to the fair value of the intangible assets acquired based on estimates and assumptions made by management at the time of the acquisition. If additional information becomes available, the Company may revise its initial purchase price allocation within the 12 month measurement period and such revisions or changes may be material.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on May 7, 2024 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment of 14 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 41,081 RSUs. One-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its first quarter of 2024 via conference call today, May 8, 2024 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the Precision Timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but not limited to the impact of acquisitions. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including the Form 10-K that has been filed for the fiscal year ended December 31, 2023 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Form 10-Q for the fiscal period ending March 31, 2024 and SiTime’s other filings with the Securities and Exchange Commission . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements."
+    ]
+  },
+  {
     "id": "e169370f728df37ebead",
     "brand": "Microchip",
     "title": "Radiation-Tolerant DC-DC 50-Watt Power Converters Provide High-Reliability Solution for New Space Applications",
@@ -6062,6 +7062,32 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "66613ae6275b75bcb8d3",
+    "brand": "SiTime",
+    "title": "SiTime Continues to Advance Precision Timing with an Integrated Clock Chip for AI Datacenters",
+    "date": "2024-04-17",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Continues-to-Advance-Precision-Timing-with-an-Integrated-Clock-Chip-for-AI-Datacenters-04-17-2024/default.aspx",
+    "summary": "Chorus Family of Clock Generators Deliver 10X Higher Performance in Half of the Size",
+    "body": [
+      "Chorus Family of Clock Generators Deliver 10X Higher Performance in Half of the Size",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Apr. 17, 2024-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today introduced its Chorus™ family of clock generators for AI datacenter applications. This new MEMS-based clock-system-on-a-chip (ClkSoC) family offers 10X higher performance in half the size, compared to standalone oscillators and clocks. Chorus’ new approach includes clock, oscillator and resonator technologies in an integrated chip, simplifying system clock architecture and accelerating design time by up to six weeks. Chorus, combined with recently acquired timing products from Aura Semiconductor, builds on our strategy to offer a complete portfolio of highly differentiated solutions.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20240417031024/en/",
+      "New MEMS-based clock-system-on-a-chip (ClkSoC) family offers 10X higher performance in half the size, compared to standalone oscillators and clocks. (Graphic: Business Wire)",
+      "According to a recent Bloomberg Intelligence report*, “the AI datacenter hardware market is surging by an estimated 33% annually and projected to reach approximately $200 billion by 2027.” Rapid upgrade cycles for AI hardware will be essential to running data and compute-intensive AI workloads.",
+      "“AI is driving tremendous needs for higher data throughput in datacenters and lower power consumption, and SiTime is uniquely positioned to help address these issues,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Before Chorus, hardware designers had to use discrete product types, such as clocks, oscillators and resonators, which resulted in performance compromises. Chorus delivers integrated clock generators to solve these problems and is yet another example of how we are transforming the timing market with our unique approach.”",
+      "Chorus, with its integrated MEMS resonator, addresses the limitations of legacy clock generators, eliminating problems such as noise and matching the resonator's impedance with the clock. Also, Chorus can reduce the board area for timing by up to 50% by replacing up to four standalone oscillators. Datacenter equipment such as servers, switches, acceleration cards and smart network interface cards (NICs) are ideal applications for Chorus.",
+      "“SiTime continues to solve the electronics industry’s toughest timing challenges with advances in silicon MEMS timing technology,” said Dave Altavilla , co-founder, president and principal analyst at HotTech Vision & Analysis.",
+      "“SiTime's new MEMS-based family of clock generators represents a significant leap forward, offering enhanced performance, reliability and integration essential for the evolving needs of big iron AI datacenters.”",
+      "*Bloomberg Intelligence Report, June 2023 , “Generative AI to Become a $1.3 Trillion Market by 2032.”",
+      "Key Features of SiTime’s Chorus SiT91211 and SiT91213 Clock Generator",
+      "SiTime’s Chorus family of clock generators is sampling to strategic customers now, with general sampling availability in 2H 2024.",
+      "SiTime is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to our ability to introduce and ship new products in volume; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-K filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20240417031024/en/"
+    ]
+  },
+  {
     "id": "b0a457d4327c82b67567",
     "brand": "Microchip",
     "title": "Integrated Actuation Power Solution Aims to Simplify Aviation Industry’s Transition to More Electric Aircraft",
@@ -6130,6 +7156,23 @@ export const manufacturerNews = [
       "Stockholders of Microchip are cautioned not to place undue reliance on our forward-looking statements, which speak only as of the date such statements are made. Microchip does not undertake any obligation to update any forward-looking statements to reflect events, circumstances publicly, or new information after this press release or to reflect the occurrence of unanticipated events.",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company’s solutions serve approximately 125,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com .",
       "VSI, headquartered in Seoul, South Korea, is a fabless semiconductor company specialized in the design and development of high-speed link technology and is focused on developing products of essential use in autonomous vehicles. In addition, VSI is a crucial member of standardization organizations such as ASA (Automotive SerDes Alliance) and Open Alliance, where we participate in various standardization activities. Aiming to provide cutting-edge networking solutions required by various industries and manufacturers, VSI is expected to provide essential networking solutions for next generation automotive and industrial applications. For more information, visit the VSI website at www.vsitech.co.kr ."
+    ]
+  },
+  {
+    "id": "7d9fcfe6394b2ed662d0",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce First Quarter 2024 Financial Results on May 8, 2024",
+    "date": "2024-04-10",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Corporation-to-Announce-First-Quarter-2024-Financial-Results-on-May-8-2024-04-10-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , April 10, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the inventor of precision timing, will announce its first quarter 2024 financial results on Wednesday, May 8, 2024 , after market close.",
+    "body": [
+      "SANTA CLARA, Calif. , April 10, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the inventor of precision timing, will announce its first quarter 2024 financial results on Wednesday, May 8, 2024 , after market close.",
+      "Rajesh Vashist , SiTime’s chief executive officer, and Beth Howe , chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, May 8, 2024 Time: 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the inventor of precision timing. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -6414,6 +7457,20 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "306b404e5edaadcf19e0",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Morgan Stanley Technology, Media & Telecom Conference on March 5",
+    "date": "2024-02-27",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-to-Present-at-the-Morgan-Stanley-Technology-Media-Telecom-Conference-on-March-5-02-27-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Feb. 27, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CEO, Rajesh Vashist , and CFO, Beth Howe , will present at the Morgan Stanley Technology, Media & Telecom Conference to be held at the Palace Hotel in San Francisco, CA. SiTime management is scheduled to host a fireside chat at 3:35 p.m. PST on Tuesday, March 5, 2024 .",
+    "body": [
+      "SANTA CLARA, Calif. , Feb. 27, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CEO, Rajesh Vashist , and CFO, Beth Howe , will present at the Morgan Stanley Technology, Media & Telecom Conference to be held at the Palace Hotel in San Francisco, CA. SiTime management is scheduled to host a fireside chat at 3:35 p.m. PST on Tuesday, March 5, 2024 .",
+      "A live and archived webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "aa7ecbb45ace094802dc",
     "brand": "Taitien",
     "title": "Taitien Invites You to a Breakthrough in Satellite Communication at SATELLITE 2024!",
@@ -6566,6 +7623,34 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "10f52b79e0e82bfdc5da",
+    "brand": "SiTime",
+    "title": "SiTime Reports Fourth Quarter 2023 Financial Results",
+    "date": "2024-02-13",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Reports-Fourth-Quarter-2023-Financial-Results-02-13-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif. , Feb. 13, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the precision timing company, today announced financial results for the fourth quarter ended December 31, 2023 .",
+    "body": [
+      "SANTA CLARA, Calif. , Feb. 13, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the precision timing company, today announced financial results for the fourth quarter ended December 31, 2023 .",
+      "Net revenue in the fourth quarter was $42.4 million , a 19% increase from the $35.5 million in the prior quarter. Net revenue for fiscal year 2023 was $144.0 million compared with $283.6 million in fiscal year 2022.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the fourth quarter, GAAP gross profit was $23.7 million , or 55.9% of revenue, GAAP operating expenses were $51.2 million , GAAP loss from operations was $27.5 million , and GAAP net loss was $20.0 million , or $0.89 per basic share.",
+      "For fiscal year 2023, GAAP gross profit was $82.1 million , or 57.0% of revenue, GAAP operating expenses were $189.3 million , GAAP loss from operations was $107.2 million , and GAAP net loss was $80.5 million , or $3.63 per basic share.",
+      "Total cash, cash equivalents and short-term investments were $528.2 million on December 31, 2023 .",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the fourth quarter, non-GAAP gross profit was $24.7 million , or 58.3% of revenue, non-GAAP operating expenses were $26.6 million , non-GAAP loss from operations was $1.9 million and non-GAAP net income was $5.5 million , or $0.24 per diluted share.",
+      "For fiscal year 2023, non-GAAP gross profit was $85.2 million , or 59.2% of revenue, non-GAAP operating expenses were $107.6 million , non-GAAP loss from operations was $22.4 million and non-GAAP net income was $4.2 million , or $0.18 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock based compensation expense, amortization of acquired intangibles, and acquisition-related expenses which include transaction and certain other cash costs associated with business acquisition as well as changes in the estimated fair value of contingent consideration and earn out payments.",
+      "In December 2023 , SiTime closed the acquisition of certain assets and an exclusive license to certain intellectual property from Aura Semiconductor Pvt. Ltd. and certain of its affiliates. The purchase price has been allocated to the fair value of the intangible assets acquired based on estimates and assumptions made by management at the time of the acquisition. If additional information becomes available, the Company may revise its initial purchase price allocation and such revisions or changes may be material.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on February 12, 2024 that were approved by the Compensation Committee of its Board of Directors under SiTime’s Amended and Restated 2022 Inducement Award Plan, as a material inducement to employment to 29 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 61,464 RSUs. For 48,178 RSUs, one-fourth of the RSUs will vest on the first February 20 , May 20 , August 20 , or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , thereafter, subject to each such employee’s continued service on each vesting date. For 13,286 RSUs, 1/16th of the RSUs vest in equal quarterly installments on each February 20 , May 20 , August 20 , and November 20 , subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s Amended and Restated 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its fourth quarter of 2023 via conference call today, February 13, 2024 , at 2:00 p.m. Pacific Time ( 5:00 p.m. Eastern Time ). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Security Exchange Act of 1934, as amended. These forward-looking statements involve risks, uncertainties, assumptions, and other factors that may cause actual results or outcomes to differ materially from those anticipated in such forward-looking statements. The risks, uncertainties, assumptions, and other factors include, but not limited to the impact of acquisitions. More information about these and other risks, uncertainties, and other factors that may cause actual outcomes and results to differ materially from those included in the forward-looking statements contained in this release are included under the caption “Risk Factors” and elsewhere in our most recent Form 10-Q filed with the Securities and Exchange Commission and other filings SiTime makes with the Securities and Exchange Commission from time to time, including the Form 10-K that will be filed for the fiscal year ended December 31, 2023 . The financial information set forth in this release reflects estimates based on information available at this time. While SiTime believes these estimates to be reasonable, these amounts could differ materially from reported amounts in SiTime’s Annual Report on Form 10-K for the fiscal years ending December 31, 2023 and SiTime’s other filings with the Securities and Exchange Commission . Forward-looking statements speak only as of the date the statements are made and are based on information available to SiTime at the time those statements are made and/or management's good faith belief as of that time with respect to future events. Except as required by law, SiTime undertakes no obligation, and does not intend, to update these forward-looking statements.",
+      "SiTime Corporation Unaudited Reconciliation of Non-GAAP Adjustments"
+    ]
+  },
+  {
     "id": "b778d56bb2095a000464",
     "brand": "Microchip",
     "title": "Microchip Earns Certification in ISO/SAE 21434 Road Vehicle—Cybersecurity Engineering Standard from UL Solutions",
@@ -6671,6 +7756,23 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "e4b36dcb1380a75540d3",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Fourth Quarter 2023 Financial Results on February 13, 2024",
+    "date": "2024-01-23",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-Corporation-to-Announce-Fourth-Quarter-2023-Financial-Results-on-February-13-2024-01-23-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif., Jan. 23, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its fourth quarter 2023 financial results on Tuesday, February 13, 2024, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Jan. 23, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its fourth quarter 2023 financial results on Tuesday, February 13, 2024, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Beth Howe, chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Tuesday, February 13, 2024 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. A live audio webcast of the conference call will also be available and archived for approximately 90 days in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "a36463612a3d1bb9b026",
     "brand": "Microchip",
     "title": "Microchip Launches 10 Multi-Channel Remote Temperature Sensors",
@@ -6713,6 +7815,20 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "012f75e071e1c31b89e2",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Needham Growth Conference on January 16, 2024",
+    "date": "2024-01-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2024/SiTime-to-Present-at-the-Needham-Growth-Conference-on-January-16-2024-01-08-2024/default.aspx",
+    "summary": "SANTA CLARA, Calif., Jan. 08, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CEO, Rajesh Vashist, and CFO, Beth Howe, will participate at the 26 th Annual Needham Growth Conference on Tuesday, January 16, 2024, which is a designated day for virtual presentations and meetings. Management is scheduled to host a fireside chat at 1:30 p.m. EST and will conduct virtual meetings with invest",
+    "body": [
+      "SANTA CLARA, Calif., Jan. 08, 2024 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CEO, Rajesh Vashist, and CFO, Beth Howe, will participate at the 26 th Annual Needham Growth Conference on Tuesday, January 16, 2024, which is a designated day for virtual presentations and meetings. Management is scheduled to host a fireside chat at 1:30 p.m. EST and will conduct virtual meetings with investors participating in the conference.",
+      "A live and archived audio webcast of the company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "cd0f3acc1edfa029ecf2",
     "brand": "Microchip",
     "title": "Microchip Launches AVR® EB Family of Microcontrollers to Reduce Noise, Vibration and System Harshness in BLDC Applications",
@@ -6728,6 +7844,27 @@ export const manufacturerNews = [
       "Development Tools The AVR EB family of MCUs is fully supported in Microchip’s MPLAB ® Development Ecosystem and is being introduced with a new Curiosity Nano Development Board to support rapid prototyping. The AVR16EB32 Curiosity Nano Evaluation Kit (EV73J36A) connects seamlessly to MPLAB X, Microchip Studio and IAR Embedded Workbench Integrated Development Environments (IDEs). MPLAB Code Configurator (MCC) Melody—an intuitive, web-based graphical configuration tool—can also help reduce development time.",
       "For additional information and to purchase, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s Purchasing and Client Services website, www.microchipdirect.com .",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 125,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "b548e2ed30f2eb62c571",
+    "brand": "SiTime",
+    "title": "SiTime Solves Critical Challenges in GPS-enabled Defense Systems",
+    "date": "2023-12-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Solves-Critical-Challenges-in-GPS-enabled-Defense-Systems-12-07-2023/default.aspx",
+    "summary": "Breakthrough Performance and Reliability of the Endura Epoch Platform Addresses Precision Timing Issues for Aerospace and Defense",
+    "body": [
+      "Breakthrough Performance and Reliability of the Endura Epoch Platform Addresses Precision Timing Issues for Aerospace and Defense",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 7, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced its Endura Epoch Platform ™ built for robust and resilient positioning, navigation and timing (PNT) services critical in defense operations. The ruggedized MEMS oven-controlled oscillator (OCXO) boosts the resilience of PNT systems and other equipment, such as radars, field and airborne radios, satcom terminals and avionics against spoofing, jamming and other disruptions in Global Positioning System (GPS) signals.",
+      "“GPS was originally deployed for national security and later adopted for a variety of commercial and industrial applications,” said Piyush Sevalia , executive vice president of marketing at SiTime. “In addition to national security applications, GPS plays an essential role in civilian infrastructure, such as aviation, power grid and emergency response. An industry analysis revealed that a total GPS outage would negatively impact the economy by $1 billion per day .”",
+      "“Over the last few decades, defense systems and business processes have been structured around GPS-based PNT,” continued Sevalia. “However, a GPS signal can be disrupted intentionally and unintentionally, which can lead to disastrous consequences on military operations in the space, air, maritime, ground and cyber domains. GPS disruptions can cause equipment malfunctions, increased risk to personnel, or even complete mission failure. In these situations, an ultra-stable, local clock device can provide the accurate time reference for PNT until the trusted GPS signal becomes available again. SiTime’s Endura Epoch Platform is a breakthrough precision timing solution that provides this accurate time reference, allowing PNT systems in national security and defense applications to achieve a new level of performance even during the disruption of the GPS signal.”",
+      "Based upon the transformative precision timing innovations of the Epoch Platform launched in September 2023 , the Endura Epoch MEMS OCXOs are specifically designed to meet the challenging shock and vibration conditions found in aerospace and defense. These devices are manufactured using proven semiconductor processes that deliver the reliability and quality expected from silicon devices that cannot be achieved by quartz crystal OCXOs, especially in extreme conditions.",
+      "The Endura Epoch Platform MEMS OCXO greatly simplifies timing system design due to superior performance and delivers a significant improvement in size, weight and power (SWaP). Key features and benefits compared to quartz crystal OCXOs include:",
+      "Endura Epoch Platform MEMS OCXO samples will be available for selected customers early in 2024.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: (i) the size and growth potential of the markets for our solutions, and our ability to serve and expand our presence in those markets, and (ii) our ability to introduce and ship new products in volume; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20231207488448/en/"
     ]
   },
   {
@@ -6772,6 +7909,20 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "ccbee9432e0c0d137488",
+    "brand": "SiTime",
+    "title": "SiTime Completes Acquisition of Clock Products from Aura Semiconductor",
+    "date": "2023-12-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Completes-Acquisition-of-Clock-Products-from-Aura-Semiconductor-12-01-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 1, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced it has completed the acquisition of clock products from Aura Semiconductor and licensing its clock IP. The deal accelerates SiTime’s roadmap and advances the company’s vision to become the only provider of completed and differentiated precision timing products.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 1, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced it has completed the acquisition of clock products from Aura Semiconductor and licensing its clock IP. The deal accelerates SiTime’s roadmap and advances the company’s vision to become the only provider of completed and differentiated precision timing products.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20231201171276/en/"
+    ]
+  },
+  {
     "id": "7f3691f80a94b7b40d4c",
     "brand": "Microchip",
     "title": "Microchip Unveils New Standard of Enhanced Code Security With the PIC18-Q24 Family of MCUs",
@@ -6812,6 +7963,22 @@ export const manufacturerNews = [
       "For more information about Microchip’s Environmental Social Governance (ESG), visit: www.microchip.com/en-us/about/corporate-responsibility .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 125,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "fb2fa3d90604ab7fe7db",
+    "brand": "SiTime",
+    "title": "SiTime to Participate at Upcoming Investor Conferences",
+    "date": "2023-11-21",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-to-Participate-at-Upcoming-Investor-Conferences-11-21-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 21, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist, and Beth Howe, chief financial officer, will participate at the following upcoming investor conferences:",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 21, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced that SiTime’s chief executive officer, Rajesh Vashist, and Beth Howe, chief financial officer, will participate at the following upcoming investor conferences:",
+      "Raymond James TMT & Consumer Conference on Monday, December 4 Location: The Lotte Palace Hotel – New York, NY Fireside chat is scheduled for 10:55 a.m. EST",
+      "Barclays Global Technology Conference on Thursday, December 7 Location: The Palace Hotel – San Francisco, CA Fireside chat is scheduled for 11:35 a.m. PST",
+      "A live and archived webcast of the company’s fireside chat session at each conference will be available in the Events section of SiTime’s Investor Relations website.",
+      "About SiTime SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -6915,6 +8082,71 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "4598dec1644e0d83413a",
+    "brand": "SiTime",
+    "title": "SiTime Reports Third Quarter 2023 Financial Results",
+    "date": "2023-11-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Reports-Third-Quarter-2023-Financial-Results-11-01-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 01, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the third quarter ended September 30, 2023.",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 01, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the third quarter ended September 30, 2023.",
+      "Net revenue in the third quarter of 2023 was $35.5 million, a 28.1% increase from the $27.7 million in the second quarter of 2023.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the third quarter of 2023, GAAP gross margins were $19.9 million, or 56.1% of revenue, GAAP operating expenses were $45.1 million, GAAP loss from operations was $25.2 million, and GAAP net loss was $18.1 million, or $0.81 per basic share.",
+      "Total cash and cash equivalents were $16.7 million and short-term investments were $551.4 million on September 30, 2023.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the third quarter of 2023, non-GAAP gross margins were $20.7 million, or 58.2% of revenue, non-GAAP operating expenses were $26.3 million, non-GAAP loss from operations was $5.6 million and non-GAAP net income was $1.4 million, or $0.06 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on November 1, 2023 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment to 14 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 18,057 RSUs. One-fourth of the RSUs will vest on the first February 20, May 20, August 20, or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20, May 20, August 20, and November 20, thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its third quarter of 2023 via conference call today, November 1, 2023, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
+    "id": "ba3bffe1afd758cdf649",
+    "brand": "SiTime",
+    "title": "SiTime Appoints Beth Howe as Executive Vice President and Chief Financial Officer; Art Chadwick Announces Retirement",
+    "date": "2023-11-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Appoints-Beth-Howe-as-Executive-Vice-President-and-Chief-Financial-Officer-Art-Chadwick-Announces-Retirement-11-01-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 1, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced that Beth Howe has been named SiTime’s executive vice president and chief financial officer (CFO) effective November 8, 2023 . Art Chadwick has made the decision to step down as CFO and retire, effective November 7, 2023 . He will work with the team and ensure a smooth transition.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 1, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced that Beth Howe has been named SiTime’s executive vice president and chief financial officer (CFO) effective November 8, 2023 . Art Chadwick has made the decision to step down as CFO and retire, effective November 7, 2023 . He will work with the team and ensure a smooth transition.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20231101119700/en/",
+      "As CFO, Beth will be responsible for overseeing all aspects of the company’s financial management. SiTime redefines timing technology for intelligent, connected devices. (Photo: Business Wire)",
+      "“I joined SiTime a little over four years ago to help take the company public, raise capital, and drive growth,” said Art Chadwick , CFO SiTime. “I am very happy with what we have accomplished.”",
+      "“Art’s leadership has played a pivotal role in SiTime’s achievements,” said Rajesh Vashist , chairman of the board and CEO of SiTime. “We thank Art wholeheartedly for his contributions and impact on our business over the last four years. He has been a tremendous partner and key strategic advisor to SiTime leadership, his team, investors, and our business partners.”",
+      "SiTime is pleased to announce that Beth Howe has been appointed SiTime’s EVP and CFO. Beth will be a key member of the SiTime leadership team reporting to Rajesh Vashist . As CFO, Beth will be responsible for overseeing all aspects of the company’s financial management.",
+      "“We welcome Beth, who comes to us with proven financial leadership and deep experience driving performance in scaled, multinational organizations,” continued Vashist. “Her wealth of experience will be invaluable as we continue to build market momentum and drive SiTime’s future growth and success.”",
+      "Beth has extensive senior leadership capabilities and more than 25 years of experience in the technology industry. During her 17 years at HP Inc., she held numerous strategic finance roles, most recently serving as HP’s chief audit executive where she was responsible for leading the company’s internal audit program and oversight of enterprise risk management. Prior roles at HP include CFO for HP’s multi-billion-dollar Graphics Solutions Business and vice president of investor relations.",
+      "“I’m excited to join SiTime with its innovative technology, purpose-driven culture and market position,” said Ms. Howe . “I look forward to working with the management team as we execute our strategy to drive growth and deliver value to our customers and shareholders.”",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com . SiTime redefines timing technology for intelligent, connected devices.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20231101119700/en/"
+    ]
+  },
+  {
+    "id": "e849b5b7b26a0f393223",
+    "brand": "SiTime",
+    "title": "SiTime Acquires Clock Products from Aura Semiconductor",
+    "date": "2023-11-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Acquires-Clock-Products-from-Aura-Semiconductor-11-01-2023/default.aspx",
+    "summary": "Deal Accelerates SiTime’s Roadmap to Provide Communications and Datacenter Customers With Highly Differentiated Timing Products",
+    "body": [
+      "Deal Accelerates SiTime’s Roadmap to Provide Communications and Datacenter Customers With Highly Differentiated Timing Products",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 1, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced it has entered into an exclusive agreement with Aura Semiconductor to acquire its clock products and license all of its clock IP. This is an all-cash transaction, comprised of fixed payments totaling $148 million , and earnouts capped at $120 million . The transaction is expected to close by the end of 2023.",
+      "“SiTime’s vision is to transform all categories of the $10 billion timing market,” said Rajesh Vashist , CEO and chairman of SiTime. “Since our IPO in 2019, our singular focus has been on solving the most difficult problems in the oscillator category, and that has paid off. In these four years, we’ve grown from 60 to 150 unique products, and the price of our highest-value oscillator has grown tenfold. With this acquisition, we bring our focus to the category of clocks, adding 20 best-in-class clocks now, and another 20 by the end of 2024.”",
+      "“We’ve leveraged our strong balance sheet to accelerate by several years our clocking revenue, while also increasing our oscillator revenue,” continued Vashist. “These clocks have gross margins that are higher than our corporate target and are used with our Elite TCXO and Epoch OCXO families. Before today, customers were forced to deal with separate Clock and Oscillator vendors. Uniquely, SiTime will offer both categories, standalone and engineered to be optimized with each other, for our core markets of communications, datacenter, and AI. With this deal, we significantly advance our vision, becoming the only provider with complete and differentiated precision timing products.”",
+      "SiTime will hold exclusive, perpetual, and irrevocable rights to sell existing and new products based on Aura’s IP and clocking portfolio. $36 million of the fixed payments will be paid at close, $75 million in 2024 and $37 million in 2025. All these payments are tied to product deliveries from Aura. The earnout payments will be based on various multiples of revenue generated from the acquired products, during the period from 2023 through 2028. As part of the transaction, SiTime is opening an office in Bengaluru, India with an engineering and support team there.",
+      "Barclays acted as the exclusive financial advisor to SiTime.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com . SiTime redefines timing technology for intelligent, connected devices.",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to risks related to: whether the transaction will be completed in a timely manner or at all; the ability of SiTime to successfully integrate Aura’s products and technology and realize any anticipated revenue, synergies, and other benefits in the time frame anticipated or at all; the transaction potentially causing disruption to SiTime’s current plans and operations, including as a result of increasing expenses; diverting management's attention from SiTime's ongoing business operations; our ability to introduce and ship new products in volume; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20231101086327/en/"
+    ]
+  },
+  {
     "id": "5b18dba30f167fbd6ee3",
     "brand": "Taitien",
     "title": "Breaking Boundaries: Taitien's Ultra-compact, High Precision, Low G-Sensitivity TCXO (TP Series)",
@@ -6994,6 +8226,23 @@ export const manufacturerNews = [
       "The PIC32CZ CA80 is available for $14.80 each in 10,000-unit quantities and the PIC32CZ CA90 is available for $15.54 each in 10,000-unit quantities in a BGA 208 package. For additional information and to purchase, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s Purchasing and Client Services website, www.microchipdirect.com .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 125,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com . ###"
+    ]
+  },
+  {
+    "id": "651b7f043bf98f604703",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Third Quarter 2023 Financial Results on November 1, 2023",
+    "date": "2023-10-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Corporation-to-Announce-Third-Quarter-2023-Financial-Results-on-November-1-2023-10-04-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., Oct. 04, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its third quarter 2023 financial results on Wednesday, November 1, 2023, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Oct. 04, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its third quarter 2023 financial results on Wednesday, November 1, 2023, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, November 1, 2023 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. The live audio webcast of the conference call will also be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -7121,6 +8370,33 @@ export const manufacturerNews = [
       "SiT5812: ±1 ppb stability, 12-hour holdover, 60 to 220 MHz",
       "SiT5801: ±3 and ±5 ppb stability, 8-hour holdover, 10 to 60 MHz",
       "SiT5802: ±3 and ±5 ppb stability, 8-hour holdover, 60 to 220 MHz"
+    ]
+  },
+  {
+    "id": "9a1372603042c1c0affd",
+    "brand": "SiTime",
+    "title": "SiTime Transforms Precision Timing with New Epoch Platform",
+    "date": "2023-09-19",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Transforms-Precision-Timing-with-New-Epoch-Platform-09-19-2023/default.aspx",
+    "summary": "Opening a $2 Billion Market in the Next Decade and Setting a New Bar with Unmatched Performance and Reliability",
+    "body": [
+      "Opening a $2 Billion Market in the Next Decade and Setting a New Bar with Unmatched Performance and Reliability",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 19, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced the SiTime Epoch Platform™ , designed to solve the most complex timing issues in electronics and disrupt 100-year-old quartz-based technology. The SiTime Epoch Platform is a MEMS-based, oven-controlled oscillator (OCXO) that delivers an ultra-stable clock to datacenter and network infrastructure equipment, unlocking a cumulative $2 billion served addressable market (SAM) in the next decade. Over time, Epoch technology will be extended to other high-growth electronics markets, such as aerospace and defense, industrial controls and more.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20230919903817/en/",
+      "SiTime Epoch Platform delivers 2x longer holdover and ensures reliable, continuous network operations. (Photo: Business Wire)",
+      "“The release of the Epoch Platform is a pivotal moment for SiTime and the electronics industry,” said Rajesh Vashist , CEO and chairman of SiTime. “For many years, customers lived with the shortcomings of existing timing technologies because there were no viable alternatives. They compromised on real-world performance, reliability and power, to name just a few. SiTime’s Epoch Platform changes the game, delivering higher performance and reliability with lower power that was unavailable until now. These benefits are the result of a half-decade of engineering investment and a systems-based development approach that combines MEMS, analog, packaging and algorithms. Epoch, along with new products introduced since 2020, with more to come, will expand our communications and enterprise annual SAM to $1.3 billion by 2024. We believe precision timing will be a catalyst for innovation in all electronics and will drive our future success.”",
+      "Precision timing is critical to network performance and reliability. All nodes in the network must be synchronized in time. For example, all nodes in a 5G network must always be synchronized within hundreds of nanoseconds, which is 10X more stringent than 4G. This level of synchronization must be maintained despite network outages. By delivering up to 2X better performance, 9X smaller size and 3X lower power in applications such as datacenter switches and routers, 5G base stations and core infrastructure, the Epoch Platform sets a new bar in performance and reliability.",
+      "“As the world embraces next-gen technologies, like the explosion of AI, the reinvention of the cloud data center, and high speed 5G/6G cellular networks, advanced circuit and network timing solutions have become critical in ensuring performance, fault tolerance and reliability,” said Dave Altavilla , co-founder, president and principal analyst at HotTech Vision & Analysis. “AI is the most disruptive, transformative technology innovation in decades, perhaps even in the last century. The high-bandwidth, low-latency data center infrastructure needed to support AI will require robust precision timing for critical wired and wireless network connectivity. Furthermore, these technologies will also be deployed at the edge and in the field, where tough environmental conditions will require more ruggedness and higher reliability than ever before.”",
+      "SiTime Epoch Platform Delivers 2X Longer Holdover and Ensures Reliable, Continuous Network Operations",
+      "A synchronized network relies on multiple, redundant timing sources to ensure continuous operation. One of these sources is an ultra-stable, local oscillator, typically an OCXO, which will “holdover” the network and ensure continued operation when other timing sources are impacted.",
+      "However, legacy quartz OCXOs are inherently unreliable and prone to performance degradation in the presence of environmental stressors such as temperature changes and vibration. To date, electronics companies compromised on real-world performance, reliability, size, power, and warm-up time to achieve the one thing that an OCXO delivered – a stable clock reference.",
+      "With the Epoch Platform, SiTime is breaking through all these limitations of quartz OCXOs. Epoch delivers 2X longer holdover, even under environmental stressors, enabling telecom and cloud service providers to deliver service continuity in real-world conditions.",
+      "- Any frequency between 10 and 220 MHz, programmable up to 6 decimal places of accuracy. - 8 hours of holdover, up to 12 hours with aging compensation – 2X better than other solutions in real-world environments. - ±1, ±3, ±5 ppb frequency stability over temperature - Highest operating temperature range: -40 °C to +95 °C - 2.5, 2.8, and 3.3 operating supply voltage - 3X lower power: 420 mW - 3X better ADEV under airflow: 5e-12 at 10 seconds averaging time - 3X lower aging: ±0.08 ppb/day - 2X faster time to stability – 60 seconds - 9X smaller footprint, 3X lower height: 9 mm x 7 mm x 3.73 mm - Digital control with 5E-14 resolution: I 2 C and SPI interfaces",
+      "Engineering samples of the SiT58xx Epoch Platform are available now for qualified customers. General samples will be available in October 2023 . Volume production is expected in early 2024.",
+      "SiTime Corporation is the precision timing company. Our semiconductor MEMS programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power and better reliability. With more than 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to:(i) the size and growth potential of the markets for our solutions, and our ability to serve and expand our presence in those markets, (ii) the ability of our products to conform to, or be compatible with, certain industry-specific standards, and (iii) our ability to introduce and ship new products in volume; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20230919903817/en/"
     ]
   },
   {
@@ -7270,6 +8546,29 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "0e5e677b4a25f6f15953",
+    "brand": "SiTime",
+    "title": "SiTime Reports Second Quarter 2023 Financial Results",
+    "date": "2023-08-02",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Reports-Second-Quarter-2023-Financial-Results-08-02-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., Aug. 02, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the second quarter ended June 30, 2023.",
+    "body": [
+      "SANTA CLARA, Calif., Aug. 02, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the second quarter ended June 30, 2023.",
+      "Net revenue in the second quarter of 2023 was $27.7 million, a 27.7% decrease from the $38.3 million in the first quarter of 2023.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the second quarter of 2023, GAAP gross margins were $15.4 million, or 55.7% of revenue, GAAP operating expenses were $47.8 million, GAAP loss from operations was $32.4 million, and GAAP net loss was $25.9 million, or $1.17 per basic share.",
+      "Total cash and cash equivalents were $30.4 million and short-term investments were $544.3 million on June 30, 2023.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the second quarter of 2023, non-GAAP gross margins were $16.2 million, or 58.2% of revenue, non-GAAP operating expenses were $27.4 million, non-GAAP loss from operations was $11.2 million and non-GAAP net loss was $4.8 million, or $0.22 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on August 1, 2023 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment to 6 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 32,597 RSUs. One-fourth of the RSUs will vest on the first February 20, May 20, August 20, or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20, May 20, August 20, and November 20, thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast the financial results for its second quarter of 2023 via conference call today, August 2, 2023, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "3aa0064bb36b08ad8ecb",
     "brand": "SiTime",
     "title": "New Endura Super-TCXO rearchitects precision timing for aerospace and defense, delivering 100x higher reliability",
@@ -7292,6 +8591,26 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "b9157093f7b6a2e44fc4",
+    "brand": "SiTime",
+    "title": "MEDIA ALERT: SiTime Endura Super-TCXO Delivers 100x Higher System Reliability for Aerospace and Defense",
+    "date": "2023-07-20",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/MEDIA-ALERT-SiTime-Endura-Super-TCXO-Delivers-100x-Higher-System-Reliability-for-Aerospace-and-Defense-07-20-2023/default.aspx",
+    "summary": "SiTime Corporation , the precision timing company, today introduced a new member to its field-proven Endura™ MEMS ruggedized Super-TCXO® family—the SiT5543. This temperature-controlled oscillator redefines the TCXO landscape for aerospace and defense systems with unmatched stability in challenging environments. SiTime’s new, ruggedized SiT5543 Super-TCXO offers an unprecedented ±5 ppb frequency stability over temperature from -40 °C to 95 °C, even during f",
+    "body": [
+      "SiTime Corporation , the precision timing company, today introduced a new member to its field-proven Endura™ MEMS ruggedized Super-TCXO® family—the SiT5543. This temperature-controlled oscillator redefines the TCXO landscape for aerospace and defense systems with unmatched stability in challenging environments. SiTime’s new, ruggedized SiT5543 Super-TCXO offers an unprecedented ±5 ppb frequency stability over temperature from -40 °C to 95 °C, even during fast temperature transients and under vibration. The SiT5543 delivers an impressive 20x improvement in stability over existing open-market, quartz-based TCXOs, which are unable to provide stability better than ±100 ppb.",
+      "Prior to the advent of SiTime’s Super-TCXOs, designers had to use oven-controlled crystal oscillators (OCXOs) to achieve ±5 ppb stability in aerospace and defense systems. However, quartz-based OCXOs pose several drawbacks. They are notoriously expensive, bulky, fragile and power hungry. The SiT5543 overcomes these challenges and offers designers of ruggedized systems a remarkably better option that matches the temperature stability of conventional OXCOs. It provides 100x higher reliability, 2x lower power consumption and 40 percent smaller size than quartz OCXOs, making the SiT5543 an ideal replacement for OCXOs in demanding applications such as high-speed data communications, military networks, electronic systems and avionics.",
+      "The SiT5543 Super-TCXO significantly reduces bit error rate, system size and power consumption while enhancing reliability and operational performance in harsh operating conditions. The technical specifications of this MEMS-based Super-TCXO enable a new level of secure, timing-dependent encryption technology to protect military radios, GPS receivers, navigation and guidance systems from jamming events. This new Endura Super-TCXO provides the stability over temperature and under vibration required for high-speed networks that form the backbone of today’s aerospace and defense systems. The SiT5543 reduces risk, cycle time and cost in meeting tough operational requirements due to the superior robustness of MEMS technology over legacy quartz alternatives.",
+      "The SiT5443 Super-TCXO reduces design cost and complexity due to its small 7 mm x 5 mm surface-mount footprint, low power requirements and unique ability to mitigate the effects of harsh operating conditions. Since it is factory-programmable to support output frequencies ranging from 1 to 60 MHz, it eliminates the high cost, risks, and delays of custom oscillators. The SiT5543 is available with I2C digital control for on-the-fly frequency tuning or for advanced user-defined compensation. Digital control provides noise-insensitive frequency adjustment with smooth frequency shifts.",
+      "The SiT5543 MEMS Super-TCXO is manufactured using world-class semiconductor processes with statistical process control and 6-sigma specification limits to ensure each device operates reliably out of the box and meets specification in the lab and in real-world operating conditions.",
+      "Samples of the SiT5543 Super-TCXOs are available now for qualified customers. Volume production is expected in early 2024. Contact SiTime for ordering information.",
+      "Download the SiT5543 image Read blog: New Endura Super-TCXO rearchitects precision timing for aerospace and defense, delivering 100x higher reliability",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This media alert may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission. More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission. All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements."
+    ]
+  },
+  {
     "id": "9f62d791498d6d9a7bf6",
     "brand": "Microchip",
     "title": "Microchip Introduces Its First Automotive-Qualified 10BASE-T1S Ethernet Devices",
@@ -7311,6 +8630,23 @@ export const manufacturerNews = [
       "These devices are available to purchase now. Contact a Microchip sales representative, authorized worldwide distributor or go to Microchip’s Purchasing and Client Services website, www.microchipDIRECT.com .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 125,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "794c7ce65b2aab28c892",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Second Quarter 2023 Financial Results on August 2, 2023",
+    "date": "2023-07-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Corporation-to-Announce-Second-Quarter-2023-Financial-Results-on-August-2-2023-07-06-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., July 06, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its second quarter 2023 financial results on Wednesday, August 2, 2023, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., July 06, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its second quarter 2023 financial results on Wednesday, August 2, 2023, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, August 2, 2023 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. The live audio webcast of the conference call will also be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -7420,6 +8756,20 @@ export const manufacturerNews = [
       "Microchip’s PolarFire devices lead their product category in delivering twice the power efficiency, military-grade security and the industry’s highest reliability, which the company will extend with the PolarFire 2 FPGA roadmap as Microchip continues to increase compute capability in ever-smaller and less costly industrial, IoT and other edge-compute products. With their real-time, Linux ® -capable RISC-V-based microprocessor subsystem, PolarFire SoC devices are the only SoCs on the market that create new configurable processing capabilities through hardened RISC-V core complexes in a fast FPGA fabric. Ideally positioned to create custom compute inside an FPGA fabric, this family of FPGAs and SoCs has played a major role in fueling the fast-growing market for systems that move computer workloads to the power-sensitive intelligent edge. Developers can begin designing with Microchip’s PolarFire family using the software tools , which are available on the company’s website. All PolarFire devices are in full production.",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "637150aa31d18bf9d971",
+    "brand": "SiTime",
+    "title": "SiTime to Present at the Stifel 2023 Cross Sector Insight Conference",
+    "date": "2023-05-31",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-to-Present-at-the-Stifel-2023-Cross-Sector-Insight-Conference-05-31-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., May 31, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CEO, Rajesh Vashist, and CFO, Art Chadwick, will attend the Stifel 2023 Cross Sector Insight Conference to be held at the InterContinental Hotel in Boston, MA. SiTime management will participate in a fireside chat at 4:45 p.m. EDT on Tuesday, June 6, 2023.",
+    "body": [
+      "SANTA CLARA, Calif., May 31, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CEO, Rajesh Vashist, and CFO, Art Chadwick, will attend the Stifel 2023 Cross Sector Insight Conference to be held at the InterContinental Hotel in Boston, MA. SiTime management will participate in a fireside chat at 4:45 p.m. EDT on Tuesday, June 6, 2023.",
+      "A live and archived audio webcast of the Company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website. Portfolio managers and analysts can request a meeting with SiTime management by contacting their Stifel sales representative.",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -7557,6 +8907,57 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "e0b849f0d96c09e20769",
+    "brand": "SiTime",
+    "title": "SiTime Reports First Quarter 2023 Financial Results",
+    "date": "2023-05-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Reports-First-Quarter-2023-Financial-Results-05-03-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., May 03, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the first quarter ended March 31, 2023.",
+    "body": [
+      "SANTA CLARA, Calif., May 03, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the first quarter ended March 31, 2023.",
+      "Net revenue in the first quarter of 2023 was $38.3 million, a 37.0% decrease from the $60.8 million in the fourth quarter of 2022.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the first quarter of 2023, GAAP gross margins were $23.0 million, or 60.1% of revenue, GAAP operating expenses were $45.2 million, GAAP loss from operations was $22.1 million, and GAAP net loss was $16.5 million, or $(0.76) per basic share.",
+      "Total cash and cash equivalents were $38.3 million and short-term investments were $537.8 million on March 31, 2023.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the first quarter of 2023, non-GAAP gross margins were $23.7 million, or 61.8% of revenue, non-GAAP operating expenses were $27.3 million, or 71.2% of revenue, non-GAAP loss from operations was $3.6 million, or 9.4% of revenue, and non-GAAP net income was $2.0 million, or $0.09 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP financial measures exclude stock-based compensation, however prior to the first quarter of 2023, the Company also excluded stock-based compensation related payroll taxes from its Non-GAAP financial measures as well. No changes have been made to non-GAAP financial measures from periods prior to the first quarter of 2023, which continue to exclude the effect of stock-based compensation and related payroll taxes.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on May 2, 2023 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment to 7 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 10,705 RSUs. One-fourth of the RSUs will vest on the first February 20, May 20, August 20, or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20, May 20, August 20, and November 20, thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast its first quarter of 2023 financial results conference call today, May 3, 2023, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
+    "id": "22e73cdb6ad6dd196147",
+    "brand": "SiTime",
+    "title": "SiTime Enables Higher Safety with Precision Timing for In-Car Connectivity",
+    "date": "2023-04-20",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Enables-Higher-Safety-with-Precision-Timing-for-In-Car-Connectivity-04-20-2023/default.aspx",
+    "summary": "New Family of Oscillators Addresses a $100M Market",
+    "body": [
+      "New Family of Oscillators Addresses a $100M Market",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Apr. 20, 2023-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today introduced its latest generation of automotive oscillators to enable higher safety for advanced driver assistance systems (ADAS), infotainment and car-to-home wireless connectivity. SiTime SiT1623 / 25 automotive-grade oscillators comply with the stringent AEC-Q100 standard and address a $100M market.",
+      "According to McKinsey (note 1), four macrotrends are driving growth in automotive – autonomous driving, connectivity, electrification, and shared vehicles. The market for automotive electrical/electronic components and software to serve these macrotrends is expected to reach $450 billion by 2030, which is more than double the growth of the overall automotive market.",
+      "Precision timing is the heartbeat of all intelligent, connected automotive electronics, and the number of timing chips in cars has grown and will continue to grow. SiTime believes that in 2018, vehicles used up to 20 timing chips. Today, SiTime believes cars have up to 60 timing chips, and that number will grow to 100 timing chips by 2026. The compute power and connectivity requirements for automotive electronics is expected to outpace the growth of the overall automotive market.",
+      "SiTime precision timing solutions, based on resilient and reliable silicon MEMS technology, are designed to perform in extreme conditions and provide the robust system performance and stability required in harsh environments. Today, the leading electric vehicle (EV) manufacturers work with SiTime because of the unique advantages offered by SiTime’s precision timing solutions. It is anticipated that broad adoption of precision timing solutions will continue as these devices become the de facto standard in cars.",
+      "“This new generation of automotive oscillators is an additional milestone in the precision timing industry,” asserts Pierre Delbos , Technology and Market Analyst, Sensing and Actuating at Yole Intelligence, part of Yole Group . “With the growing needs for high-frequency connectivity in cars and the inherent reliability of silicon-based oscillators, we expect the MEMS timing industry to grow with a 35 percent CAGR from 2021-27 2 .”",
+      "SiTime’s MEMS-based timing technology is known for high performance in harsh conditions such as high or low temperatures, shock, and vibration. The SiT1623/25 precision timing devices showcase SiTime’s proven advantages in reliability and frequency stability over a wide temperature range, combined with significant improvements in jitter and power consumption.",
+      "“Automotive is a dynamic market where electronics companies are innovating rapidly in the fields of automated driving, instrument clusters, and connectivity. It is a focus market for SiTime, where we uniquely deliver superior robustness and reliability,\" said Piyush Sevalia , executive VP Marketing, SiTime. “The new automotive-grade SiT1623/25 oscillators are designed to perform in extreme conditions with exceptional stability and jitter, enabling safer cars with higher performance ADAS. Precision timing is the heartbeat of the latest automotive technologies that keep drivers safe and connected.”",
+      "SiT1623/25 oscillators provide a high-temperature, low-power timing reference for leading automotive connectivity protocols, including SerDes and automotive Ethernet. Automotive applications require high-speed, in-car connectivity to transfer data between sensors, displays and central computers in the car. Each has stringent jitter requirements to ensure reliable ADAS system performance. The new oscillators offer exceptional jitter performance and ±50 ppm frequency stability over -40 o C to +125 o C. Excellent jitter and stability over extended temperature is crucial for reliable ADAS performance.",
+      "Key Features of SiT1623/25 Automotive Oscillators",
+      "Engineering samples are available now for qualified customers. General samples will be available in July 2023 . Volume production is expected in early 2024. Contact SiTime for ordering information.",
+      "Download the SiT1623/25 image . Learn more about the SiTime SiT1623 and SiT1625 oscillators. Learn more about SiTime automotive solutions .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "McKinsey & Company , “Automotive software and electronics 2030: Mapping the sector’s future landscape” July 2019",
+      "Yole Intelligence, “Status of MEMS Industry Report” 2022",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: (i) anticipated trends, challenges and growth in our business and the markets in which we operate, including pricing expectations, (ii) the size and growth potential of the markets for our solutions, and our ability to serve and expand our presence in those markets, and (iii) our ability to introduce and ship new products in volume; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-K filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20230420005339/en/"
+    ]
+  },
+  {
     "id": "2e5797bab48853ff80ae",
     "brand": "Microchip",
     "title": "Microchip Technology Announces Promotion of Rich Simoncic to Executive Vice President",
@@ -7573,6 +8974,29 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "bba581c6b2baac3b3bc8",
+    "brand": "SiTime",
+    "title": "SiTime Delivers Precision Timing Solution for Industry Leading Low Power FPGAs from Lattice Semiconductor",
+    "date": "2023-04-12",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Delivers-Precision-Timing-Solution-for-Industry-Leading-Low-Power-FPGAs-from-Lattice-Semiconductor-04-12-2023/default.aspx",
+    "summary": "Timing Solution Supports Secure IEEE 1588 Synchronization and Helps Accelerate 5G Fronthaul Deployment",
+    "body": [
+      "Timing Solution Supports Secure IEEE 1588 Synchronization and Helps Accelerate 5G Fronthaul Deployment",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Apr. 12, 2023-- SiTime Corporation (Nasdaq: SITM), the precision timing company, today announced that it will provide its precision timing solutions to Lattice Semiconductor , the low power programmable leader. The SiTime devices, a Cascade™ MEMS-based Clock-System-on-a-Chip (ClkSoC™) and an Emerald OCXO or Elite X™ Super-TCXO®, are incorporated into Lattice’s new synchronization hardware development platform.",
+      "“At Lattice, delivering customer-centric, power-efficient FPGA innovation with flexibility, scalability, and security is a top priority,” said Matt Dobrodziej , Vice President of Segment Marketing and Business Development, Lattice Semiconductor. “We are excited to further strengthen our partner ecosystem with this collaboration with SiTime to demonstrate the precision timing capabilities of the Lattice FPGA solutions. This innovation will enable our customers with more ways to develop and deploy low latency, secure, and synchronized solutions powered by our industry-leading FPGA technology.”",
+      "“Lattice and SiTime share a common objective – using the power of programmability to solve customer problems and accelerate network deployment,” said Lionel Bonnot , EVP Worldwide Sales and Business Development at SiTime. “Higher speeds, lower latency and distributed computing are driving new deployment architectures where equipment is subjected to environmental stressors such as shock, vibration, and temperature changes. These deployments require a new timing technology paradigm, and SiTime delivers.”",
+      "Key features of the Cascade SiT95141 Clock-System-on-Chip Family",
+      "SiTime’s precision timing solutions are available on the SiTimeDirect ™ store for shipment in as fast as 48 hours.",
+      "For more information on low power FPGA solutions from Lattice Semiconductor, please visit www.latticesemi.com .",
+      "For more information on SiTime precision timing devices, please visit https://www.sitime.com/products .",
+      "Download the SiTime – Lattice Semiconductor image .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20230412005312/en/"
+    ]
+  },
+  {
     "id": "41d83db0e7d2a1c1f4da",
     "brand": "Taitien",
     "title": "Taitien Introduce New High Precision (±10 ppm) CMOS Crystal Oscillator OY-B Type and OX-B Type",
@@ -7583,6 +9007,23 @@ export const manufacturerNews = [
     "body": [
       "With the arrival of the 5G era, the demand for high-speed transmission is increasing. In the high-frequency and high-energy-consumption environment, the requirements for the frequency stability and accuracy of crystal oscillators are also increasing. In the past, the commonly used IEEE1588 network communication standard used a 25 MHz quartz oscillator, the display used a 27 MHz oscillator, PCIe commonly used 33.333 MHz, and recently, due to the long-term operation of fanless PC systems in high-temperature environments, products with a frequency stability of ±25 ppm or ±50 ppm have gradually been replaced with higher-precision ±10 ppm quartz oscillators to improve signal stability and network quality. Taitien Electronics has launched a new generation of ±10 ppm high-precision CMOS crystal oscillators, OY-B Type and OX-B Type, to meet the demand between ordinary oscillators and temperature-compensated oscillators, providing a cost-effective high-precision solution. Customers in need are welcome to contact Taitien Electronics’ sales team for more product information and sample trials.",
       "• Smart Meter • Wireless Communication • IoT & Portable Devices"
+    ]
+  },
+  {
+    "id": "352222e7962e2b364888",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce First Quarter 2023 Financial Results on May 3, 2023",
+    "date": "2023-04-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Corporation-to-Announce-First-Quarter-2023-Financial-Results-on-May-3-2023-04-05-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., April 05, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its first quarter 2023 financial results on Wednesday, May 3, 2023, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., April 05, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its first quarter 2023 financial results on Wednesday, May 3, 2023, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, May 3, 2023 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. The live audio webcast of the conference call will also be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -7841,6 +9282,22 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "59be705c973e0eaad3e1",
+    "brand": "SiTime",
+    "title": "SiTime to Participate at Upcoming Financial Conferences",
+    "date": "2023-02-27",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-to-Participate-at-Upcoming-Financial-Conferences-02-27-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 27, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CFO, Art Chadwick, will participate at the following financial conferences.",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 27, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced that SiTime’s CFO, Art Chadwick, will participate at the following financial conferences.",
+      "Raymond James 44 th Annual Institutional Investor Conference Location: JW Marriott Grande Lakes, Orlando, FL Presentation: Tuesday, March 7, 2023 at 1:05 p.m. EST (10:05 a.m. PST) A live and archived webcast of the company’s presentation will be available in the Events section of SiTime’s Investor Relations website.",
+      "35 th Annual ROTH Conference Location: The Ritz-Carlton Laguna Niguel, Dana Point, CA Fireside Chat: Tuesday, March 14, 2023 at 1:30 p.m. PST A live and archived webcast of the company’s fireside chat will be available in the Events section of SiTime’s Investor Relations website.",
+      "Management will be available to meet with registered attendees through the day at each of the above events. Portfolio managers and analysts can request a meeting with SiTime management by contacting their sales representative at the respective hosting firms.",
+      "SiTime Corporation is a leading provider of precision timing solutions to the global electronics industry. Our precision timing solutions are the heartbeat of our customers’ electronic systems. They solve complex timing problems and enable industry-leading electronics products. We provide precision timing solutions that deliver extremely accurate, high performance timing that can withstand severe environmental conditions such as shock, vibration, rapid changes in temperature and other conditions. Our solutions have been designed into over 300 applications across our target markets, including communications and enterprise, automotive, industrial, aerospace, and mobile, IoT and consumer. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "275315ab2219f4e1852f",
     "brand": "Microchip",
     "title": "Microchip Plans to Invest $880 Million to Expand its Silicon Carbide (SiC) and Silicon (Si) Capacity in Colorado",
@@ -7885,6 +9342,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "e12ba24daf6d10a509af",
+    "brand": "SiTime",
+    "title": "SiTime Delivers 25x Better Timekeeping for Aerospace and Defense",
+    "date": "2023-02-16",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Delivers-25x-Better-Timekeeping-for-Aerospace-and-Defense-02-16-2023/default.aspx",
+    "summary": "Endura Precision Timing Solution Enables Faster GPS Signal Acquisition and Locking",
+    "body": [
+      "Endura Precision Timing Solution Enables Faster GPS Signal Acquisition and Locking",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Feb. 16, 2023-- SiTime Corporation (Nasdaq: SITM), a market leader in precision timing, today announced a 32 kHz MEMS Super-TCXO® that sets a new performance benchmark for timekeeping components in electronics. The SiT7910 is part of the SiTime Endura™ ruggedized family for aerospace and defense applications. Devices that use global positioning system (GPS) signals, such as ruggedized handheld radios, ground vehicles and sensors, can acquire and lock to GPS more quickly and securely with the 25x higher precision of this Super-TCXO.",
+      "“The GPS signal is ubiquitous and is a crucial part of national security, everyday communications, financial systems, and power grid operations,” said Piyush Sevalia , executive vice president of marketing at SiTime. “However, it is susceptible not just to environmental disruptions but also to jamming and spoofing. GPS modernization is a multibillion-dollar, multi-year effort to upgrade the system with better features, performance, and security. Instrumental to this modernization is precision timekeeping, which ensures the faster and more secure acquisition of, and locking to GPS signals, even in the harshest of environmental conditions. Our SiT7910 Super-TCXO excels at overcoming these challenges. Like other SiTime products, it is another example of using our MEMS, analog, and systems technologies to create precision timing solutions that solve the world's big problems today.”",
+      "Sevalia continued, “We estimate that the SiTime product portfolio currently addresses a SAM (served addressable market) of approximately $2 billion . With products like Endura Super-TCXO and other recently introduced families, we are well on our way to growing our SAM to $4 billion by the end of 2024.”",
+      "The SiT7910 is sampling now. Contact SiTime for order information. Volume production for the Endura SiT7910 is expected in Q2, 2023.",
+      "Upon release, all Endura precision timing solutions will be available on the SiTimeDirect ™ store for shipment in as fast as 48 hours.",
+      "Learn more about the Endura ruggedized SiT7910 Super-TCXO .",
+      "Learn more about SiTime aerospace and defense solutions .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20230216005322/en/"
+    ]
+  },
+  {
     "id": "23e060fbcc71900efa2f",
     "brand": "SiTime",
     "title": "Automotive Timing: Navigating Complexity with MEMS",
@@ -7918,6 +9397,32 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "a649f0edfd22886ff56d",
+    "brand": "SiTime",
+    "title": "SiTime Reports Fourth Quarter 2022 Financial Results",
+    "date": "2023-02-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Reports-Fourth-Quarter-2022-Financial-Results-02-01-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 01, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the fourth quarter and fiscal year ended December 31, 2022.",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 01, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the fourth quarter and fiscal year ended December 31, 2022.",
+      "Net revenue in the fourth quarter of 2022 was $60.8 million, a 19.7% decrease from the $75.7 million in the fourth quarter of 2021.",
+      "Net revenue for the year ended December 31, 2022 was $283.6 million, a 29.6% increase from the $218.8 million in the year ended December 31, 2021.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the fourth quarter of 2022, GAAP gross margins were $37.8 million, or 62.1% of revenue, GAAP operating expenses were $43.5 million, or 71.5% of revenue, GAAP loss from operations was $5.7 million, or 9.4% of revenue and GAAP net loss was $1.5 million, or $0.07 per diluted share.",
+      "For the year ended 2022, gross margins were $183.0 million, or 64.5% of revenue, operating expenses were $166.8 million or 58.8% of revenue, GAAP income from operations was $16.1 million, or 5.7% of revenue and net income was $23.3 million, or $1.03 per diluted share.",
+      "Total cash and cash equivalents were $34.6 million and short-term investments were $529.5 million on December 31, 2022.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the fourth quarter of 2022, non-GAAP gross margins were $38.4 million, or 63.1% of revenue, non-GAAP operating expenses were $28.2 million, or 46.3% of revenue, non-GAAP income from operations was $10.2 million, or 16.8% of revenue and non-GAAP net income was $14.4 million, or $0.64 per diluted share.",
+      "For the fiscal year 2022, non-GAAP gross margins were $184.9 million, or 65.2% of revenue, non-GAAP operating expenses were $109.1 million, or 38.5% of revenue, non-GAAP income from operations was $75.8 million, or 26.7% of revenue and non-GAAP net income was $82.9 million, or $3.66 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on January 31, 2023 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment to 9 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 24,555 RSUs. For 10,741 of the RSUs one-fourth of the RSUs will vest on the first February 20, May 20, August 20, or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20, May 20, August 20, and November 20, thereafter, subject to each such employee’s continued service on each vesting date. For 13,814 of the RSUs 1/3rd of the RSUs will vest February 20, 2024 and then 1/12th of the RSUs will vest in equal quarterly installments on each May 20, August 20, November 20, and February 20 thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast its fourth quarter and fiscal year 2022 financial results conference call today, February 1, 2023, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is a leading provider of precision timing solutions to the global electronics industry. Our precision timing solutions are the heartbeat of our customers’ electronic systems. They solve complex timing problems and enable industry-leading electronics products. We provide precision timing solutions that deliver extremely accurate, high performance timing that can withstand severe environmental conditions such as shock, vibration, rapid changes in temperature and other conditions. Our solutions have been designed into over 300 applications across our target markets, including communications and enterprise, automotive, industrial, aerospace, and mobile, IoT and consumer. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "cc6c73028a3d13b68416",
     "brand": "Taitien",
     "title": "Taitien release GNSS Positioning & Synchronization Solution",
@@ -7947,6 +9452,33 @@ export const manufacturerNews = [
       "To transfer data at higher speeds and with lower latency, networks need a stable and reliable clock that is generated by a timing grandmaster in the core and is transmitted to all nodes in the network. To ensure uptime, the downstream edge networks have a redundant local clock that acts as a backup and will continue to operate if the network clock is disrupted. The amount of time that the local clock can operate and maintain the same accuracy as the network clock is called holdover, which is typically one to four hours in edge networks. As shown in the plot below, Elite X Super-TCXOs meet this requirement.",
       "Hadamard deviation (HDEV) is a measure of the random noise and wander of the oscillator. Along with aging and stability, HDEV is a critical parameter for holdover. As shown in the plot below, the HDEV performance of Elite X is better (longer) compared to mini OCXOs. And with SiTime’s DualMEMS architecture, Elite X consistently minimizes random wander even under stressors like airflow.",
       "The bandwidth and latency requirements of 5G have placed greater requirements on timing. As networking equipment becomes more distributed and closer to the edge, timing solutions need to overcome new challenges – they must operate reliably in harsher, denser, and more demanding environments. Elite X Super-TCXOs provide a more robust and reliable holdover solution by replacing large, power-hungry quartz OCXOs."
+    ]
+  },
+  {
+    "id": "47c2d4c336bd07fad979",
+    "brand": "SiTime",
+    "title": "SiTime Expands Portfolio of Precision Timing Solutions for Aerospace and Defense with Two New Endura Oscillator Families",
+    "date": "2023-01-26",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Expands-Portfolio-of-Precision-Timing-Solutions-for-Aerospace-and-Defense-with-Two-New-Endura-Oscillator-Families-01-26-2023/default.aspx",
+    "summary": "Delivering up to 5x Better Stability, 10x Better Environmental Resilience, Best Jitter in Extreme Conditions",
+    "body": [
+      "Delivering up to 5x Better Stability, 10x Better Environmental Resilience, Best Jitter in Extreme Conditions",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jan. 26, 2023-- SiTime Corporation , (Nasdaq: SITM), the precision timing company, today announced two new Endura™ precision timing oscillator families. These ruggedized devices are engineered to deliver high performance in extreme conditions in aerospace-defense applications such as Positioning, Navigation and Timing (PNT), tactical communications, network synchronization and surveillance. The devices include the Endura ultra-stable Super-TCXO® and the Endura low-jitter differential oscillator. Both families deliver 10x better environmental resilience. In addition, the Endura Super-TCXO family delivers up to 5x better stability, while the differential oscillator family delivers the best jitter.",
+      "“Timing technology is ever more crucial in aerospace and defense applications where extreme conditions are the norm,” said Fari Assaderaghi , EVP, Technology and Engineering, SiTime. “Today, in these systems, timing is a major source of performance challenges during system verification, qualification, and field operation. This leads to significant engineering time spent in troubleshooting and/or negotiating waivers with end customers. With the drive to higher performance and positioning accuracy, timing requirements for new aerospace-defense electronics are only getting more stringent. It is difficult to foresee how legacy timing devices will continue to perform well in these new systems.”",
+      "“SiTime Endura precision timing solutions deliver a dramatically better user experience,” continued Assaderaghi. “Not only can designers count on the performance and reliability of Endura-based timing systems, but they can also save valuable development time that would have otherwise been spent in troubleshooting. The SiTime Endura family is fast becoming the preferred timing choice for aerospace and defense engineers.”",
+      "SiTime’s innovative MEMS, analog and systems technologies enable many features that simplify design. For example, frequencies are programmable up to 6 decimal places of accuracy and ensure that the designer can select the exact frequency they want, to enhance system performance. With a frequency stability specification as low as ±10 ppb, designers can replace unreliable, power-hungry, large OCXOs with easy-to-use Super-TCXOs. With an industry-leading power-supply noise rejection (PSNR) specification, SiTime devices are very resistant to power supply noise, which is a common problem in the dense electrical environments of aerospace-defense electronics.",
+      "Key Specifications of the Endura SiT5541 Ultra-stable Super-TCXOs",
+      "The device offers advanced specifications as below:",
+      "Key Specifications of the Endura SiT9551 / SiT9356 / SiT9357 Ultra-low-jitter Differential Oscillators",
+      "Endura differential oscillators enable low data error rates and uninterrupted communications for on-the-ground, mounted, dismounted and airborne conditions.",
+      "Both device families are sampling now. Contact SiTime for order information.",
+      "Volume production for Endura SiT5541 ultra-stable Super-TCXO is expected in March 2023 , and for Endura SiT9551 low-jitter differential oscillators in July 2023 .",
+      "Upon release, all Endura precision timing solutions will be available on SiTimeDirect ™ for quick configuration and 48-hour shipments.",
+      "Download Endura image . Endura ruggedized SiT5541 Super-TCXO. Endura ruggedized SiT9551 differential oscillator.",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20230126005410/en/"
     ]
   },
   {
@@ -8032,6 +9564,23 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "d91c7512609fbf6344c6",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Fourth Quarter 2022 Financial Results on February 1, 2023",
+    "date": "2023-01-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2023/SiTime-Corporation-to-Announce-Fourth-Quarter-2022-Financial-Results-on-February-1-2023-01-05-2023/default.aspx",
+    "summary": "SANTA CLARA, Calif., Jan. 05, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its fourth quarter 2022 financial results on Wednesday, February 1, 2023, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Jan. 05, 2023 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its fourth quarter 2022 financial results on Wednesday, February 1, 2023, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, February 1, 2023 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. The live audio webcast of the conference call will also be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "33ea0d77a6a08c67a51b",
     "brand": "Taitien",
     "title": "Taitien release Automotive Electronics Solution",
@@ -8069,6 +9618,47 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "cf4d8b0128d70462e15a",
+    "brand": "SiTime",
+    "title": "SiTime Wins GSA’s Best Financially Managed Semiconductor Company Award",
+    "date": "2022-12-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Wins-GSAs-Best-Financially-Managed-Semiconductor-Company-Award-12-09-2022/default.aspx",
+    "summary": "Company's Vision, Strong Growth and Financial Performance in 2022 Recognized by Semiconductor Industry Peers",
+    "body": [
+      "Company's Vision, Strong Growth and Financial Performance in 2022 Recognized by Semiconductor Industry Peers",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 9, 2022-- SiTime Corp. (NASDAQ: SITM), the precision timing company, today announced it has won the Global Semiconductor Alliance (GSA) Award for the Best Financially Managed Semiconductor Company Achieving up to $1 Billion in Annual Sales. SiTime received the prestigious industry award at the 2022 GSA Awards Dinner Celebration held on Dec. 8 in Santa Clara, CA.",
+      "The Best Financially Managed Semiconductor Company Award is derived based on a broad evaluation of the financial health and performance of public fabless and IDM semiconductor companies. Numerous financial metrics as well as their respective rates of change or year-over-year improvement are analyzed. These financial metrics transverse various categories including but not limited to growth rates, margins, cash flow, profitability ratios, efficiency ratios and return on capital. All companies are ranked on each metric as well as its rate of change, and then the overall performance is compared to the peer universe to determine the winner.",
+      "“We are honored to be recognized by the global semiconductor industry with the Best Financially Managed Semiconductor Company Award,” said Rajesh Vashist , CEO of SiTime. \"SiTime is on an exciting journey to build an iconic company that delivers value to all our stakeholders. From the very beginning, we articulated a vision to disrupt the industry, and with perseverance, creativity, and leadership, we are transforming the $10B timing market. This award is dedicated to our worldwide team, who has been focused and courageous, delivering precision timing solutions adopted by 20,000 customers in 300 applications across all electronics. A heartfelt thank you to the SiTime team, our customers, investors, and the Global Semiconductor Alliance for joining us on our journey.”",
+      "“SiTime continues to make innovative strides within the semiconductor industry, as the pure-play precision timing leader with a year-over-year improvement and top financial performance since its IPO. SiTime’s growth strategy is built on a solid foundation of financial performance that is transforming the timing market. This recognition is well deserved, and we congratulate the team on all its accomplishments,” said Jodi Shelton , President and Co-Founder of GSA.",
+      "The annual GSA Awards Celebration is the industry’s premier event. Each year the GSA recognizes companies that have demonstrated excellence through their vision, strategy, execution and future opportunity. The celebration honors the achievements of semiconductor companies in several categories ranging from outstanding leadership to financial accomplishments, as well as overall respect within the industry. For a list of winners, please visit the event website.",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221209005506/en/"
+    ]
+  },
+  {
+    "id": "ca203b55fa31f8c1f995",
+    "brand": "SiTime",
+    "title": "SiTime Rearchitects Wireless Infrastructure Timing with New Elite RF Platform",
+    "date": "2022-12-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Rearchitects-Wireless-Infrastructure-Timing-with-New-Elite-RF-Platform-12-07-2022/default.aspx",
+    "summary": "Integrated Super-TCXO Delivers RF and Synchronization Performance, 30x Higher Reliability, and 20x Better Environmental Resilience",
+    "body": [
+      "Integrated Super-TCXO Delivers RF and Synchronization Performance, 30x Higher Reliability, and 20x Better Environmental Resilience",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 7, 2022-- SiTime Corp. (NASDAQ: SITM), the precision timing company, today announced a new precision timing platform, Elite RF™, that simplifies timing architecture in wireless infrastructure. The Elite RF Super-TCXO® enables higher bandwidth and lower latency that is critical to future 5G and satellite communications deployment. This new platform expands SiTime’s SAM by $150M with target applications such as infrastructure radios in small cells, remote radio units (RRUs), microwave backhaul, and SATCOM equipment.",
+      "The Elite RF Super-TCXO is an entirely new class of MEMS-based temperature-controlled oscillators. They are purpose-built to withstand extreme environments in which 5G radios are deployed, while delivering the phase noise, accuracy, and resilience in a single, highly integrated device. These devices also meet the stringent performance requirements specified by the IEEE 1588v2 timing synchronization protocol.",
+      "Until now, mini-OCXOs were the primary timing reference for 5G and SATCOM radios. Mini-OCXOs provided the stability over changing temperature that was necessary to clock advanced synchronized radios. While mini-OCXOs are accurate, they are notoriously unreliable, especially in harsh environments, and they consume excessive power and board space and require additional components, such as jitter cleaners and VCXOs for generating RF-capable clocks. One Elite RF Super-TCXO replaces all these components.",
+      "“To enable new services, radios are expected to deliver 10x the bandwidth of previous generations with significantly lower latency,” said Piyush Sevalia , executive VP of marketing, SiTime. “To achieve these performance goals, next-gen radios must be deployed closer to the user, and all nodes in the network must be time-synchronized. Past radio architectures used separate timing devices for the radio and for synchronization. The SiTime Elite RF platform integrates these two clocking functions, simplifying the radio timing architecture and delivering on the promise of 5G bandwidth and coverage.”",
+      "Limited customer sampling available now; general sampling available in Q2 2023; mass production is expected in Q3 2023. Contact SiTime for additional product and ordering information.",
+      "Download Elite RF photo Learn more about the Elite RF SiT5376 / SiT5377 Super-TCXOs Learn more about SiTime precision timing solutions Request datasheet Visit the SiTime Timing Essentials Learning Hub to learn more about precision timing",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221207005303/en/"
+    ]
+  },
+  {
     "id": "31c1e33f0bb4e65aa66c",
     "brand": "Microchip",
     "title": "Microchip Showcases RISC-V-Based FPGA and Space-Compute Solutions at RISC-V Summit",
@@ -8084,6 +9674,31 @@ export const manufacturerNews = [
       "RISC-V Summit attendees can see Microchip’s PolarFire family and Mi-V ecosystem, PolarFire 2 family and design tool suite preview, and HPSC offerings December 13-14, 2022, in Booth #PG5, Hall 2, at the San Jose McEnery Convention Center in San Jose, California. Attendees can learn more about Microchip during the following presentations at the conference:",
       "For complete information about Microchip’s FPGA families click here .",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "c3567348f96a7e20313c",
+    "brand": "SiTime",
+    "title": "SiTime Precision Timing Solution Provides Clocking for New AMD Alveo X3 Series Platform",
+    "date": "2022-12-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Precision-Timing-Solution-Provides-Clocking-for-New-AMD-Alveo-X3-Series-Platform-12-06-2022/default.aspx",
+    "summary": "Cascade ClkSoC Helps Enable Platform to Deliver Low Latency Trade Execution and Risk Management",
+    "body": [
+      "Cascade ClkSoC Helps Enable Platform to Deliver Low Latency Trade Execution and Risk Management",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 6, 2022-- SiTime Corporation (Nasdaq: SITM), the precision timing company, announced today that AMD is using SiTime MEMS precision timing solutions for its new Alveo™ X3 series, the first AMD network cards designed with screened FPGAs and optimized specifically for low latency electronic trading. Designed for the fintech industry, AMD’s first network interface card (NIC) platform is optimized for electronic trading systems that require lower latency and security in every transaction. The SiTime SiT95145 Cascade™ clock system on a chip (ClkSoC™) is a unique single chip solution that generates all the clocks in the Alveo X3 NIC and delivers superior performance required by high-speed networks, and data centers that are the backbone of stock exchanges.",
+      "“Electronic trading continues to evolve and the race to the lowest latency trade execution is critical to how financial firms operate,” said Hamid Salehi , director of product marketing, Fintech and Blockchain Technologies, AMD. “The Alveo X3 series brings low latency and adaptive computing onto a single platform to give our customers a competitive advantage for today and tomorrow. In this system, we used the SiTime SiT95145 Cascade clock system on a chip to supply all critical clocks. This precision timing device replaced multiple oscillators and resonators, simplified our clock tree design, and helped us save verification time, accelerating our time to market.”",
+      "Leading financial trading firms, quants, hedge fund managers and exchanges demand near instantaneous, ultra-low-latency trade execution and risk management to maintain competitive advantage and outperform the market in today’s volatile environment. High-performance NICs built with precision timing components are critical to the speed and accuracy of automated trading systems designed to complete transactions within milliseconds.",
+      "“Higher speeds and lower latency are the two major requirements of new communications networks as they enable new services,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Precision timing plays a crucial role in fulfilling these requirements by delivering higher performance and robustness for modern communications deployment. SiTime has a complete portfolio of oscillators and clocks that offer compelling benefits, whether it be in performance, robustness, reliability, integration, size or power. These benefits enable unique capabilities, simplify customer’s designs, save verification time, and accelerate our customers’ time to revenue.”",
+      "AMD’s FPGA-based platform delivers low-latency performance benefits through turnkey networking IP, state-of-the-art connectivity and timing technology, and hardware adaptability for evolving use cases and future electronic trading requirements. The Alveo X3 low-latency data center accelerator card can serve as a plug-and-play NIC, providing deterministic response time for rapid, reliable trade execution.",
+      "Cascade, with SiTime’s MEMS technology combined with a low noise and feature-rich on-chip PLL IC, enables more robust system timing. This ClkSoC precision timing solution is designed to deliver ultra-low jitter even in the presence of noise, always-accurate frequency synthesis without crystal capacitive mismatching, 10x greater vibration resistance, always-reliable startup in harsh environments and fast hitless switching to ensure redundancy.",
+      "Learn more about the SiTime precision timing solutions:",
+      "Download Alveo X3 – Cascade Clock Generator Image .",
+      "Discover the full range of SiTime MEMS precision timing solutions .",
+      "Visit the SiTime Timing Essentials Learning Hub to learn more about precision timing.",
+      "SiTime Corporation is a market leader in silicon MEMS precision timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221206005485/en/"
     ]
   },
   {
@@ -8159,6 +9774,26 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "50dc1b54b6aa107b87a2",
+    "brand": "SiTime",
+    "title": "SiTime Sets New Benchmark in Timing Performance with New Precision Oscillator for Data Centers and 5G Infrastructure",
+    "date": "2022-11-10",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Sets-New-Benchmark-in-Timing-Performance-with-New-Precision-Oscillator-for-Data-Centers-and-5G-Infrastructure-11-10-2022/default.aspx",
+    "summary": "Delivering Unmatched Combination of 30x Higher Reliability, 4x Smaller Size, and 4x Lower Power",
+    "body": [
+      "Delivering Unmatched Combination of 30x Higher Reliability, 4x Smaller Size, and 4x Lower Power",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 10, 2022-- SiTime Corp. (NASDAQ: SITM), the precision timing company, today announced the SiT5503 Elite X™ Super-TCXO ® , that raises the bar on timing performance in data centers and 5G infrastructure. By 2024, the addressable market for precision timing in Comms-Enterprise is expected to be $1.3 billion . The SiT5503 Elite X Super-TCXO will address $200M of this market by delivering an unmatched combination of features and performance that enable faster, more reliable networks.",
+      "“Today’s 5G and edge network applications require precision timing solutions designed to operate reliably in demanding environments,” said Piyush Sevalia , EVP marketing, SiTime. “With the SiTime SiT5503 MEMS Super-TCXO, system designers now have a compelling solution. They can replace large, power-hungry quartz OCXOs with the SiT5503, and meet the operators’ holdover requirements, even in the presence of severe environmental stressors.”",
+      "To transfer data at higher speeds and lower latency, networks need a stable and reliable clock that is generated by a timing grandmaster in the core and is transmitted to all nodes in the network. To ensure uptime, downstream edge networks have a redundant, local, stable clock that continues to operate even if the network clock is disrupted. The amount of time that the local clock can operate and maintain the same accuracy as the network clock is called holdover, which, in edge networks, is typically 4 hours. The SiTime SiT5503 Super-TCXO meets this requirement.",
+      "Samples of the SiT5503 TCXO are available now. Contact SiTime for order information. Volume production is expected in 1H2023.",
+      "Learn more about the SiT5503 and SiTime precision timing solutions .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 3 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; adoption of our new solutions by our customers; quality and performance of our products; introduction of new products by our competitors; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221110005404/en/"
+    ]
+  },
+  {
     "id": "ec1c0cf187ed579ca1c2",
     "brand": "Microchip",
     "title": "New Industrial Gigabit Ethernet Transceivers Offer Precision Timing Protocol to Optimize Process Automation Functionality",
@@ -8177,6 +9812,26 @@ export const manufacturerNews = [
       "The LAN8840 (48 QFN) and LAN8841 (64 WQFN) are now available in high-volume production. Pricing starts at $2.78 in 10,000-piece quantities . For additional information or to purchase, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s Purchasing and Client Services website, www.microchipDIRECT.com .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "2dcedbd2c9f83066314e",
+    "brand": "SiTime",
+    "title": "MEDIA ALERT: SiTime to Showcase Precision Timing Solutions at ITSF 2022",
+    "date": "2022-11-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/MEDIA-ALERT-SiTime-to-Showcase-Precision-Timing-Solutions-at-ITSF-2022-11-07-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 7, 2022-- ITSF 2022 – SiTime Corp. (NASDAQ: SITM), a leader in precision timing, today announced the details of its participation at the International Timing and Sync Forum (ITSF), the largest timing and sync event in the world.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Nov. 7, 2022-- ITSF 2022 – SiTime Corp. (NASDAQ: SITM), a leader in precision timing, today announced the details of its participation at the International Timing and Sync Forum (ITSF), the largest timing and sync event in the world.",
+      "The ITSF event begins on Monday, November 7 and continues through Thursday, November 10 .",
+      "ITSF will take place at Kö59 Hotel in Dusseldorf, Germany .",
+      "Both the SiTime presentation and webinar showcase the latest time and synchronization solutions, innovations, advances, and challenges in automotive, communications & enterprise, and aerospace & defense, as well as many other existing and emerging vertical markets for which precise timing and sync is becoming increasingly important. Learn more about SiTime precision timing solutions .",
+      "Advances in TCXO Technology for ±5 ppb Stratum 3E Synchronization (Day 3: Sources of Time/Time References Track) Date: Thursday, November 10 Time: 14:30 pm CEST Location: ITSF 2022, Kö59 Hotel, Dusseldorf, Germany SiTime Speaker: Jeff Gao , VP Product Marketing",
+      "The Need for Durable Timing in Emerging Applications Time: Watch now Location: On-demand SiTime Speakers: Gary Giust , Sr. Mgr, Technical Marketing, Jeff Gao , VP Product Marketing, Jagdeep Bal , Director, Customer Engineering",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; adoption of our new solutions by our customers; quality and performance of our products; introduction of new products by our competitors; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221107006007/en/"
     ]
   },
   {
@@ -8207,6 +9862,29 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "1eb9f3e2bca4b345fad1",
+    "brand": "SiTime",
+    "title": "SiTime Reports Third Quarter 2022 Financial Results",
+    "date": "2022-11-02",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Reports-Third-Quarter-2022-Financial-Results-11-02-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 02, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the third quarter ended September 30, 2022.",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 02, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), the precision timing company, today announced financial results for the third quarter ended September 30, 2022.",
+      "Net revenue in the third quarter of 2022 was $73.1 million, a 16.0% increase from the $63.0 million in the third quarter of 2021 and an 8.0% decrease from the $79.4 million in the second quarter of 2022.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the third quarter of 2022, GAAP gross margins were $47.3 million, or 64.7% of revenue, GAAP operating expenses were $43.8 million, or 59.9% of revenue, GAAP income from operations was $3.5 million, or 4.8% of revenue and GAAP net income was $5.8 million, or $0.26 per diluted share.",
+      "Total cash and cash equivalents were $41.6 million and short-term investments were $522.2 million on September 30, 2022.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the third quarter of 2022, non-GAAP gross margins were $47.7 million, or 65.2% of revenue, non-GAAP operating expenses were $28.1 million, or 38.4% of revenue, non-GAAP income from operations was $19.6 million, or 26.8% of revenue and non-GAAP net income was $21.9 million, or $0.97 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on November 2, 2022 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment to 31 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 64,083 RSUs. For 53,487 of the RSUs one-fourth of the RSUs will vest on the first February 20, May 20, August 20, or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20, May 20, August 20, and November 20, thereafter, subject to each such employee’s continued service on each vesting date. For 10,596 of the RSUs 1/16th of the RSUs vest in equal quarterly installments on each November 20, February 20, May 20, and August 20 thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast its third quarter of 2022 financial results conference call today, November 2, 2022, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time). To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is a leading provider of precision timing solutions to the electronics industry. Our solutions are the heartbeat of our customers’ electronic systems, solve complex timing problems and enable industry-leading electronics products. We provide precision timing solutions that deliver extremely accurate, high performance timing that can withstand severe environmental conditions such as shock, vibration, rapid changes in temperature and other conditions. Our solutions have been designed into over 250 applications across our target markets, including communications and enterprise, automotive, industrial, aerospace, and mobile, IoT and consumer. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "cd8b9f474cfb6741dc7f",
     "brand": "Microchip",
     "title": "Smart Metering Platform Available on 32-bit MCU Product Family Equipped with an MPL460 PLC Modem",
@@ -8227,6 +9905,29 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "6dba3df8cef4ae6482ac",
+    "brand": "SiTime",
+    "title": "SiTime Expands Automotive SAM with New Family of Precision Timing Solutions",
+    "date": "2022-10-18",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Expands-Automotive-SAM-with-New-Family-of-Precision-Timing-Solutions-10-18-2022/default.aspx",
+    "summary": "SiT1881 Oscillators Deliver Unmatched Combination of 4x Better Stability, 20% Lower Power , 30% Smaller Size",
+    "body": [
+      "SiT1881 Oscillators Deliver Unmatched Combination of 4x Better Stability, 20% Lower Power , 30% Smaller Size",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 18, 2022-- SiTime Corporation (NASDAQ: SITM), the precision timing company, today introduced an ultra-low-power 32 kHz oscillator family that provides accurate time keeping for advanced driver assistance systems (ADAS), infotainment, instrument clusters and electronic control units (ECUs). The unique combination of 4x better stability and up to 20% lower power extends system battery life.",
+      "According to Gartner , the automotive electronics segment will continue its double-digit growth over the next three years as semiconductor content per vehicle surges during the market’s transition to electric and autonomous vehicles. Gartner projects semiconductor content per vehicle will increase from $712 in 2022 to $931 in 2025. This continued growth is driving demand for precision timing content in automotive applications. An electric car uses up to 60 timing devices, and that number is expected to grow as cars incorporate more and smarter electronics.",
+      "“SiTime invented the 32 kHz precision timing market. With the launch of this new oscillator family, we are expanding our kHz portfolio from mobile IoT-consumer into automotive,” said Piyush Sevalia , EVP marketing, SiTime. “Building on more than a decade of precision timing innovation, SiTime is delivering a unique combination of miniature size, exceptional stability, and ultra-low power in 32 kHz oscillators. SiT1881 will quickly become the standard for power- and space-constrained time-keeping applications in today’s cars.”",
+      "To conserve power, electronic subsystems need to be turned on and off frequently and accurately. Since the 32 kHz oscillator (XO) is the time keeping element, and is always-on, its accuracy and power consumption play a significant role in reducing overall system power. The SiT1881 is the industry’s smallest XO, delivering ±50 ppm of stability, the most accurate amongst all 32 kHz XOs, with up to 20% lower power.",
+      "As electronics become smaller and denser, semiconductor devices also need to shrink. Unlike legacy quartz alternatives, in which resonator size increases with decreasing frequency, SiTime MEMS technology enables SiT1881 XO to fit in a tiny QFN package that is 30% smaller.",
+      "Engineering samples of the SiT1881 oscillators will be available through SiTimeDirect beginning Nov. 1, 2022 . Volume production is expected in Q2 2023.",
+      "Contact SiTime for additional product and ordering information.",
+      "SiT1881 Datasheet | SiT1881 Product Page SiTime Automotive Solutions Video Media image Blog: A small but mighty 32-kHz ultra-low power automotive clock",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; adoption of our new solutions by our customers; quality and performance of our products; introduction of new products by our competitors; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221018005322/en/"
+    ]
+  },
+  {
     "id": "73dc08f09a529334162a",
     "brand": "Microchip",
     "title": "New Arm®-Based PIC® Microcontrollers Create an Easier Way to Add Bluetooth® Low Energy Connectivity",
@@ -8244,6 +9945,91 @@ export const manufacturerNews = [
       "For additional information or to purchase, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s Purchasing and Client Services .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "626978c3dba802b89ae4",
+    "brand": "SiTime",
+    "title": "SiTime to Showcase Precision Timing Solutions at Open Compute Project (OCP) Global Summit 2022",
+    "date": "2022-10-17",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-to-Showcase-Precision-Timing-Solutions-at-Open-Compute-Project-OCP-Global-Summit-2022-10-17-2022/default.aspx",
+    "summary": "Complete Timing System Delivers Most Accurate Solution for Network Switching and 5G ORAN",
+    "body": [
+      "Complete Timing System Delivers Most Accurate Solution for Network Switching and 5G ORAN",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 17, 2022-- 2022 OCP Global Summit - SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced its participation at the Open Compute Project (OCP) Global Summit 2022 in Santa Clara , October 18-20 . At the Open Compute Project (OCP) and Time Appliances Project (TAP) booth, SiTime will demonstrate complete timing solutions, including the Elite Super-TCXO, Cascade Network Synchronizer, and IEEE 1588 software. This solution achieves Class D accuracy, the highest level defined in IEEE 1588 and a requirement for high performance in next-gen network switches and 5G radio access networks (RAN).",
+      "5G promises ultra-fast speeds at ultra-low latency. To achieve this goal, 5G systems incorporate timing that is suitable for a wide range of deployment scenarios in demanding environmental conditions. In addition, many of the enhanced 5G radio techniques rely on a tight end-to-end synchronization, which requires significant timing accuracy in 5G radio and fronthaul networking infrastructure.",
+      "“SiTime offers complete precision solutions for high performance communications and enterprise data centers,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Our MEMS technology delivers best-in-class environmental resilience for timing, which in turn enables higher speeds and lower latency. We are excited to showcase this complete solution at OCP Summit 2022 and are committed to similar industry initiatives that push the boundaries of timing.”",
+      "Join us at OCP Global Summit, October 18-20, 2022",
+      "Join SiTime in the Experience Center OCP-TAP booth #4 to view the demonstrations, meet with timing experts, ask questions, and learn more about OCP-TAP oscillator classes. The demos showcase the implementation of open-source IEEE 1588 time synchronization on Marvell Prestera® DX 7300 Ethernet switching silicon using SiTime’s Elite Super-TCXO and Cascade Network Synchronizer.",
+      "In addition, Gary Giust , SiTime’s Sr. Manager Technical Marketing, will present “New Oscillator Classes Simplify Adoption for Synchronizing Traffic in Data Centers” at 12:30pm on October 20 in the Track “EW: Time Appliance Project (TAP).” Gary will summarize ongoing work of the OCP-TAP Oscillator Workstream performed in collaboration with other industry leaders.",
+      "About OCP-TAP Oscillator Workstream and Open Compute Project (OCP) Summit",
+      "The OCP-TAP Oscillator Workstream brings together leading companies that develop and apply oscillators to synchronize time throughout a data center.",
+      "The Open Compute Project (OCP) Summit is the largest gathering of technologists looking to apply the benefits of open source and open collaboration to hardware and software, and rapidly increase the pace of innovation in, near and around the data center and beyond. The in-person event is held twice each year - in the Spring the OCP Regional Summit is held in Europe , with a specific focus on the challenges and solutions unique to that region of the globe; while the OCP Global Summit is the largest, held in the Fall each year in San Jose, California .",
+      "Empowering Open is the theme for the 2022 Global Summit. The world’s most innovative organizations - from hyperscalers to colo-facilities to enterprise and government - have realized the benefits of openly researching, developing, testing, deploying, and sharing technologies through collaboration.",
+      "Learn more about the 2022 Open Compute Summit.",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221017005296/en/"
+    ]
+  },
+  {
+    "id": "f2295a55321370820344",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Third Quarter 2022 Financial Results on November 2, 2022",
+    "date": "2022-10-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Corporation-to-Announce-Third-Quarter-2022-Financial-Results-on-November-2-2022-10-05-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., Oct. 05, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its third quarter 2022 financial results on Wednesday, November 2, 2022, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Oct. 05, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the precision timing company, will announce its third quarter 2022 financial results on Wednesday, November 2, 2022, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, November 2, 2022 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. The live audio webcast of the conference call will also be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
+    "id": "1aeee466a737e541066c",
+    "brand": "SiTime",
+    "title": "SiTime Delivers Precision Timing Solution for Tesla Dojo AI Supercomputer",
+    "date": "2022-10-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Delivers-Precision-Timing-Solution-for-Tesla-Dojo-AI-Supercomputer-10-03-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 3, 2022-- SiTime Corporation (NASDAQ: SITM), the precision timing company, announced today that it is delivering precision timing solutions for the Tesla Dojo System, featured in Tesla’s AI Day 2022.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 3, 2022-- SiTime Corporation (NASDAQ: SITM), the precision timing company, announced today that it is delivering precision timing solutions for the Tesla Dojo System, featured in Tesla’s AI Day 2022.",
+      "As mentioned in the AI day 2 presentation on Dojo Supercomputer, Dojo has been built with a no limits philosophy and Dojo’s system design lead, Bill Chang noted, “Solving density problems is the cornerstone of achieving our system performance. Unlike conventional designs, we had to design a unique power module which is very dense and integrates all components, including timing. SiTime’s MEMS clocking technology and system-level knowledge enabled a power module that optimized unprecedented density and complex integration, which in turn, enabled high system performance on Dojo.”",
+      "The high-performance levels need highly accurate, stable, and reliable clocking. Precision timing is the heartbeat that enables the boundaries of electronics. Bill Chang stated, “The design could not follow the tried-and-tested rules for timing devices, which is to place them in an electrically 'quiet' area of the board.” The Dojo team collaborated with SiTime to help debug and solve this complex density and performance problem.",
+      "Through close engineering collaboration and multiple iterations over an extended period, SiTime’s engineers provided an alternative MEMS oscillator, along with system-level techniques, that fixed the problem for dense integration design of Dojo power module.",
+      "“The problem on Tesla’s Dojo power module is one of the more unique cases in my 35 year engineering career,” stated Nara Bharath , executive vice president of systems engineering at SiTime. “The power module for Tesla’s Dojo system is very dense, with vertical integration of key components, including clocks. We worked closely with Tesla engineers to find the root cause, select the right SiTime part and program it appropriately to fix this problem, ensuring that the system works in harsh conditions. Our collaboration with Tesla is a great example of how leaders can work together to advance the future of electronics.”",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20221003006033/en/"
+    ]
+  },
+  {
+    "id": "f4eeb7cd2c3926d6ba60",
+    "brand": "SiTime",
+    "title": "SiTime Expands Addressable Market with its New Precision Timing Solution for Autonomous Vehicles",
+    "date": "2022-09-27",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Expands-Addressable-Market-with-its-New-Precision-Timing-Solution-for-Autonomous-Vehicles-09-27-2022/default.aspx",
+    "summary": "New Differential Oscillators Deliver 10x Higher Resilience and Reliability to Enable Level 4 and 5 Advanced Driver Assistance Systems (ADAS)",
+    "body": [
+      "New Differential Oscillators Deliver 10x Higher Resilience and Reliability to Enable Level 4 and 5 Advanced Driver Assistance Systems (ADAS)",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 27, 2022-- SiTime Corporation (NASDAQ: SITM), a leader in precision timing, today introduced a new automotive oscillator family, based on SiTime’s advanced MEMS technology. The new differential oscillators are 10x more resilient and ensure reliable operation of ADAS across extreme road conditions and temperatures. The launch of the new automotive oscillator, AEC-Q100 SiT9396/7, expands the SiTime served available market (SAM) by $50 million .",
+      "“Indeed, the market for radar, camera, LiDAR, and computing for ADAS is accelerating very fast,” reports Pierrick Bouley , Senior Analysts at Yole Intelligence, part of Yole Group . “With a 13.2% CAGR, we see this market growing from $15.4 billion in 2022 to $28.6 billion in 2027 (note 1).”",
+      "As automotive safety systems integrate more sensors and cameras, they are generating an explosion of data that is crucial for safe, autonomous operation. According to the Automotive Edge Computing Consortium , a vehicle generates 2 TB per hour today, increasing 10x to 20 TB per hour by 2025.",
+      "ADAS sensor data must be transferred at very high speeds within the in-car network, even in the most demanding environments, so that ADAS computers can make timely decisions for a safe, reliable journey.",
+      "Timing is the heartbeat of all high-speed communications. Legacy timing technology is one of the weakest links in today’s sophisticated car electronics. In fact, quartz devices are susceptible to vibration and shock, extreme temperatures, and exhibit performance degradation over time. SiTime’s new SiT9396/7 precision timing solutions, based on resilient and reliable silicon MEMS technology, are designed to perform in extreme conditions and ensure reliable operation of ADAS computers, domain/zone controllers, radar, and LiDAR subsystems.",
+      "“As more cars are equipped with ADAS technologies, precision timing becomes a critical component for safety,” said Piyush Sevalia , EVP marketing, SiTime. “SiTime’s automotive-grade timing solutions mitigate safety and reliability challenges, delivering unmatched benefits to automotive OEMs and Tier 1 suppliers. SiTime continues to expand its SAM and delivers higher performance levels to our automotive customers. We work with leading EV OEMs today to deliver autonomous driving innovations that are redefining how we drive, navigate, and experience our cars.”",
+      "Samples of the SiT9396/7 differential oscillators are available now. Contact SiTime for order information and volume production expected in 2Q23.",
+      "Download SiT9396/7 photos: Image 1 | Image 2 SiT9396 Datasheet SiT9397 Datasheet Watch Video",
+      "Learn more about the SiT9396 /7 oscillators, SiTime MEMS precision timing solutions and SiTime timing solutions for ADAS .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com .",
+      "1. Semiconductor Trends for automotive report, Yole Intelligence, 2022",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to ship products; quality and performance of our products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20220927005363/en/"
     ]
   },
   {
@@ -8341,6 +10127,29 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "aa8bd70a6d474c0baa78",
+    "brand": "SiTime",
+    "title": "SiTime Reports Second Quarter 2022 Financial Results",
+    "date": "2022-08-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Reports-Second-Quarter-2022-Financial-Results-08-03-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., Aug. 03, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in precision timing, today announced financial results for the second quarter ended June 30, 2022.",
+    "body": [
+      "SANTA CLARA, Calif., Aug. 03, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in precision timing, today announced financial results for the second quarter ended June 30, 2022.",
+      "Net revenue in the second quarter of 2022 was $79.4 million, a 78.5% increase from the $44.5 million in the second quarter of 2021 and a 13.0% increase from the $70.3 million in the first quarter of 2022.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the second quarter of 2022 gross margins were $52.7 million, or 66.3% of revenue, operating expenses were $40.4 million, or 50.9% of revenue, GAAP income from operations was $12.3 million, or 15.5% of revenue and net income was $12.9 million, or $0.57 per diluted share.",
+      "Total cash and cash equivalents were $580.3 million on June 30, 2022.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the second quarter of 2022, non-GAAP gross margins were $53.0 million, or 66.7% of revenue, non-GAAP operating expenses were $28.3 million, or 35.6% of revenue, non-GAAP income from operations was $24.7 million, or 31.1% of revenue and non-GAAP net income was $25.3 million, or $1.11 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on August 3, 2022 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment to 34 newly hired non-executive individuals globally. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 79,040 RSUs. One-fourth of the RSUs will vest on the first February 20, May 20, August 20, or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20, May 20, August 20, and November 20, thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast its second quarter of 2022 financial results conference call today, August 3, 2022, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time).To join the conference call via phone, participants are required to complete the following registration form to receive a dial-in number and dedicated PIN for accessing the conference call. The conference call will also be available via a live audio webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website.",
+      "SiTime Corporation is a leading provider of precision timing solutions to the electronics industry. Our solutions are the heartbeat of our customers’ electronic systems, solve complex timing problems and enable industry-leading electronics products. We provide precision timing solutions that deliver extremely accurate, high performance timing that can withstand severe environmental conditions such as shock, vibration, rapid changes in temperature and other conditions. Our solutions have been designed into over 250 applications across our target markets, including communications and enterprise, automotive, industrial, aerospace, and mobile, IoT and consumer. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "fc97c2019ef064c8dfd9",
     "brand": "Microchip",
     "title": "Microchip Expands Its Portfolio of MPU-Based System-on-Modules (SOMs) With the SAM9X60D1G-SOM",
@@ -8391,6 +10200,46 @@ export const manufacturerNews = [
       "“CXL memory solutions are expected to create many new opportunities in the future for the industry, with continuous emergence of more complex memory-bound future applications. It will allow customers to manage memories more efficiently through additional scaling in memory bandwidth and capacity at lower TCO. SK hynix expects that Microchip's SMC 2000 memory controller will provide a desirable solution to satisfy such needs and accelerate expanding the overall CXL ecosystem,” said Uksong Kang, vice president of DRAM Product and Planning at SK hynix.",
       "“SMART has designed Microchip’s SMC 2000 into our CXL E3.S Memory Module (XMM) which is being adopted in new CXL-enabled platforms,” states Satya Iyer, SMART Modular’s vice president of Specialty Memory. Iyer continues, “SMART has extensive experience launching new products based on emerging industry interconnect standards, such as OpenCAPI DDIMMs, and is now working closely with Microchip to enable XMMs as one of the CXL products in our portfolio.”",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "9415a569843bb55e8eea",
+    "brand": "SiTime",
+    "title": "New SiTimeDirect Online Store Ships Fully-Customized Precision Timing Solutions as Fast as 48 Hours",
+    "date": "2022-07-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/New-SiTimeDirect-Online-Store-Ships-Fully-Customized-Precision-Timing-Solutions-as-Fast-as-48-Hours-07-07-2022/default.aspx",
+    "summary": "Programmability Enables Immediate Availability of Billions of Configurations",
+    "body": [
+      "Programmability Enables Immediate Availability of Billions of Configurations",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jul. 7, 2022-- SiTime Corporation (NASDAQ: SITM), a leader in precision timing, today opened SiTimeDirect™ – the industry’s first online store to ship fully-customized precision timing solutions; most ship as fast as 48 hours. The speed and flexibility, during global semiconductor shortages, eliminates delays and accelerates revenue for electronics companies. Additionally, with over 150 billion configurations available due to SiTime’s unique programmability, engineers get exactly what they want, when they want it.",
+      "“Precision timing is the heartbeat of electronics. In a supply constrained market, hardware engineers often wait up to 20 weeks or longer to get the exact timing specifications required,” said Piyush Sevalia , executive vice president of marketing at SiTime. “With our unique programmable architecture and SiTimeDirect, engineers can configure their exact specification online, get the part shipped in 48 hours, and deliver the best system performance, on-time and reliably. SiTimeDirect provides an end-to-end e-commerce experience, where engineers can configure, compare, purchase, and get immediate online or in-person support. SiTimeDirect is a key step to significantly grow SiTime’s customer base by 2025.”",
+      "SiTimeDirect enables 24x7x365 access to the full programmable architecture of SiTime devices on www.sitime.com . On the front end, a part number generator tool allows configuration of up to 10 timing specifications. For example, frequency with up to 6 decimal places of precision, frequency stability ranging from ±0.1 ppm to ±50 ppm, a variety of operating voltages, and output drive strength, which allows the engineer to minimize electrical interference. Once configured, a variety of shipment and payment options are available, and customized parts are shipped in as little as 48 hours. These benefits are especially useful in today’s global semiconductor shortage, where lack of component availability is forcing some electronics companies to delay projects.",
+      "SiTimeDirect Online Store Provides Familiar E-Commerce Experience",
+      "The SiTimeDirect online store enables electronics companies to launch their products faster, more efficiently, and with higher performance.",
+      "Go to SiTime.com/buy to order a SiTime part number today.",
+      "Learn more about the SiTime MEMS timing product portfolio .",
+      "North American customers can order up to 5,000 units immediately, with expansion to EMEA in Fall 2022. For larger orders, customers can connect with a SiTime expert directly by going to SiTime.com contact us .",
+      "SiTime Corporation is the precision timing company. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to configure products to customer specifications; our ability to ship products; quality and performance of our products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Form 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20220707005256/en/"
+    ]
+  },
+  {
+    "id": "63fd1e7907b0802bf5cd",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Second Quarter 2022 Financial Results on August 3, 2022",
+    "date": "2022-06-30",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Corporation-to-Announce-Second-Quarter-2022-Financial-Results-on-August-3-2022-06-30-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., June 30, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the leader in precision timing, will announce its second quarter 2022 financial results on Wednesday, August 3, 2022, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., June 30, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), the leader in precision timing, will announce its second quarter 2022 financial results on Wednesday, August 3, 2022, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will broadcast a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, August 3, 2022 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Live webcast: Click Here Register for dial-in number: Click Here",
+      "Advanced registration is required for dial-in participants. Please complete the linked registration form above to receive a dial-in number and dedicated PIN for accessing the conference call. The live audio webcast of the conference call will also be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "SiTime Corporation is the leader in precision timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -8614,6 +10463,51 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "69baa2857f0c0da8581a",
+    "brand": "SiTime",
+    "title": "SiTime Reports First Quarter 2022 Financial Results",
+    "date": "2022-05-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Reports-First-Quarter-2022-Financial-Results-05-04-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., May 04, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), a market leader in precision timing, today announced financial results for the first quarter ended March 31, 2022.",
+    "body": [
+      "SANTA CLARA, Calif., May 04, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation , (Nasdaq: SITM), a market leader in precision timing, today announced financial results for the first quarter ended March 31, 2022.",
+      "Net revenue in the first quarter of 2022 was $70.3 million, a 97.7% increase from the $35.5 million in the first quarter of 2021 and a 7.2% decrease from the $75.7 million in the fourth quarter of 2021.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the first quarter of 2022 gross margins were $45.2 million, or 64.4% of revenue, operating expenses were $39.2 million, or 55.8% of revenue, GAAP income from operations was $6.1 million, or 8.6% of revenue and net income was $6.1 million, or $0.27 per diluted share.",
+      "Total cash and cash equivalents were $571.5 million on March 31, 2022.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the first quarter of 2022, non-GAAP gross margins were $45.9 million, or 65.3% of revenue, non-GAAP operating expenses were $24.6 million, or 35.1% of revenue, non-GAAP income from operations was $21.3 million, or 30.3% of revenue and non-GAAP net income was $21.3 million, or $0.94 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "SiTime granted restricted stock unit awards (“RSUs”) on May 3, 2022 that were approved by the Compensation Committee of its Board of Directors under SiTime’s 2022 Inducement Award Plan, as a material inducement to employment to 74 newly hired non-executive individuals. The RSUs were approved in accordance with Nasdaq Listing Rule 5635(c)(4). The inducement grants consisted of an aggregate of 92,846 RSUs. One-fourth of the RSUs will vest on the first February 20, May 20, August 20, or November 20 falling in the one-year anniversary quarter of the applicable vesting start date, and then 1/16th of the RSUs vest in equal quarterly installments on each February 20, May 20, August 20, and November 20, thereafter, subject to each such employee’s continued service on each vesting date. The inducement grants are subject to the terms and conditions of award agreements covering the grants and SiTime’s 2022 Inducement Award Plan.",
+      "SiTime will broadcast its first quarter of 2022 financial results conference call today, May 4, 2022, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 7229109. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in precision timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
+    "id": "071be9f70bfddc289981",
+    "brand": "SiTime",
+    "title": "SiTime Precision Timing Technology Enables Cadence’s Emulation and Prototyping Platforms with Quick and Easy Adoption",
+    "date": "2022-05-02",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Precision-Timing-Technology-Enables-Cadences-Emulation-and-Prototyping-Platforms-with-Quick-and-Easy-Adoption-05-02-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 2, 2022-- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS precision timing, announced today that Cadence Design Systems is using SiTime MEMS timing solutions for the Cadence® Palladium® Z2 Enterprise Emulation and Protium™ X2 Enterprise Prototyping platforms. SiTime oscillators and Cascade Platform™ clock generator deliver superior performance and enable a rapid production ramp for Cadence, a leading pr",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--May 2, 2022-- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS precision timing, announced today that Cadence Design Systems is using SiTime MEMS timing solutions for the Cadence® Palladium® Z2 Enterprise Emulation and Protium™ X2 Enterprise Prototyping platforms. SiTime oscillators and Cascade Platform™ clock generator deliver superior performance and enable a rapid production ramp for Cadence, a leading provider of hardware, software, and IP for electronic system design.",
+      "“Cadence has demanding technical requirements for the components we use,” said Dhiraj Goswami , corporate vice president of R&D and head of HSV at Cadence. “The precision of SiTime’s timing solution and its capacity to support the rapid production ramp for our Palladium and Protium platforms made adopting it an easy decision. After this experience, we look forward to continuing our work with SiTime to address the timing needs of our hardware platforms.”",
+      "Cadence’s Palladium Z2 and Protium X2 platforms are used by semiconductor and OEM companies worldwide who rely on extremely precise timing to debug hardware and validate software. The immediate availability and production capacity of SiTime makes them a dependable supplier of exacting timing solutions.",
+      "“Cadence needed timing solutions that could clear their stringent technical requirements and meet their volume demands,” said Piyush Sevalia , executive vice president of marketing at SiTime. “SiTime’s timing solutions offer performance that is second to none, and our supply chain advantage gives us the ability to rapidly scale to our customers’ needs.”",
+      "Learn more about the SiTime precision timing solutions:",
+      "Discover the full range of SiTime MEMS precision timing solutions .",
+      "Visit the SiTime Timing Essentials Learning Hub to learn more about precision timing.",
+      "Download SiTime MEMS Timing / Cadence Palladium Z2 and Protium platforms image.",
+      "SiTime Corporation is a market leader in silicon MEMS precision timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our customer relationships and our ability to retain and expand our customer relationships; quality and performance of our products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Forms 10-K and 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20220502005361/en/"
+    ]
+  },
+  {
     "id": "5d8d0c269375a5045c98",
     "brand": "Microchip",
     "title": "PIC® and AVR® Microcontrollers Anchor the Majority of Embedded Designs Today",
@@ -8678,6 +10572,24 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "7ae6a75fefaea47233e1",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce First Quarter 2022 Financial Results on May 4, 2022",
+    "date": "2022-04-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Corporation-to-Announce-First-Quarter-2022-Financial-Results-on-May-4-2022-04-06-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., April 06, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS precision timing solutions, will announce its first quarter 2022 financial results on Wednesday, May 4, 2022, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., April 06, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS precision timing solutions, will announce its first quarter 2022 financial results on Wednesday, May 4, 2022, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, May 4, 2022 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 7229109",
+      "A telephone replay of the conference call will be available through May 11, 2022 and can be accessed by dialing 1-855-859-2056 and using conference ID 7229109 .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "2c486c5fe3d99c90a49a",
     "brand": "Microchip",
     "title": "Microchip Enables Qi 1.3 Wireless Charging with Authentication",
@@ -8714,6 +10626,34 @@ export const manufacturerNews = [
       "These 3.3 kV SiC die and discrete devices in a variety of package options are available for order in production quantities. For pricing and other information, contact a Microchip representative, authorized worldwide distributor or visit the company’s purchasing portal ( MOSFET , SBD ).",
       "A high-res image is available through Flickr or the editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "8a605aafd55be756f8e4",
+    "brand": "SiTime",
+    "title": "SiTime Transforms Precision Timing Market for Edge Networks",
+    "date": "2022-03-15",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Transforms-Precision-Timing-Market-for-Edge-Networks-03-15-2022/default.aspx",
+    "summary": "Elite X Super-TCXO Delivers 2x Better Stability and 30x Higher Reliability",
+    "body": [
+      "Elite X Super-TCXO Delivers 2x Better Stability and 30x Higher Reliability",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Mar. 15, 2022-- SiTime® Corporation (NASDAQ: SITM), a market leader in precision timing, today introduced the Elite X™ Super-TCXO® for edge networks such as data centers, 5G front haul, connected cars and industrial IoT. In these applications, Elite X solves critical timing problems and enables delivery of new services.",
+      "This press release features multimedia. View the full release here: https://www.businesswire.com/news/home/20220315005619/en/",
+      "Elite X Super-TCXO shines by delivering 2x better stability and 30x higher reliability than quartz. (Graphic: Business Wire)",
+      "\"Twenty-two million autonomous vehicles on the road by 2025, the rapid adoption of 5G, and the continued growth of data centers will require a large buildout in outdoor, decentralized edge networks,” said Piyush Sevalia , executive vice president of marketing at SiTime. “These new edge devices and their precision timing heartbeat must perform reliably in the presence of extreme temperatures, thermal shock, and vibration. Here, our Elite X Super-TCXO shines by delivering 2x better stability and 30x higher reliability than quartz. Consequently, we believe that Elite X will now be the precision timing device of choice in edge equipment.”",
+      "To enable new time-sensitive services such as ADAS, virtual reality, and smart manufacturing, edge devices will need to deliver faster speeds with lower latency. Precision timing plays a crucial role in their success. Legacy timing devices such as quartz TCXOs and mini-OCXOs have well-known weaknesses such as sensitivity to thermal shock and vibration, stability degradation at high temperatures, and shorter operating life. By using silicon MEMS technology that is inherently more robust and reliable, Elite X overcomes these problems and enables the next generation of time-sensitive services everywhere.",
+      "In edge networks, additional specifications such as aging, warm-up time, and power consumption are important for overall performance. Even here, SiTime Elite X outperforms legacy timing devices, simplifies system design, and offers dependable, consistent performance.",
+      "With Elite X (±10-20 ppb stability), Emerald (±5 ppb), and Elite (±50-500 ppb), SiTime offers a broad portfolio of best-in-class TCXOs and OCXOs that meet various application requirements in communications, networking, automotive, and industrial IoT.",
+      "SiT5501 Elite X Super-TCXO Features and Benefits",
+      "The SiT5501 Elite X Super-TCXO includes the following features and benefits:",
+      "Samples of the SiT5501 Elite X Super-TCXO are available now, with volume production in Q3’2022.",
+      "Learn more about the SiT5501 Elite X Super-TCXO ( request datasheet and watch video ).",
+      "Learn more about SiTime MEMS precision timing solutions .",
+      "Visit the SiTime Timing Essentials Learning Hub to learn more about precision timing.",
+      "About SiTime SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to develop, introduce, and ship new products in volume; quality and performance of our products; our customer relationships and our ability to retain and expand our customer relationships; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Forms 10-K and 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20220315005619/en/"
     ]
   },
   {
@@ -8805,6 +10745,54 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "9a1d775459c74d62c264",
+    "brand": "SiTime",
+    "title": "SiTime Reports Fourth Quarter 2021 Financial Results",
+    "date": "2022-02-02",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Reports-Fourth-Quarter-2021-Financial-Results-02-02-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 02, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the fourth quarter and fiscal year ended December 31, 2021.",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 02, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the fourth quarter and fiscal year ended December 31, 2021.",
+      "Net revenue in the fourth quarter of 2021 was $75.7 million, a 88.1% increase from the $40.3 million in the fourth quarter of 2020.",
+      "Net revenue for the year ended December 31, 2021 was $218.8 million, a 88.4% increase from the $116.2 million in the year ended December 31, 2020.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the fourth quarter of 2021, gross margins were $52.1 million, or 68.8% of revenue, operating expenses were $31.9 million or 42.2% of revenue, GAAP income from operations was $20.2 million, or 26.6% of revenue and net income was $19.9 million, or $0.90 per diluted share.",
+      "For the year ended 2021, gross margins were $139.5 million, or 63.7% of revenue, operating expenses were $106.6 million or 48.7% of revenue, GAAP income from operations was $32.8 million, or 15.0% of revenue and net income was $32.3 million, or $1.53 per diluted share.",
+      "Total cash and cash equivalents were $559.5 million on December 31, 2021.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In the fourth quarter of 2021, non-GAAP gross margins were $52.6 million, or 69.4% of revenue, non-GAAP operating expenses were $23.0 million, or 30.4% of revenue, non-GAAP income from operations was $29.5 million, or 39.0% of revenue and non-GAAP net income was $29.2 million, or $1.32 per diluted share.",
+      "For the fiscal year 2021, non-GAAP gross margins were $141.2 million, or 64.5% of revenue, non-GAAP operating expenses were $76.1 million, or 34.8% of revenue, non-GAAP income from operations was $65.2 million, or 29.8% of revenue and non-GAAP net income was $64.6 million, or $3.05 per diluted share.",
+      "SiTime will broadcast its fourth quarter and fiscal year 2021 financial results conference call today, February 2, 2022, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 9260015. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
+    "id": "47b0edd807bb8ae0cbf7",
+    "brand": "SiTime",
+    "title": "SiTime Introduces XCalibur, an Innovative MEMS Solution for the Timing Industry’s Supply Chain Disruption",
+    "date": "2022-02-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Introduces-XCalibur-an-Innovative-MEMS-Solution-for-the-Timing-Industrys-Supply-Chain-Disruption-02-01-2022/default.aspx",
+    "summary": "New category of Active Resonators Deliver a Drop-in Replacement Reducing Design Time",
+    "body": [
+      "New category of Active Resonators Deliver a Drop-in Replacement Reducing Design Time",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Feb. 1, 2022-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today introduced the SiTime ® XCalibur™ active resonator. This innovative new product category solves supply chain constraints using programmable semiconductors to deliver a drop-in replacement for quartz crystal resonators. Additionally, XCalibur provides higher performance and reliability while reducing development time by up to two months in automotive, enterprise, and industrial applications.",
+      "“SiTime’s portfolio consists of many unique solutions that deliver value to customers. We are continuing that tradition by creating a new category of MEMS-based active resonators that opens up a $200 million SAM within the $4 billion resonator market,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Our new XCalibur active resonators solve quartz availability problems through programmability and by using the semiconductor supply chain that is independent of quartz. Additionally, quartz resonators are notorious for posing design challenges requiring additional testing and development, delaying customers’ projects. XCalibur solves these challenges by providing a more reliable, flexible drop-in replacement that’s much easier to implement.”",
+      "Quartz resonators have well-known weaknesses such as being susceptible to strong EMI fields and requiring negative resistance testing in every design and layout cycle, as well as requiring qualification for each frequency. With XCalibur active resonators, customers no longer experience EMI or start-up issues. They no longer need to send their board to quartz vendors for negative resistance testing. Furthermore, customers can implement a new frequency in the same design without re-qualifying the part. All these benefits enable the customer to get to market faster.",
+      "SiTime XCalibur active resonators provide 10x better reliability than quartz, making them ideal for automotive and industrial applications that demand robustness and long life in harsh environments. The many benefits of these MEMS-based resonators also extend to communications and networking, enterprise, consumer electronics, mobile and IoT, and aerospace and defense applications.",
+      "XCalibur Active Resonator Features and Benefits",
+      "The SiTime XCalibur active resonators can replace 4-pin SMD crystal resonators in demanding automotive, industrial, and enterprise equipment applications. They provide excellent stability, greater reliability, reduced BOM, and ease of design.",
+      "Learn more about the SiTime XCalibur active resonators .",
+      "Learn more about the full range of SiTime MEMS-based timing solutions .",
+      "Download XCalibur SiT14xx Active MEMS Resonators image .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20220201005552/en/"
+    ]
+  },
+  {
     "id": "aa1022b8f1190ae8b719",
     "brand": "Microchip",
     "title": "New Family of Time Sensitive Networking (TSN) Ethernet Switches Provides Industry’s First Turnkey Solution for Industrial Automation Networks",
@@ -8876,6 +10864,24 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "f7471652f3348ed771e0",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Fourth Quarter 2021 Financial Results on February 2, 2022",
+    "date": "2022-01-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2022/SiTime-Corporation-to-Announce-Fourth-Quarter-2021-Financial-Results-on-February-2-2022-01-05-2022/default.aspx",
+    "summary": "SANTA CLARA, Calif., Jan. 05, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, will announce its fourth quarter 2021 financial results on Wednesday, February 2, 2022, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Jan. 05, 2022 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, will announce its fourth quarter 2021 financial results on Wednesday, February 2, 2022, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, February 2, 2022 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 9260015",
+      "A telephone replay of the conference call will be available through February 9, 2022 and can be accessed by dialing 1-855-859-2056 and using conference ID 9260015.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "ce38c117a43600db918b",
     "brand": "Microchip",
     "title": "New In-Circuit Emulator (ICE) Boosts Productivity with Feature-Rich Programming and Debugging",
@@ -8942,6 +10948,23 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "657cc234991e69e36d24",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Joins the S&P MidCap 400 Index",
+    "date": "2021-11-30",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-Joins-the-SP-MidCap-400-Index-11-30-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 30, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, welcomed the company’s addition to the S&P MidCap 400® Index, effective today, Tuesday, November 30, 2021.",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 30, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, welcomed the company’s addition to the S&P MidCap 400® Index, effective today, Tuesday, November 30, 2021.",
+      "“SiTime has continued to achieve tremendous growth since our IPO in late 2019,” said Rajesh Vashist, chief executive officer and chairman of the board at SiTime. “The company’s addition to the S&P MidCap 400 is an exciting milestone that reflects the remarkable accomplishments of our dedicated team and accelerating penetration of the $8 billion timing market. We have entered a new phase of growth that is supported by a combination of rapid product portfolio expansion and an aggressive customer acquisition strategy that, we expect, will continue delivering results to our shareholders for years to come.”",
+      "Originally launched in June 1991, the S&P 400 is composed of 400 companies across 11 sectors as defined by the Global Industry Classification Standard (GICS®) and designed to measure the mid-cap segment of the market. SiTime joins the index as the newest member of the Information Technology sector.",
+      "S&P Dow Jones Indices is the largest global resource for essential index-based concepts, data and research, and home to iconic financial market indicators, such as the S&P 500® and the Dow Jones Industrial Average®.",
+      "S&P Dow Jones Indices is a division of S&P Global (NYSE: SPGI), which provides essential intelligence for individuals, companies, and governments to make decisions with confidence. For more information, visit www.spdji.com .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "d588e8c2b688cdfc68f2",
     "brand": "Microchip",
     "title": "Most Versatile maXTouch® Touchscreen Controller Ever Offers Extensive Screen Format Flexibility",
@@ -8964,6 +10987,21 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "9c58902f518774ef0898",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to be Added to the S&P MidCap 400 Index",
+    "date": "2021-11-23",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-to-be-Added-to-the-SP-MidCap-400-Index-11-23-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 23, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the company will be added to the S&P MidCap 400® Index, effective prior to the opening of trading on Tuesday, November 30, 2021.",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 23, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the company will be added to the S&P MidCap 400® Index, effective prior to the opening of trading on Tuesday, November 30, 2021.",
+      "S&P Dow Jones Indices is the largest global resource for essential index-based concepts, data and research, and home to iconic financial market indicators, such as the S&P 500® and the Dow Jones Industrial Average®.",
+      "S&P Dow Jones Indices is a division of S&P Global (NYSE: SPGI), which provides essential intelligence for individuals, companies, and governments to make decisions with confidence. For more information, visit www.spdji.com.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "8d35eabbf43bb5796819",
     "brand": "Microchip",
     "title": "Microchip Adds Second Development Tool Offering for Designers Using Its Low-Power PolarFire RISC-V SoC FPGA",
@@ -8978,6 +11016,76 @@ export const manufacturerNews = [
       "Microchip’s PolarFire SoC FPGAs combine thermal efficiency, and defense-grade security for smart, connected systems with half the power consumption of alternatives. The PolarFire SoC and the Smart Embedded Vision Platform offer designers the choice of rich operating system-based edge compute, hard real-time, with large 2 MB memory and mixed real-time plus rich OS support. Users can learn one platform and serve three applications.",
       "Press image: www.flickr.com/photos/microchiptechnology/50597292318/sizes/l/",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "50589ef150d7916e204f",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Completion of Follow-on Public Offering",
+    "date": "2021-11-15",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-Announces-Completion-of-Follow-on-Public-Offering-11-15-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 15, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the completion of its follow-on public offering of 2,300,000 shares of its common stock at a price to the public of $225.00 per share, including the full exercise of the underwriters’ option to purchase additional shares from SiTime. MegaChips Corporation sold 1,000,000 shares of common stock and SiTime issued and sold 1,300,00",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 15, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the completion of its follow-on public offering of 2,300,000 shares of its common stock at a price to the public of $225.00 per share, including the full exercise of the underwriters’ option to purchase additional shares from SiTime. MegaChips Corporation sold 1,000,000 shares of common stock and SiTime issued and sold 1,300,000 shares of common stock in the offering. After deducting underwriting discounts and commissions and estimated offering expenses payable by SiTime, the net proceeds to SiTime were approximately $279.0 million. SiTime did not receive any proceeds from the sale of shares of common stock by MegaChips Corporation.",
+      "Barclays, Credit Suisse, and Stifel are joint lead book-running managers for the offering. Needham & Company, Raymond James, Roth Capital Partners, and William Blair are co-managers for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry."
+    ]
+  },
+  {
+    "id": "d172c36c543f24fe8f95",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Pricing of Follow-on Public Offering",
+    "date": "2021-11-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-Announces-Pricing-of-Follow-on-Public-Offering-11-09-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 09, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the pricing of its follow-on public offering of 2,000,000 shares of its common stock at a price to the public of $225.00 per share, including 1,000,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares of common stock to be issued and sold by SiTime. SiTime will not receive any proceeds from the sa",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 09, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the pricing of its follow-on public offering of 2,000,000 shares of its common stock at a price to the public of $225.00 per share, including 1,000,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares of common stock to be issued and sold by SiTime. SiTime will not receive any proceeds from the sale of shares of common stock by MegaChips Corporation. The gross proceeds of the offering to SiTime, before deducting underwriting discounts and commissions and other offering expenses, are expected to be $225.0 million, excluding any exercise of the underwriters’ option. The offering is expected to close on November 12, 2021, subject to customary closing conditions.",
+      "SiTime has granted the underwriters a 30-day option to purchase up to 300,000 additional shares of common stock from SiTime at the public offering price, less underwriting discounts and commissions.",
+      "Barclays, Credit Suisse, and Stifel are joint lead book-running managers for the offering. Needham & Company, Raymond James, Roth Capital Partners, and William Blair & Company are co-managers for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry.",
+      "This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements relating to SiTime’s expectations regarding the public offering. These statements are subject to significant risks and uncertainties and actual results could differ materially from those projected. SiTime cautions investors not to place undue reliance on the forward-looking statements contained in this release. These risks and uncertainties include, without limitation, that the closing of the offering is subject to the satisfaction of customary closing conditions. Risks and uncertainties relating to SiTime and its business can be found in the “Risk Factors” section of SiTime’s Form 10-Q for the quarter ended September 30, 2021, filed with the SEC on November 4, 2021, and in the preliminary prospectus supplement related to the public offering filed with the SEC on November 8, 2021. SiTime undertakes no duty or obligation to update any forward-looking statements contained in this release as a result of new information, future events or changes in SiTime’s expectations, except as required by law."
+    ]
+  },
+  {
+    "id": "f93ab38c5e867253aa8c",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Launch of Follow-on Public Offering",
+    "date": "2021-11-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-Announces-Launch-of-Follow-on-Public-Offering-11-08-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 08, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced it has publicly filed a preliminary prospectus supplement with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of 2,000,000 shares of its common stock, consisting of 1,000,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares to be issued and sold by SiTi",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 08, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced it has publicly filed a preliminary prospectus supplement with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of 2,000,000 shares of its common stock, consisting of 1,000,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares to be issued and sold by SiTime. In addition, SiTime intends to grant the underwriters a 30-day option to purchase up to 300,000 additional shares of common stock from SiTime. SiTime will not receive any proceeds from the sale of shares of common stock by MegaChips Corporation. The offering is subject to market conditions, and there can be no assurance as to whether or when the offering may be completed or as to the actual size or terms of the offering.",
+      "Barclays, Credit Suisse, and Stifel are joint lead book-running managers for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry.",
+      "This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements relating to SiTime’s expectations regarding the proposed public offering. These statements are subject to significant risks and uncertainties and actual results could differ materially from those projected. SiTime cautions investors not to place undue reliance on the forward-looking statements contained in this release. These risks and uncertainties include, without limitation, risks and uncertainties related to market conditions, the risk that the proposed public offering will not be consummated on the terms or in the amounts contemplated or otherwise, and the satisfaction of customary closing conditions related to the proposed public offering. Risks and uncertainties relating to SiTime and its business can be found in the “Risk Factors” section of SiTime’s Form 10-Q for the quarter ended September 30, 2021, filed with the SEC on November 4, 2021, and in the preliminary prospectus supplement related to the proposed public offering filed with the SEC on November 8, 2021. SiTime undertakes no duty or obligation to update any forward-looking statements contained in this release as a result of new information, future events, or changes in SiTime’s expectations, except as required by law."
+    ]
+  },
+  {
+    "id": "1fd2519c3b52b949b1ec",
+    "brand": "SiTime",
+    "title": "SiTime Reports Third Quarter 2021 Financial Results",
+    "date": "2021-11-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Reports-Third-Quarter-2021-Financial-Results-11-03-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 03, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the third quarter ended September 30, 2021.",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 03, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the third quarter ended September 30, 2021.",
+      "Net revenue in the third quarter of 2021 was $63.0 million, a 92.9% increase from the $32.7 million in the third quarter of 2020 and a 41.7% increase from the $44.5 million in the second quarter of 2021.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the third quarter of 2021 gross margins were $41.7 million, or 66.2% of revenue, operating expenses were $27.6 million, or 43.8% of revenue, GAAP income from operations was $14.1 million, or 22.3% of revenue and net income was $14.0 million, or $0.66 per diluted share.",
+      "Total cash and cash equivalents were $267.0 million on September 30, 2021.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the third quarter of 2021, non-GAAP gross margins were $42.1 million, or 66.9% of revenue, non-GAAP operating expenses were $20.1 million, or 31.8% of revenue, non-GAAP income from operations was $22.0 million, or 34.9% of revenue and non-GAAP net income was $21.9 million, or $1.03 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "SiTime will broadcast its third quarter of 2021 financial results conference call today, November 3, 2021, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 5369187. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
     ]
   },
   {
@@ -9079,6 +11187,46 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "86ed6e062e62fa21eb34",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Third Quarter 2021 Financial Results on November 3, 2021",
+    "date": "2021-10-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-to-Announce-Third-Quarter-2021-Financial-Results-on-November-3-2021-10-05-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Oct. 05, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its third quarter 2021 financial results on Wednesday, November 3, 2021, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Oct. 05, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its third quarter 2021 financial results on Wednesday, November 3, 2021, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, November 3, 2021 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 5369187",
+      "A telephone replay of the conference call will be available through November 10, 2021 and can be accessed by dialing 1-855-859-2056 and using conference ID 5369187 .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
+    "id": "75c08d2dbeff84e44876",
+    "brand": "SiTime",
+    "title": "SiTime Enables Up to 25% Faster Wireless Charging with MEMS Timing Solution",
+    "date": "2021-09-29",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Enables-Up-to-25-Faster-Wireless-Charging-with-MEMS-Timing-Solution-09-29-2021/default.aspx",
+    "summary": "Innovative Digitally Controlled Oscillator Delivers Up To 90% Area Reduction",
+    "body": [
+      "Innovative Digitally Controlled Oscillator Delivers Up To 90% Area Reduction",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 29, 2021-- SiTime ® Corporation (NASDAQ: SITM), a market leader in MEMS timing, today introduced the SiT3901 µPower digitally controlled MEMS oscillator (DCXO) targeting power-sensitive and space-constrained mobile and IoT applications. The SiT3901 improves wireless charging speed by up to 25% while reducing the overall timing solution area by up to 90%. The MEMS oscillator is ideal for wireless charging systems for smartwatches, activity trackers, hearing aids, and wearables.",
+      "“As electronics evolve, SiTime’s combination of innovative MEMS, programmable analog, and rapid release methodology continues to solve challenging timing problems quickly,” said Piyush Sevalia , executive vice president of marketing at SiTime. “The power and size requirements of new wireless applications demand a new approach to timing. The SiT3901 DCXO is the industry’s first µPower digitally controlled oscillator, and it delivers by improving charging efficiency and reducing the area.”",
+      "Wireless charging standards such as Qi and AirFuel rely on resonant power transfer to enable proximity charging. However, environmental interference may dynamically impact the resonant charging frequency, which slows down the charging process. The SiT3901 enables the charger to dynamically tune the resonant frequency, maximizing power transfer and delivering up to 25% faster charging. The digital control feature on the SiT3901 DCXO eliminates the need for additional passive components on the board, reducing the timing solution area by up to 90%. The resulting charging system works better and is smaller, more manufacturable, and more reliable.",
+      "Features of the SiT3901 Digitally Controlled MEMS Oscillator",
+      "The SiT3901 DCXO is the latest addition to the SiTime µPower MEMS oscillator family targeting power and space-constrained wearable, hearable, IoT, and mobile applications. µPower MEMS oscillators consume up to 90% less power and up to 90% less space compared to quartz oscillators, enabling environmentally friendly electronics. The SiT3901 offers high resilience to analog noise and includes the following features:",
+      "Learn more about the SiTime SiT3901 µPower digitally controlled oscillators .",
+      "Discover the full range of SiTime MEMS-based timing solutions for Mobile and IoT",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to develop, introduce, and ship new products in volume; quality and performance of our products; our customer relationships and our ability to retain and expand our customer relationships; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Forms 10-K and 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210929005381/en/"
+    ]
+  },
+  {
     "id": "ac5222cef54d5593a80d",
     "brand": "Microchip",
     "title": "DARPA Researchers Can Now Accelerate Technology Innovation Using Microchip’s Low-Power FPGA Product Families",
@@ -9115,6 +11263,27 @@ export const manufacturerNews = [
       "The AgileSwitch 2ASC-12A2HP digital gate driver is supported by the ICT including starter settings for many commercially-available silicon carbide switches. The gate driver also is supported by a family of module adapter boards to help designers connect to several different footprints, as well as the company’s Augmented Switching Accelerated Development Kits (ASDAK) that include gate drivers, module adapter boards, a programming kit and the ICT software for silicon carbide MOSFET modules.",
       "The AgileSwitch 2ASC-12A2HP digital gate driver is available now for volume production. To purchase the product mentioned here, visit our purchasing portal or contact a Microchip authorized distributor. For additional information, contact a Microchip sales representative, authorized worldwide distributor, or visit Microchip’s website .",
       "High-res image available through Flickr or editorial contact (feel free to publish):"
+    ]
+  },
+  {
+    "id": "9971207a2c0f6fbbf216",
+    "brand": "SiTime",
+    "title": "SiTime Launches Learning Hub to Educate the World on Timing",
+    "date": "2021-09-14",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Launches-Learning-Hub-to-Educate-the-World-on-Timing-09-14-2021/default.aspx",
+    "summary": "Online, Always Available Platform Offers Comprehensive Content",
+    "body": [
+      "Online, Always Available Platform Offers Comprehensive Content",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 14, 2021-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today unveiled their Timing Essentials Learning Hub to power customer engagement and deliver comprehensive content on electronics timing. The Learning Hub enables engineers to expand their timing knowledge and use it to produce better electronics.",
+      "“Electronic systems must now deliver on a common set of goals – more features, higher performance, miniaturization, and always-on connectivity,” said Piyush Sevalia , executive vice president of marketing at SiTime. “These trends are creating new timing challenges for the electronics professional. Not only do they need better timing solutions, which we can provide, but they also need access to theory, practical tips, techniques, and tools that will help them design better systems proactively. We built the Learning Hub to address this need and help electronics engineers become timing experts. The Learning Hub is the go-to source for timing knowledge and also helps us build long-term relationships with customers.”",
+      "The SiTime Timing Essentials Learning Hub offers educational courses that range from fundamental to advanced timing. Taught by industry experts, this skills-building platform offers both on-demand and live classes to meet the needs of all audiences, including advanced certifications to provide a continuous learning platform. The Learning Hub is a self-paced learning environment where SiTime will add new classes regularly. Specific SiTime MEMS timing education will also be available. In addition, customers can request a customized curriculum to provide ongoing learning for their development programs.",
+      "Discover the Timing Essentials Learning Hub at learning.sitime.com .",
+      "Learn more about SiTime MEMS timing solutions .",
+      "Download the Timing Essentials Learning Hub photo .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our ability to develop, introduce, and ship new products in volume; quality and performance of our products; our customer relationships and our ability to retain and expand our customer relationships; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Forms 10-K and 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210914005469/en/"
     ]
   },
   {
@@ -9204,6 +11373,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "6aa8866fd4444bffa7b9",
+    "brand": "SiTime",
+    "title": "SiTime Reports Second Quarter 2021 Financial Results",
+    "date": "2021-08-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Reports-Second-Quarter-2021-Financial-Results-08-04-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Aug. 04, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the second quarter ended June 30, 2021.",
+    "body": [
+      "SANTA CLARA, Calif., Aug. 04, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the second quarter ended June 30, 2021.",
+      "Net revenue in the second quarter of 2021 was $44.5 million, a 107.2% increase from the $21.5 million in the second quarter of 2020 and a 25.2% increase from the $35.5 million in the first quarter of 2021.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the second quarter of 2021 gross margins were $26.8 million, or 60.3% of revenue, operating expenses were $24.8 million, or 55.6% of revenue, GAAP income from operations was $2.1 million, or 4.7% of revenue and net income was $2.0 million, or $0.10 per diluted share.",
+      "Total cash and cash equivalents were $253.5 million on June 30, 2021.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "In the second quarter of 2021, non-GAAP gross margins were $27.3 million, or 61.3% of revenue, non-GAAP operating expenses were $17.6 million, or 39.6% of revenue, non-GAAP income from operations was $9.7 million, or 21.7% of revenue and non-GAAP net income was $9.6 million, or $0.46 per diluted share.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "SiTime will broadcast its second quarter of 2021 financial results conference call today, August 4, 2021, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 9949706. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "0011a46d2ec275c16b2f",
     "brand": "Microchip",
     "title": "First Aerospace-Qualified Baseless Power Module Family Improves Aircraft Electrical System Efficiency",
@@ -9275,6 +11466,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "2d39f5d5a745e3e46a62",
+    "brand": "SiTime",
+    "title": "SiTime MEMS Oscillators Support Square Point-of-Sale Products",
+    "date": "2021-07-21",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-MEMS-Oscillators-Support-Square-Point-of-Sale-Products-07-21-2021/default.aspx",
+    "summary": "Delivers Accurate Timing with Exceptional Stability over Temperature",
+    "body": [
+      "Delivers Accurate Timing with Exceptional Stability over Temperature",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jul. 21, 2021-- SiTime ® Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that Square (NYSE: SQ), the globally trusted software, payments, and hardware solution for businesses of all sizes, is using the SiTime SiT8008 low-power, programmable MEMS oscillator for its Square Terminal and Square Register point-of-sale (POS) products. The SiT8008 is one of SiTime’s most popular devices and is used in over 50 applications across the enterprise, industrial, mobile, and consumer markets.",
+      "The stability of the timing subsystem plays a critical role in ensuring the accuracy of POS products. System vendors do have a choice for timing. They can use a SiTime oscillator, which is an external, standalone timing device, or they can use an on-chip oscillator on their microprocessor/SoC. An external oscillator like the SiT8008 will consistently deliver 10-100 times better clock stability because of superior MEMS and analog technology and SiTime’s systems expertise. Additionally, the programmable architecture of the SiT8008 provides excellent configurability to the user and ensures fast delivery.",
+      "“Our goal is to provide sellers with POS solutions that operate with exceptional reliability and accuracy at all times,” said Thomas Templeton , General Manager for Hardware at Square. “SiTime’s timing solutions are a good match for our Square Terminal and Register products because they help us to deliver an accurate, reliable product to our customers.”",
+      "“Square’s POS products are renowned for their high quality, ease of use, innovative design, and reliability,” said Piyush Sevalia , executive vice president of marketing at SiTime. “SiTime’s MEMS timing solutions are a good fit for Square’s products as they deliver innovation, flexibility, high quality, and reliability in a small form factor. We look forward to continuing to work closely with Square.”",
+      "The SiTime SiT8008 programmable oscillator features a wide frequency range, low power consumption, small size, and excellent frequency stability over a wide temperature range. The SiT8008 family is programmable, enabling quicker sampling and shorter overall lead times. Continuous 1.8 V to 3.3 V supply voltage enables inventory consolidation and minimizes qualification time. The oscillators support any frequency between 1 and 110 MHz while providing stability from ±20 ppm to ±50 ppm. SiT8008 oscillators are available in small packages for all frequencies, voltages, and stabilities, enabling board space savings for space-constrained designs without compromising performance and availability.",
+      "Learn more about the SiTime SiT8008 low-power programmable oscillators .",
+      "Discover the full range of SiTime MEMS-based timing solutions .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our customer relationships and our ability to retain and expand our customer relationships; quality and performance of our products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Forms 10-K and 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210721005915/en/"
+    ]
+  },
+  {
     "id": "92e59bf51b96645eda74",
     "brand": "Microchip",
     "title": "Microchip Announces Production Shipments of Industry’s First NVMe and 24G SAS Tri-mode RAID and HBA Storage Adapters",
@@ -9343,6 +11556,24 @@ export const manufacturerNews = [
       "For pricing and additional information, contact a Microchip sales representative, authorized worldwide distributor, or visit Microchip’s website https://www.microchip.com/wireless-power.",
       "A high-res image is available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "c210354c0727a3a45f64",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Second Quarter 2021 Financial Results on August 4, 2021",
+    "date": "2021-07-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-to-Announce-Second-Quarter-2021-Financial-Results-on-August-4-2021-07-08-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., July 08, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its second quarter 2021 financial results on Wednesday, August 4, 2021, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., July 08, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its second quarter 2021 financial results on Wednesday, August 4, 2021, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, August 4, 2021 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 9949706",
+      "A telephone replay of the conference call will be available through August 11, 2021 and can be accessed by dialing 1-855-859-2056 and using conference ID 9949706 .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
     ]
   },
   {
@@ -9431,6 +11662,27 @@ export const manufacturerNews = [
       "Microchip’s multiport, multigigabit midspans join a growing portfolio of indoor and outdoor PoE solutions including both multiport 1Gigabit products and single-port multigigabit options. The company is the only supplier of PoE Powered Device (PD) ICs, PoE PSE ICs, PoE systems (injectors/midspans and switches) and test equipment. Its portfolio of PoE systems enables delivery of up to 90W of flexible and reliable power over the Ethernet network to WLAN access points, network cameras, IP telephones, IP cameras and other IP-based devices.",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "6ad9b5cd8635362070a2",
+    "brand": "SiTime",
+    "title": "SiTime MEMS Timing Solution to Support Raytheon’s Precision Guidance System",
+    "date": "2021-06-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-MEMS-Timing-Solution-to-Support-Raytheons-Precision-Guidance-System-06-08-2021/default.aspx",
+    "summary": "Endura™ MEMS Oscillators Deliver High Reliability and Stability Under Extreme Conditions",
+    "body": [
+      "Endura™ MEMS Oscillators Deliver High Reliability and Stability Under Extreme Conditions",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jun. 8, 2021-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that Raytheon Technologies, an aerospace and defense company, has chosen the SiTime Endura™ MEMS oscillators for their precision guidance systems. SiTime devices deliver precise timing, high performance, and reliability in aerospace and defense applications operating in harsh environments.",
+      "Advanced precision guidance systems operate in extreme temperatures and are exposed to high levels of g-forces, shock, and vibration. Unique SiTime MEMS technology delivers unmatched reliability for timing devices that operate in the presence of extreme mechanical stressors. The SiTime family of Endura MEMS TCXOs provides an extremely stable timing source in harsh conditions, one that allows systems to perform better.",
+      "“New aerospace and defense applications need to deliver higher bandwidth and more accurate positioning while operating in harsh environments,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Here, the timing subsystem plays a crucial role. It must continue to operate reliably and deliver accurate clock signals while withstanding very high levels of shock and vibration, as well as extreme temperatures. SiTime Endura oscillators and TCXOs uniquely deliver in these conditions because they use our robust and reliable MEMS technology. We are pleased to see the continued adoption of SiTime devices at Raytheon and look forward to a long and successful relationship with them.”",
+      "Endura silicon MEMS oscillators deliver outstanding performance in the presence of extreme temperature, shock, and vibration – up to 50x better acceleration sensitivity, 20x better mechanical shock resiliency, and 10x better dynamic performance (dF/dT). They also conform to MIL-PRF-55310 and MIL-STD-883 specifications and are programmable to meet exact application needs, all within a small footprint.",
+      "Learn more about the SiTime ruggedized Endura MEMS oscillators .",
+      "Learn more about MEMS timing for aerospace and defense applications .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "This press release may contain forward-looking statements regarding future events. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Readers are cautioned that these forward-looking statements involve risks and uncertainties that could cause our actual results and the timing of events to differ materially from those anticipated in such forward-looking statements, including, but not limited to: our customer relationships and our ability to retain and expand our customer relationships; quality and performance of our products; and other risks and uncertainties described more fully in our documents filed with or furnished to the Securities and Exchange Commission . More information about these and other risks that may impact our business is set forth in our more recent Forms 10-K and 10-Q filed with the Securities and Exchange Commission . All forward-looking statements in this press release are based on information available to us as of the date hereof and qualified in their entirety by this cautionary statement, and we assume no obligation to revise or update these forward-looking statements.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210608005477/en/"
     ]
   },
   {
@@ -9530,6 +11782,47 @@ export const manufacturerNews = [
     "body": []
   },
   {
+    "id": "c6d511c33702f953f5ed",
+    "brand": "SiTime",
+    "title": "SiTime Reports First Quarter 2021 Financial Results",
+    "date": "2021-05-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Reports-First-Quarter-2021-Financial-Results-05-04-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., May 04, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the first quarter ended March 31, 2021.",
+    "body": [
+      "SANTA CLARA, Calif., May 04, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the first quarter ended March 31, 2021.",
+      "Net revenue in the first quarter of 2021 was $35.5 million, a 63.5% increase from the $21.7 million in the first quarter of 2020 and a 11.7% decrease from the $40.3 million in the fourth quarter of 2020.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the first quarter of 2021 gross margins were $18.8 million, or 52.9% of revenue, operating expenses were $22.3 million, or 62.8% of revenue, GAAP loss from operations was $3.5 million, or 9.8% of revenue and net loss was $3.6 million, or $0.20 per diluted share.",
+      "Total cash and cash equivalents were $257.0 million on March 31, 2021.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In the first quarter of 2021, non-GAAP gross margins were $19.2 million, or 54.1% of revenue, non-GAAP operating expenses were $15.3 million, or 43.1% of revenue, non-GAAP income from operations was $3.9 million, or 11.0% of revenue and non-GAAP net income was $3.8 million, or $0.19 per diluted share.",
+      "SiTime will broadcast its first quarter of 2021 financial results conference call today, May 4, 2021, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 5161786. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
+    "id": "fe7482b69369517f3ae6",
+    "brand": "SiTime",
+    "title": "Airborne and Cold Temperature Terrestrial Applications Get Timing Boost from SiTime",
+    "date": "2021-04-28",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/Airborne-and-Cold-Temperature-Terrestrial-Applications-Get-Timing-Boost-from-SiTime-04-28-2021/default.aspx",
+    "summary": "Endura™ MEMS Super-TCXO® Delivers Industry-Leading Performance and Stability in Extended Cold Temperatures",
+    "body": [
+      "Endura™ MEMS Super-TCXO® Delivers Industry-Leading Performance and Stability in Extended Cold Temperatures",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Apr. 28, 2021-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced the availability of a significant new feature of the SiTime Endura SiT5146 Super-TCXO. Previously, these devices operated down to -40°C, but now support -55°C. With this new capability, the SiT5146 delivers best-in-class stability over -55ºC to +105ºC, benefiting airborne applications such as low earth-orbiting (LEO) satellites, commercial aircraft, satellite communication systems, and rocket delivery systems as well as terrestrial systems residing in extremely cold environments.",
+      "“Aerospace and defense applications depend on precise and stable timing in the presence of extreme temperatures,” said Piyush Sevalia , executive vice president of marketing at SiTime. “While the challenge is significant, solving our customers’ difficult timing problems is what we do at SiTime. Through our rapid-release derivatives program, we extended the operating temperature range of the SiT5146 to -55°C while maintaining ±1 to ±2.5 ppm stability and excellent performance in the presence of shock and vibration. With these features, the Endura SiT5146 is an obvious choice for airborne and terrestrial applications that operate in extremely cold environments.”",
+      "The SiTime Endura SiT5146 is a ruggedized ±1 to ±2.5 ppm MEMS Super-TCXO that is available in two flavors of acceleration sensitivities: 0.009 ppb/g and 0.1 ppb/g. It can withstand high levels of shock and vibration while continuing to deliver outstanding performance. Frequencies are programmable with 6 decimals of accuracy from 1 MHz to 60 MHz. Offered in a 5.0 mm x 3.2 mm package, the SiT5146 can be factory programmed for any combination of frequency, stability, voltage, and pull range, enabling shorter lead times. The device is available now in production quantities.",
+      "Learn more about the SiTime Endura SiT5146 Super-TCXO",
+      "Learn more about MEMS Timing Solutions for Aerospace and Defense",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210428005376/en/"
+    ]
+  },
+  {
     "id": "0de6907763721d71ee2b",
     "brand": "Microchip",
     "title": "Microchip Announces the Expansion of Its Radiation-Hardened Arm Microcontroller (MCU) Family for Space Systems",
@@ -9622,6 +11915,60 @@ export const manufacturerNews = [
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "· Application image: www.flickr.com/photos/microchiptechnology/49679906013",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "45fd12ccd93924909031",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce First Quarter 2021 Financial Results on May 4, 2021",
+    "date": "2021-04-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-to-Announce-First-Quarter-2021-Financial-Results-on-May-4-2021-04-07-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., April 07, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its first quarter 2021 financial results on Tuesday, May 4, 2021, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., April 07, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its first quarter 2021 financial results on Tuesday, May 4, 2021, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Tuesday, May 4, 2021 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 5161786",
+      "A telephone replay of the conference call will be available through May 11, 2021 and can be accessed by dialing 1-855-859-2056 and using conference ID 5161786 .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
+    "id": "53e334d136f1e25ff157",
+    "brand": "SiTime",
+    "title": "SiTime Appoints Christine Heckart to Board of Directors",
+    "date": "2021-04-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Appoints-Christine-Heckart-to-Board-of-Directors-04-05-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., April 05, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that Christine A. Heckart has been appointed to the company’s Board of Directors.",
+    "body": [
+      "SANTA CLARA, Calif., April 05, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that Christine A. Heckart has been appointed to the company’s Board of Directors.",
+      "“I am delighted to welcome Christine to SiTime’s board,” said Rajesh Vashist, chief executive officer and chairman of the board at SiTime. “Communications and enterprise markets are a key growth area for SiTime. Christine’s wealth of leadership experience in this space will be invaluable as we pursue our goal of building an enduring company that transforms the $8 billion timing market.”",
+      "Since 2019, Christine A. Heckart has served as the CEO of Scaylr, Inc., a cloud-based data analytics platform company. Previously, Christine served in executive leadership and marketing roles at Cisco Systems, Inc., Brocade Communications Systems, NetApp Inc., Juniper Networks, and Microsoft Corporation and as a member of the Board of Directors of Lam Research Corporation, a supplier of wafer fabrication equipment and services. Christine earned a B.A. degree in economics from the University of Colorado at Boulder.",
+      "“I am very excited to join SiTime’s board,” said Christine Heckart. “Hyperconnectivity is driving the growth of the electronics industry, especially in communications and enterprise infrastructure, the internet of things, and autonomous driving. Another trend is mobility, which is driving electronics to be smaller and more complex. Both trends entail fundamental changes in timing, the heartbeat of electronics. SiTime is well-positioned to lead this transformation of the timing industry.”",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com ."
+    ]
+  },
+  {
+    "id": "b366d5c60ac8ec9124f9",
+    "brand": "SiTime",
+    "title": "SiTime Accelerates Time to Revenue, Simplifies Inventory Management for Industrial and Medical Electronics Customers",
+    "date": "2021-03-23",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Accelerates-Time-to-Revenue-Simplifies-Inventory-Management-for-Industrial-and-Medical-Electronics-Customers-03-23-2021/default.aspx",
+    "summary": "MEMS Oscillator Enables Single Qualification for Millions of Configurations, Available Now at Digi-Key",
+    "body": [
+      "MEMS Oscillator Enables Single Qualification for Millions of Configurations, Available Now at Digi-Key",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Mar. 23, 2021-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced the availability of a critical new feature that accelerates time to revenue and simplifies inventory management. The popular SiT8008 low-power MEMS oscillator can now operate at any voltage between 1.62V and 3.63V. With this feature and the additional programmable features such as frequency and drive strength programmability, the SiT8008 offers millions of possible configurations. Industrial and medical applications such as factory automation, seismic sensing, and data acquisition all use many clock sources in a single system. They can benefit tremendously from the programmable features of the SiT8008. SiTime has worked with Digi-Key to ensure that the SiT8008 is available with short lead times.",
+      "“Digi-Key is excited to offer additional value to our customers with custom programmed MEMS timing solutions from SiTime,” said David Stein , Vice President of Global Supplier Management at Digi-Key Electronics . “Customers can now order a continuous voltage option of the popular SiTime low power MEMS oscillator, SiT8008, programmed and ships in as fast as 48 hours. This continuous voltage feature reduces qualification requirements across a customer’s various applications, enabling faster time-to-market.”",
+      "“Solving our customers’ difficult timing problems is key to SiTime’s success,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Traditional oscillators are usually configured for specific frequencies and operation at one of 1.8V, 2.5V, or 3.3V voltages. Each configuration then requires a separate component qualification and will need to be stocked in inventory. On the other hand, simplicity is the name of the game with the SiT8008. Even if a customer uses multiple oscillator configurations, only one component qualification is required, reducing the time burden on valuable engineering resources. The SiT8008’s ability to operate at any voltage between 1.62V and 3.63V further simplifies system design – a customer can choose the voltage rail already available in the system rather than design a new one, which can also reduce component count. As the SiT8008 is available from Digi-Key with short lead times, customers can simplify their inventory management.”",
+      "Along with continuous voltage operation, the SiT8008 also offers industry-leading resilience and reliability, a wide programmable frequency range with six decimals of accuracy, low power consumption, small package size, and short lead times. Parts are available for sampling and in low-volume production quantities from Digi-Key now.",
+      "Learn more about the SiT8008 low-power oscillator .",
+      "Learn more about MEMS timing solutions for the industrial market .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit http://www.sitime.com/ .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210323005296/en/"
     ]
   },
   {
@@ -9794,6 +12141,39 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "67d0439e027632f93ebe",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Pricing of Follow-on Public Offering",
+    "date": "2021-02-17",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-Announces-Pricing-of-Follow-on-Public-Offering-02-17-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 17, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the pricing of its follow-on public offering of 3,000,000 shares of its common stock at a price to the public of $127.00 per share, including 1,500,000 shares of common stock to be sold by MegaChips Corporation and 1,500,000 shares of common stock to be issued and sold by SiTime. SiTime will not receive any proceeds from the sa",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 17, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, today announced the pricing of its follow-on public offering of 3,000,000 shares of its common stock at a price to the public of $127.00 per share, including 1,500,000 shares of common stock to be sold by MegaChips Corporation and 1,500,000 shares of common stock to be issued and sold by SiTime. SiTime will not receive any proceeds from the sale of shares of common stock by MegaChips Corporation. The gross proceeds of the offering to SiTime, before deducting underwriting discounts and commissions and other offering expenses, are expected to be $190.5 million, excluding any exercise of the underwriters’ option. The offering is expected to close on February 22, 2021, subject to customary closing conditions.",
+      "SiTime has granted the underwriters a 30-day option to purchase up to 450,000 additional shares of common stock from SiTime at the public offering price, less underwriting discounts and commissions.",
+      "Barclays, Credit Suisse and Stifel are joint lead book-running managers for the offering. Needham & Company, Raymond James, and Roth Capital Partners are co-managers for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry.",
+      "This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements relating to SiTime’s expectations regarding the public offering. These statements are subject to significant risks and uncertainties and actual results could differ materially from those projected. SiTime cautions investors not to place undue reliance on the forward-looking statements contained in this release. These risks and uncertainties include, without limitation, that the closing of the offering is subject to the satisfaction of customary closing conditions. Risks and uncertainties relating to SiTime and its business can be found in the “Risk Factors” section of SiTime’s Form 10-K for the year ended December 31, 2020, filed with the SEC on February 16, 2021, and in the preliminary prospectus supplement related to the public offering filed with the SEC on February 16, 2021. SiTime undertakes no duty or obligation to update any forward-looking statements contained in this release as a result of new information, future events or changes in SiTime’s expectations, except as required by law."
+    ]
+  },
+  {
+    "id": "f28cac8eaf5f935f145e",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Launch of Follow-on Public Offering",
+    "date": "2021-02-16",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-Announces-Launch-of-Follow-on-Public-Offering-02-16-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 16, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, announced today it has publicly filed an automatic shelf registration statement on Form S-3 and a preliminary prospectus supplement with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of 3,000,000 shares of its common stock, consisting of 1,500,000 shares of common stock to be sold by MegaChips Corp",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 16, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a leader in MEMS timing, announced today it has publicly filed an automatic shelf registration statement on Form S-3 and a preliminary prospectus supplement with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of 3,000,000 shares of its common stock, consisting of 1,500,000 shares of common stock to be sold by MegaChips Corporation and 1,500,000 shares to be issued and sold by SiTime. In addition, SiTime intends to grant the underwriters a 30-day option to purchase up to 450,000 additional shares of common stock from SiTime. SiTime will not receive any proceeds from the sale of shares of common stock by MegaChips Corporation. The offering is subject to market conditions, and there can be no assurance as to whether or when the offering may be completed or as to the actual size or terms of the offering.",
+      "Barclays, Credit Suisse and Stifel are joint lead book-running managers for the offering.",
+      "This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry.",
+      "This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements relating to SiTime’s expectations regarding the proposed public offering. These statements are subject to significant risks and uncertainties and actual results could differ materially from those projected. SiTime cautions investors not to place undue reliance on the forward-looking statements contained in this release. These risks and uncertainties include, without limitation, risks and uncertainties related to market conditions, the risk that the proposed public offering will not be consummated on the terms or in the amounts contemplated or otherwise, and the satisfaction of customary closing conditions related to the proposed public offering. Risks and uncertainties relating to SiTime and its business can be found in the “Risk Factors” section of SiTime’s Form 10-K for the year ended December 31, 2020, filed with the SEC on February 16, 2021, and in the preliminary prospectus supplement related to the proposed public offering filed with the SEC on February 16, 2021. SiTime undertakes no duty or obligation to update any forward-looking statements contained in this release as a result of new information, future events or changes in SiTime’s expectations, except as required by law."
+    ]
+  },
+  {
     "id": "922cc8ea06847ff487a7",
     "brand": "Microchip",
     "title": "Microchip Delivers Accuracy and Energy-efficiency of Current Monitoring in High-temperature Automotive Applications",
@@ -9842,6 +12222,31 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "8fc4e479cfdd6e62f704",
+    "brand": "SiTime",
+    "title": "SiTime Reports Fourth Quarter and Fiscal Year 2020 Financial Results",
+    "date": "2021-02-03",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Reports-Fourth-Quarter-and-Fiscal-Year-2020-Financial-Results-02-03-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 03, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a leader in MEMS timing, today announced financial results for the fourth quarter and fiscal year ended December 31, 2020.",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 03, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a leader in MEMS timing, today announced financial results for the fourth quarter and fiscal year ended December 31, 2020.",
+      "Net revenue in the fourth quarter of 2020 was $40.3 million, a 43.4% increase from the $28.1 million in the fourth quarter of 2019.",
+      "Net revenue for the year ended December 31, 2020 was $116.2 million, a 38.2% increase from the $84.1 million in the year ended December 31, 2019.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the fourth quarter of 2020, gross margins were $21.1 million, or 52.3% of revenue, operating expenses were $19.0 million or 47.2% of revenue, GAAP income from operations was $2.1 million, or 5.1% of revenue and net income was $2.0 million, or $0.10 per diluted share.",
+      "For the year ended 2020, gross margins were $57.9 million, or 49.9% of revenue, operating expenses were $66.5 million or 57.3% of revenue, GAAP loss from operations was $8.6 million, or 7.4% of revenue and net loss was $9.4 million, or $0.58 per diluted share.",
+      "Total cash and cash equivalents were $73.5 million on December 31, 2020.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In the fourth quarter of 2020, non-GAAP gross margins were $21.6 million, or 53.5% of revenue, non-GAAP operating expenses were $13.2 million, or 32.7% of revenue, non-GAAP income from operations was $8.4 million, or 20.8% of revenue and non-GAAP net income was $8.3 million, or $0.43 per diluted share.",
+      "For the fiscal year 2020, non-GAAP gross margins were $58.7 million, or 50.5% of revenue, non-GAAP operating expenses were $49.6 million, or 42.7% of revenue, non-GAAP income from operations was $9.1 million, or 7.9% of revenue and non-GAAP net income was $8.4 million, or $0.46 per diluted share.",
+      "SiTime will broadcast its fourth quarter and fiscal year 2020 financial results conference call today, February 3, 2021, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 3193344. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at https://investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "54b4a78d9b90fffcbc42",
     "brand": "Microchip",
     "title": "New Family of Ethernet Switches Provides the Industry’s Most Complete Time Sensitive Networking Feature Set",
@@ -9859,6 +12264,25 @@ export const manufacturerNews = [
       "SparX-5i and SparX-5 switches are available in volume production. For additional information or to purchase products mentioned here, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s website. To purchase silicon products mentioned here visit Microchip’s purchasing portal .",
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "4e6619ecb69b3a95fac8",
+    "brand": "SiTime",
+    "title": "SiTime Expands Consumer and IoT Portfolio with Low Power TCXO",
+    "date": "2021-02-01",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Expands-Consumer-and-IoT-Portfolio-with-Low-Power-TCXO-02-01-2021/default.aspx",
+    "summary": "Accelerates Customer Development Through Rapid Product Customization",
+    "body": [
+      "Accelerates Customer Development Through Rapid Product Customization",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Feb. 1, 2021-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced the SiT5008 temperature-compensated silicon MEMS oscillator (TCXO). The SiT5008 is ideal for connected consumer and IoT devices such as Internet-connected audio-video, over-the-top streaming devices, industrial smart meters, and other devices that use low power wireless connectivity. Like other SiTime offerings, the SiT5008 offers programmable features, high reliability, and environmental resilience in a small package.",
+      "“The development of our SiT5008 is a great example of our rapid release strategy, where we develop up to 15 product derivatives from a single base platform and bring them to market quickly,” said Piyush Sevalia , executive vice president of marketing of SiTime. “Each derivative has customized features and solves unique timing problems for customers. In this case, we improved the frequency stability by 10 times by optimizing our algorithms and delivered the product in just two months. This accelerated development was possible because of our systems knowledge and continued investment in automation.”",
+      "Features of the SiT5008 Temperature-Compensated MEMS Oscillator",
+      "The SiT5008 is a small, low power ±2 ppm MEMS TCXO and includes the following features:",
+      "The SiT5008 TCXO is available in production now. For more information, visit https://www.sitime.com/products/tcxos/sit5008",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210201005179/en/"
     ]
   },
   {
@@ -9883,6 +12307,26 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "3ee2d0205722902b5f3b",
+    "brand": "SiTime",
+    "title": "CellBounce, a Division of ADT, Uses SiTime MEMS Timing in Cellular Bridge Solution for Home Security",
+    "date": "2021-01-21",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/CellBounce-a-Division-of-ADT-Uses-SiTime-MEMS-Timing-in-Cellular-Bridge-Solution-for-Home-Security-01-21-2021/default.aspx",
+    "summary": "Elite Platform® Super-TCXO Provides Best-in-Class Stability",
+    "body": [
+      "Elite Platform® Super-TCXO Provides Best-in-Class Stability",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jan. 21, 2021-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that CellBounce, a division of ADT, has chosen the SiTime Elite Platform® Super-TCXO® for its 3G-to-4G conversion solution that is certified for use on the AT&T 4G cellular network.",
+      "“Our proprietary 3G-to-4G bridge solution requires very stable timing over its operating life,” said Jay Robertson , senior vice president of product at ADT. “SiTime provides the right timing performance required by our solutions.”",
+      "SiTime MEMS-based Elite Super-TCXOs achieve an all-inclusive ±250 ppb frequency stability over ten years, which is 10x better than existing solutions. This performance provides many benefits – eliminating a calibration step in production testing, optimizing network bandwidth utilization, and reducing operating costs by eliminating run-time field calibration.",
+      "“The global move to faster 5G networks is driving the sunsetting of older 3G technology,” said Piyush Sevalia , executive vice president of marketing at SiTime. “This transition opens up a plug-and-play upgrade opportunity at the client premises, and we are excited to help solve the timing challenges in this application.”",
+      "CellBounce is a plug-and-play conversion technology designed to solve one of the home security industry’s biggest logistical challenges in the next year and a half. Many home security customers with 3G radios in their security panels can receive and utilize the CellBounce device, similar to a smart plug, by simply plugging it into a power outlet near their security panel to enable continued cellular connection well beyond the 3G sunset.",
+      "SiTime Elite Platform Super-TCXOs solve longstanding timing problems for telecom, wireless, networking, and precision GNSS systems and replace legacy quartz OCXOs in 5G and IEEE 1588 synchronization applications while reducing power consumption and size. These MEMS-based precision temperature-compensated oscillators are engineered to deliver stable timing under environmental stressors, including airflow, rapid temperature changes, shock, vibration, poor power supply, and EMI. The platform includes 1 MHz to 220 MHz TCXOs with tight stability (±0.05 ppm to ±2.5 ppm), exceptional dynamic performance, and rich features. To learn more, visit www.sitime.com/products/precision-mhz-super-tcxos .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20210121005292/en/"
+    ]
+  },
+  {
     "id": "7115cdce807ce53c2212",
     "brand": "Microchip",
     "title": "Microchip Releases Industry’s First 24G SAS/PCIe Gen 4 Tri-mode Storage Controllers into Production",
@@ -9901,6 +12345,24 @@ export const manufacturerNews = [
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "·Press image: www.flickr.com/photos/microchiptechnology/50746869293/sizes/l/",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "fe542541e3135494326b",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Fourth Quarter 2020 Financial Results on February 3, 2021",
+    "date": "2021-01-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2021/SiTime-Corporation-to-Announce-Fourth-Quarter-2020-Financial-Results-on-February-3-2021-01-06-2021/default.aspx",
+    "summary": "SANTA CLARA, Calif., Jan. 06, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its fourth quarter 2020 financial results on Wednesday, February 3, 2021, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Jan. 06, 2021 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its fourth quarter 2020 financial results on Wednesday, February 3, 2021, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, February 3, 2021 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 3193344",
+      "A telephone replay of the conference call will be available through February 10, 2021 and can be accessed by dialing 1-855-859-2056 and using conference ID 3193344.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
     ]
   },
   {
@@ -9923,6 +12385,29 @@ export const manufacturerNews = [
       "High-res images available through Flickr or editorial contact (feel free to publish):",
       "· Application image: www.flickr.com/photos/microchiptechnology/50668703087/sizes/l/",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "1e77bd7401b98cc89ce2",
+    "brand": "SiTime",
+    "title": "SiTime Continues Leadership in MEMS Timing Market with 2 Billion Units Shipped",
+    "date": "2020-12-15",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Continues-Leadership-in-MEMS-Timing-Market-with-2-Billion-Units-Shipped-12-15-2020/default.aspx",
+    "summary": "Adds Industry Veterans to Leadership Team for Future Growth",
+    "body": [
+      "Adds Industry Veterans to Leadership Team for Future Growth",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Dec. 15, 2020-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that it has cumulatively shipped 2 billion units of its silicon MEMS timing solutions.",
+      "Over a decade ago, SiTime saw the opportunity to siliconize the timing industry. New electronics, driven by the consumer’s need for omnipresent connectivity and faster data speeds, needed more stringent timing, especially in harsh environmental conditions, which current technologies could not deliver. Applications such as 5G, cloud, automated driving, and IoT emerged, and the need for SiTime solutions grew rapidly. Today, SiTime is the only company that is solely focused on timing and has overcome the challenges of delivering high-reliability timing solutions in high volume.",
+      "“I’m very proud of the SiTime team that has dedicated years of focus, passion, and commitment to success to deliver this significant milestone,” said Rajesh Vashist , CEO of SiTime. “As the world becomes more connected, precision timing will play a critical role in 5G, cloud, automotive, and IoT applications. SiTime will continue to provide differentiated timing solutions for these applications and deliver value to our customers.”",
+      "“We’ve expanded our executive team with industry leaders who have delivered success in adverse conditions,” continued Vashist. “Earlier this year, Vince Pangrazio joined SiTime as EVP and Chief Legal Officer. More recently, Atul Shingal joins us as EVP of Operations, and Fari Assaderaghi returns to SiTime as EVP of Technology and Engineering. We look forward to their meaningful contributions to the future of SiTime.”",
+      "Vince Pangrazio – EVP, Chief Legal Officer, and Corporate Secretary",
+      "Vince brings over 25 years of senior legal management experience to SiTime. In the past, Vince was an executive at Cavium, Inc. , where he was responsible for the legal, compliance, IT, and facilities functions and was part of the senior management team that sold it to Marvell for $6 billion . Prior to Cavium , Vince was a partner at Cooley. View full profile .",
+      "Atul brings 35 years of leadership in operations, test, product, package engineering, and quality management to SiTime. Atul joins SiTime from Qorvo and Cavendish Kinetics , where he was EVP of Operations since 2011. Prior to Qorvo, Atul was VP of Operations at Inphi Corporation. View full profile .",
+      "Fari Assaderaghi – EVP, Technology and Engineering",
+      "Fari brings over 25 years of senior technology and engineering experience to SiTime, including being Senior VP of Engineering and Operations from 2008 to 2012. Between 2012 and 2020, Fari was Vice President, Advanced Technology Development at TDK Invensense and SVP of Innovation and Advanced Technologies at NXP. View full profile .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20201215005450/en/"
     ]
   },
   {
@@ -9962,6 +12447,23 @@ export const manufacturerNews = [
       "Please let us know if you would like to speak to a subject matter expert on Microchip’s RT PolarFire FPGAs and the challenges of high-performance computing in space.",
       "Press image: www.flickr.com/photos/microchiptechnology/48876818616/sizes/l/",
       "Microchip Technology Inc. is a leading provider of smart, connected and secure embedded control solutions. Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company solutions serve more than 120,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "de4e1975a4ccf32420d8",
+    "brand": "SiTime",
+    "title": "SiTime Raises Revenue Guidance for the Fourth Quarter of 2020",
+    "date": "2020-11-24",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Raises-Revenue-Guidance-for-the-Fourth-Quarter-of-2020-11-24-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 24, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today raised revenue guidance for the fourth quarter of 2020, ending December 31, 2020.",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 24, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today raised revenue guidance for the fourth quarter of 2020, ending December 31, 2020.",
+      "During SiTime’s financial results conference call on November 4, 2020, the Company provided guidance that revenue in the fourth quarter 2020 would be up 10% to 15% sequentially from the third quarter of 2020. As of November 24, 2020, the Company now believes that revenue in the fourth quarter of 2020 will be up 18% to 22% sequentially from the third quarter of 2020.",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Forward-looking statements include statements concerning our revised revenue guidance for the fourth quarter of 2020. These forward-looking statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to be materially different from any future results expressed or implied. These forward-looking statements are based on management’s current, preliminary expectations and are subject to various risks and uncertainties, and are based solely upon information available to management as of the date of this press release.",
+      "In addition to the risks and uncertainties described above, investors should review the risks and uncertainties contained in our filings with the Securities and Exchange Commission (SEC), including our most recent Annual Report on Form 10-K for the year ended December 31, 2019 filed with the SEC on March 2, 2020; our most recent Quarterly Report on Form 10-Q for the quarter ended September 30, 2020 filed with the SEC on November 5, 2020; and risks set forth in any other filings we have made with the Securities and Exchange Commission.",
+      "All forward-looking statements are based on the estimates, projections and assumptions of management as of November 24, 2020, and SiTime is under no obligation to update or revise any forward-looking statements whether as a result of new information, future events, or otherwise.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
     ]
   },
   {
@@ -10048,6 +12550,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "3b963b76648b5f1143a5",
+    "brand": "SiTime",
+    "title": "SiTime Reports Third Quarter 2020 Financial Results",
+    "date": "2020-11-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Reports-Third-Quarter-2020-Financial-Results-11-04-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 04, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the third quarter ended September 30, 2020.",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 04, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the third quarter ended September 30, 2020.",
+      "Net revenue in the third quarter of 2020 was $32.7 million, a 29.0% increase from the $25.3 million in the third quarter of 2019 and a 52.1% increase from the $21.5 million in the second quarter of 2020.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the third quarter of 2020 gross margins were $16.9 million, or 51.7% of revenue, operating expenses were $17.5 million, or 53.5% of revenue, GAAP loss from operations was $0.6 million, or 1.7% of revenue and net loss was $0.7 million, or $0.04 per diluted share.",
+      "Total cash and cash equivalents were $69.2 million on September 30, 2020.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In the third quarter of 2020, non-GAAP gross margins were $17.0 million, or 52.1% of revenue, non-GAAP operating expenses were $12.5 million, or 38.3% of revenue, non-GAAP income from operations was $4.5 million, or 13.8% of revenue and non-GAAP net income was $4.4 million, or $0.23 per diluted share.",
+      "SiTime will broadcast its third quarter of 2020 financial results conference call today, November 4, 2020, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 6695003. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With almost 2 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "e13da422feb0707b0fbd",
     "brand": "Microchip",
     "title": "Microchip’s High-Performance FPGA is First of its Kind to Achieve QML Class V in Ceramic Quad Flat Package | Microchip Technology",
@@ -10062,6 +12586,29 @@ export const manufacturerNews = [
       "RTG4 FPGAs give space systems new high-speed signal-processing capabilities and leverage reprogrammable flash memory to provide greater immunity to configuration Single Event Upsets (SEUs) while consuming 40 to 50 percent less power than competing Static Random Access Memory (SRAM) FPGAs. RTG4 FPGAs feature 150,000 Logic Elements (LEs), 462 multipliers and 5.2 megabits (Mb) of memory. With this qualification, Microchip is now able to offer a full range of qualification and screening options for RTG4 FPGAs in the CQFP package suitable for a wide range of space missions from class 1 applications that require QML-V components , to low cost New Space constellations with relaxed screening requirements.",
       "Please let us know if you would like to speak to a subject matter expert on Microchip’s RTG4 FPGAs and the significance of qualifying them to QML Class V in a CQFP for spaceflight applications.",
       "PR image: https://www.flickr.com/photos/microchiptechnology/50514586712"
+    ]
+  },
+  {
+    "id": "2295b2de9ef03dcace7c",
+    "brand": "SiTime",
+    "title": "SiTime Enters the $2B Precision Resonator Market with Third-Generation MEMS",
+    "date": "2020-10-28",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Enters-the-2B-Precision-Resonator-Market-with-Third-Generation-MEMS-10-28-2020/default.aspx",
+    "summary": "Only Company to Offer MEMS Resonators, Oscillators and Clocks to Cover Entire Timing Market",
+    "body": [
+      "Only Company to Offer MEMS Resonators, Oscillators and Clocks to Cover Entire Timing Market",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Oct. 28, 2020-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that it has entered the $2 billion precision resonator market with the ApexMEMS™ family of MHz resonators. These new devices are the third-generation of SiTime silicon MEMS technology and are available in a variety of MHz frequencies for high volume electronics. Mobile and IoT applications such as Bluetooth hearables and wearables, high-speed connectivity interfaces, asset-tracking, as well as microcontrollers, can take advantage of the 85% space savings, integration, consistent performance, resilience, and reliability that are offered by ApexMEMS resonators.",
+      "“SiTime continues to lead the timing industry with our unique expertise in MEMS, mixed-signal, analog and systems,” said Rajesh Vashist , CEO of SiTime. “By shipping almost 2 billion oscillators to date to thousands of customers, we have learned to manufacture MEMS resonators in high volume, while continuously delivering excellent quality, reliability, and performance. Our knowledge and experience enables us to deliver better MEMS resonators that customers can depend on.”",
+      "“ApexMEMS resonators were developed to deliver breakthrough system performance and integration as shown by their usage in the SiT9501 oscillator and the Cascade ClockSoC™ ,” continued Vashist. “The SiT9501 is a game-changer for the 100-800G optical module market as it delivers the highest performance at the lowest power in the smallest package. Our combined understanding of the resonator, analog, materials, and thermal challenges both solves difficult system problems and benefits our resonator customers. These groundbreaking ApexMEMS resonators are available for integration or as standalone devices, and customers are now designing with them. With ApexMEMS, SiTime is the only company to offer MEMS resonators, oscillators, and clocks for the $8 billion timing market.”",
+      "According to estimates by Dedalus Consulting and SiTime, the resonator market is $3 billion in size and consists of three product categories – approximately $2 billion of precision resonators, $400 million of ceramic resonators, and $600M of SAW resonators. By 2024, industry analysts and SiTime estimate that 25 to 30 billion precision resonators will be sold, driven by the growth of connectivity in mobile-IoT, industrial-IoT, automotive, and industrial electronics. It is expected that up to 30% of these resonators will need to be very small, offer higher performance, and be easily integrated into system-in-packages and modules. This high-value market is one use case for ApexMEMS resonators.",
+      "For integration into standard IC packages and modules, ApexMEMS resonators are available as silicon die. Co-packaging these resonators with high performance semiconductors such as Bluetooth chips and microcontrollers gives customers a significant system and development advantage.",
+      "When using a quartz resonator, engineers face numerous challenges. Significant effort goes into matching the oscillator circuit with the resonator in the presence of unknown board parasitics. Without proper matching, performance may be suboptimal, and device startup at cold temperatures may be impacted. This situation gets even more complicated due to performance variations that are inherent in quartz resonators. An integrated ApexMEMS solution solves these challenges, reduces development time, simplifies manufacturing, and boosts system performance, reliability, and resilience.",
+      "ApexMEMS resonators offer similar advantages in standalone applications. Integrated load capacitors help reduce the system size through elimination of discrete passive components. Board layout and routing is simplified considerably, especially in space-constrained mobile-IoT applications. With closer placement of the resonator to the semiconductor device, system performance is greatly improved.",
+      "ApexMEMS-based timing solutions deliver up to seven times better phase noise performance at half the power than our previous generation. At a tiny 0.42 mm x 0.42 mm size, the ApexMEMS resonators are 85% smaller than a typical quartz resonator, and also integrate the load capacitors. These new resonators provide stability as good as ±20 ppm while delivering superior reliability and best-in-class environmental resilience, like other SiTime devices. ApexMEMS resonators operate reliably at temperatures as high as 125 o C, a useful feature when integrated inside plastic packages.",
+      "ApexMEMS resonators are sampling now to select high-volume customers. For more information, visit www.sitime.com/products/resonators .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With almost 2 billion devices shipped, SiTime is changing the timing industry. www.sitime.com",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20201028005421/en/"
     ]
   },
   {
@@ -10160,6 +12707,24 @@ export const manufacturerNews = [
       "The curiosity board is qualified with AWS IoT Core and listed in the Amazon Web Services (AWS) Partner Device Catalog . It contains an out-of-box demo featuring registration and communication with AWS IoT Core and interaction with the onboard sensors using Alexa Voice Service (AVS). Included with the AWS IoT Core qualification are code samples, WLAN software and network stack, which can be found in MPLAB Harmony v3.",
       "The WFI32E01PC-I (54-pin SMD 24.5 x 20.5 x 2.5 mm) device is available in volume production in 10,000-unit quantities starting at $8.14. Also available are module options with external antenna, and without the Trust&GO security feature. For additional information, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s website. To purchase products mentioned here visit our purchasing portal or contact a Microchip authorized distributor.",
       "High-res image available through Flickr or editorial contact (feel free to publish):"
+    ]
+  },
+  {
+    "id": "dee825aac72cdc973c6e",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Third Quarter 2020 Financial Results on November 4, 2020",
+    "date": "2020-10-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-to-Announce-Third-Quarter-2020-Financial-Results-on-November-4-2020-10-06-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Oct. 06, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its third quarter 2020 financial results on Wednesday, November 4, 2020, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Oct. 06, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its third quarter 2020 financial results on Wednesday, November 4, 2020, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, November 4, 2020 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1- 844-467-7657 International Dial-in: +1 - 414-238-9725 Conference ID: 6695003",
+      "A telephone replay of the conference call will be available through November 11, 2020 and can be accessed by dialing 1-855-859-2056 and using conference ID 6695003 .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
     ]
   },
   {
@@ -10338,6 +12903,24 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "324a1488a3534886798a",
+    "brand": "SiTime",
+    "title": "SiTime Enables DASAN Network Solutions to Deliver Game-Changing Networking Solutions",
+    "date": "2020-09-14",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Enables-DASAN-Network-Solutions-to-Deliver-Game-Changing-Networking-Solutions-09-14-2020/default.aspx",
+    "summary": "SiTime’s MEMS Timing Solutions Offer Unmatched Resilience and Reliability",
+    "body": [
+      "SiTime’s MEMS Timing Solutions Offer Unmatched Resilience and Reliability",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Sep. 14, 2020-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that DASAN Network Solutions , the top provider of networking solutions in Korea , is using SiTime’s silicon MEMS timing solutions. DASAN’s electronics, such as FTTx OLT/ONT, 5G mobile backhaul and Ethernet switches, as well as access products, offer superior resilience and reliability by using SiTime’s MEMS oscillators such as the Elite Platform™.",
+      "“DASAN is a premier vendor of networking equipment in Korea and the rest of the world, and has been working with SiTime for many years,” said SC Moon, VP of R&D, DASAN Network Solutions . “Our electronics must deliver the highest performance and reliability while working in harsh environments. SiTime’s MEMS timing solutions enable us to deliver this benefit to our customers.”",
+      "“In addition to its strong presence in Korea , DASAN’s equipment is deployed worldwide in a variety of environments. Additionally, DASAN’s innovative culture pushes the boundaries of equipment performance while operating in harsh conditions,” said Piyush Sevalia , executive vice president of marketing at SiTime. “In all these conditions, SiTime’s MEMS timing solutions deliver a game-changing benefit – they offer up to 20 times better performance and 30 times better reliability. We look forward to continue collaborating with DASAN and delivering these benefits for the foreseeable future.”",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry.",
+      "DASAN Network Solutions , or DNS, was founded in 2010 in the USA and then spun off from DASAN Networks in April 2015 as a wholly-owned subsidiary. The separation was part of the group’s global expansion strategy and aims to provide telecommunication network equipment solutions and services around the globe. The main focus of DNS is threefold: product/technology development, procurement and production of state-of-the-art products and solutions, business development and global sales. For more information, go to: https://dasans.com/in-en/about/company/ .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20200914005296/en/"
+    ]
+  },
+  {
     "id": "87a74945e6377c6e5cc0",
     "brand": "Microchip",
     "title": "Microchip Partners with Machine-Learning (ML) Software Leaders to Simplify AI-at-the-Edge Design Using its 32-Bit MCUs | Microchip Technology",
@@ -10375,6 +12958,23 @@ export const manufacturerNews = [
       "The kit includes the AgileSwitch Intelligent Configuration Tool that optimizes gate turn-on and turn-off, short circuit response and module efficiency while reducing voltage overshoot, ringing and electromagnetic interference.",
       "Microchip’s AgileSwitch digital programmable gate driver and SP6LI SiC power module kit solution is available for volume production and limited sampling. Family pricing on Microchip’s ASDAK-MSCSM70AM025CT6LIAG-01 AgileSwitch digital programmable gate driver and 1200V, 495A, Single Phase Leg SP6LI SiC power module kits starts at $999.95.",
       "For additional information, contact a Microchip sales representative, authorized worldwide distributor, or visit Microchip’s website. To purchase products mentioned here, click to order now"
+    ]
+  },
+  {
+    "id": "477ee4f571d20f5e30c8",
+    "brand": "SiTime",
+    "title": "SiTime Raises Revenue Guidance for the Third Quarter of 2020",
+    "date": "2020-08-31",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Raises-Revenue-Guidance-for-the-Third-Quarter-of-2020-08-31-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Aug. 31, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today raised revenue guidance for the third quarter of 2020, ending September 30, 2020.",
+    "body": [
+      "SANTA CLARA, Calif., Aug. 31, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today raised revenue guidance for the third quarter of 2020, ending September 30, 2020.",
+      "During SiTime’s financial results conference call on August 5, 2020, the Company provided third quarter 2020 revenue guidance of between $28 million and $29 million. As of August 31, 2020, the Company now believes that revenue in the third quarter of 2020 will be at least 10% higher than its previous guidance, or between $31 million and $32 million, which includes initial revenue from a new design win at a large existing customer.",
+      "This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Forward-looking statements include statements concerning our revised revenue guidance for the third quarter of 2020. These forward-looking statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to be materially different from any future results expressed or implied. These forward-looking statements are based on management’s current, preliminary expectations and are subject to various risks and uncertainties, and are based solely upon information available to management as of the date of this press release.",
+      "In addition to the risks and uncertainties described above, investors should review the risks and uncertainties contained in our filings with the Securities and Exchange Commission (SEC), including our most recent Annual Report on Form 10-K for the year ended December 31, 2019 filed with the SEC on March 2, 2020; our most recent Quarterly Report on Form 10-Q for the quarter ended June 30, 2020 filed with the SEC on August 6, 2020; and risks set forth in any other filings we have made with the Securities and Exchange Commission.",
+      "All forward-looking statements are based on the estimates, projections and assumptions of management as of August 31, 2020, and SiTime is under no obligation to update or revise any forward-looking statements whether as a result of new information, future events, or otherwise.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
     ]
   },
   {
@@ -10434,6 +13034,49 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "aa150a913a7c64d92195",
+    "brand": "SiTime",
+    "title": "SiTime Reports Second Quarter 2020 Financial Results",
+    "date": "2020-08-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Reports-Second-Quarter-2020-Financial-Results-08-05-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Aug. 05, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the second quarter ended June 30, 2020.",
+    "body": [
+      "SANTA CLARA, Calif., Aug. 05, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the second quarter ended June 30, 2020.",
+      "Net revenue in the second quarter of 2020 was $21.5 million, a 35.5% increase from the $15.8 million in the second quarter of 2019.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "In the second quarter of 2020 gross margins were $10.0 million, or 46.5% of revenue, operating expenses were $15.3 million, or 71.0% of revenue, GAAP loss from operations was $5.3 million, or 24.5% of revenue and net loss was $5.6 million, or $0.36 per diluted share.",
+      "Total cash and cash equivalents were $102.5 million on June 30, 2020.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In the second quarter of 2020, non-GAAP gross margins were $10.1 million, or 46.8% of revenue, operating expenses were $11.9 million, or 55.6% of revenue, non-GAAP loss from operations was $1.9 million, or 8.7% of revenue and non-GAAP net loss was $2.2 million, or $0.14 per diluted share.",
+      "SiTime will broadcast its second quarter of 2020 financial results conference call today, August 5, 2020, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 7234049. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
+    "id": "96d6d067535d26a05a03",
+    "brand": "SiTime",
+    "title": "SiTime Enables 5G Vision of Zero Downtime with 10 Times Higher Reliability",
+    "date": "2020-08-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Enables-5G-Vision-of-Zero-Downtime-with-10-Times-Higher-Reliability-08-04-2020/default.aspx",
+    "summary": "MEMS Clock-System-on-a-Chip Reshapes $1 Billion Silicon Clocks Market",
+    "body": [
+      "MEMS Clock-System-on-a-Chip Reshapes $1 Billion Silicon Clocks Market",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Aug. 4, 2020-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced the Cascade™ family of MEMS clock ICs for 5G, wireline telecom and datacenter infrastructure. This clock-system-on-a-chip (ClkSoC™) family, the SiT9514x, consists of clock generators , jitter cleaners , and network synchronizers that deliver multiple clock signals in a system. This clock family uses SiTime’s recently launched third-generation MEMS resonators that deliver higher performance with lower power.",
+      "Communications and enterprise electronics have previously used clock ICs with external quartz references to integrate multiple timing functions and to distribute clock signals. SiTime’s new, all-silicon clock architecture provides more integration by integrating a MEMS resonator reference inside the package. More importantly, with SiTime’s proven MEMS technology, the Cascade clock-system-on-a-chip delivers up to 10 times higher reliability and resilience, enabling the 5G vision of zero downtime. Either standalone or together with SiTime’s MEMS TCXOs and OCXOs, the SiT9514x delivers a complete timing solution for applications such as 5G RRUs, small cells, edge computers, switches, and routers.",
+      "“SiTime continues to expand our focus on the communications-enterprise market for many reasons. Our MEMS technology is well suited to solve the difficult timing challenges of emerging 5G infrastructure. This represents a large growth opportunity for SiTime that is complemented by production usage for many years,” said Rajesh Vashist , CEO of SiTime. “Today, our Elite Platform™ Super-TCXOs™ and Emerald™ OCXOs have multiple design wins in this market. We are expanding our strong foothold with the introduction of the Cascade family. Not only is this a natural next step for our timing business, but it also brings us closer to the customer as we work together to define their clock tree. In fact, Cascade devices offer a complete clock-system-on-a-chip, which allows our customers to simplify their designs and reduce time to market. As the only provider of MEMS resonators, oscillators, and clock ICs, and delivering system-level benefits to customers, SiTime continues to transform the $8 billion timing market.”",
+      "5G is expected to deliver 10 times faster speeds and 10,000 times more data, with 50 times lower latency and zero downtime. To make this vision a reality, 10 to 30 times more devices will be deployed, many of them in uncontrolled environments close to the consumer. Each of these connectivity gains is dependent on the accuracy, resilience and reliability of the timing heartbeat of the system. Silicon MEMS timing technology inherently provides better reliability and resilience which is critical to support the quality of service planned for 5G.",
+      "Benefits of SiTime’s Complete Clock-System-on-a-Chip",
+      "Availability The SiT9514x clock-system-on-a-chip family is sampling now. High volume production quantities will be available in Q4 2020. For more information, see Jitter Cleaners / Networking Synchronizers and Clock Generators .",
+      "Cascade SiT9514x images: Cascade Platform image 1 ; Cascade Platform image 2",
+      "About SiTime SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20200804005448/en/"
+    ]
+  },
+  {
     "id": "6868277afaab65fdc72f",
     "brand": "Microchip",
     "title": "Microchip Introduces New 8-Channel Flashtec® PCIe® Gen 4 Enterprise NVMe™ SSD Controller | Microchip Technology",
@@ -10452,6 +13095,30 @@ export const manufacturerNews = [
       "Microchip’s Flashtec NVMe 3108 offers several options for software and hardware support. A complete software development kit includes Microchip’s reference firmware with optional hardened firmware modules, simulation tools, debug tools including Microchip’s Chiplink diagnostic tools, evaluation boards and reference designs, global support and a full suite of collateral.",
       "Microchip’s Flashtec NVMe 3108 is available for sampling to qualified customers. Contact your Microchip salesperson for ordering details. Complete information is at Flashtec® NVMe® Controllers",
       "High-res image available through Flickr or editorial contact (feel free to publish):"
+    ]
+  },
+  {
+    "id": "7cecbf91e19489f9386a",
+    "brand": "SiTime",
+    "title": "SiTime Enables High Performance Optical and Data Communications for Outdoor 5G Deployment",
+    "date": "2020-07-29",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Enables-High-Performance-Optical-and-Data-Communications-for-Outdoor-5G-Deployment-07-29-2020/default.aspx",
+    "summary": "MEMS Oscillator Offers Breakthrough 70-fs Jitter in Half the Space",
+    "body": [
+      "MEMS Oscillator Offers Breakthrough 70-fs Jitter in Half the Space",
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Jul. 29, 2020-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today introduced the SiT9501 differential MEMS oscillator . Based on SiTime’s newly launched third generation MEMS technology, the device delivers uncompromising performance for 100G - 800G optical modules. With the device’s smaller size, customers get up to 50% space savings to integrate more features and reduce development time. The SiT9501 is ideal for other high-performance applications, including datacenter switches, telecom routers, edge servers, AI/graphics cards, and storage controllers.",
+      "“Over the past 15 years, SiTime has developed and shipped two generations of MEMS resonators that are used in all our oscillator shipments to date. Our third generation MEMS is now ready and delivers up to 7 times better phase noise at half the power,” said Rajesh Vashist , CEO of SiTime. “The SiT9501 is the first of many products to use this technology and continues our tradition of delivering dramatic performance enhancements in every product generation. In space constrained applications such as optical modules, the SiT9501 delivers an unmatched combination of higher performance and smaller size.”",
+      "Meeting Tough Requirements of Data Communications and Optical Modules",
+      "In anticipation of massive Internet traffic growth, driven by 5G, AI and cloud computing, data centers are increasing throughput. Optical modules and data communications equipment need to deliver faster data rates. Outdoor 5G infrastructure is subject to environmental stressors such as high-temperature, vibration and airflow that can degrade throughput. With the increased data rates and potential environmental stressors, timing margins shrink, requiring lower jitter oscillators to ensure the same quality of service.",
+      "In optical modules, a third of the PCB area is consumed by the optical sub-assembly, leaving little room for data processing electronics, and making small size a critical factor in oscillator selection.",
+      "SiTime’s new SiT9501 differential oscillator solves both key issues by offering the lowest jitter in the presence of environmental stressors, and the smallest size.",
+      "Features of the SiT9501 Differential MEMS Oscillator",
+      "The SiT9501 is the industry’s lowest-jitter programmable oscillator, and includes the following features:",
+      "SiTime offers the widest portfolio of differential oscillators, with jitter from 70 fs for high-speed communications to 1 ps for processing and computing applications. These oscillators can be configured to any frequency between 1 and 800 MHz, and are available in several industry-standard packages, enabling easy replacement.",
+      "The SiT9501 oscillator is sampling now. Production quantities are planned to be available in Q1 2021. Pricing is provided upon request. For more information and datasheets, visit: https://www.sitime.com/datasheet/SiT9501",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20200729005653/en/"
     ]
   },
   {
@@ -10523,6 +13190,24 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "68d291a9fafff19a65da",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Second Quarter 2020 Financial Results on August 5, 2020",
+    "date": "2020-07-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-to-Announce-Second-Quarter-2020-Financial-Results-on-August-5-2020-07-07-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., July 07, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its second quarter 2020 financial results on Wednesday, August 5, 2020, after market close.",
+    "body": [
+      "SANTA CLARA, Calif., July 07, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its second quarter 2020 financial results on Wednesday, August 5, 2020, after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com .",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, August 5, 2020 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 7234049",
+      "A telephone replay of the conference call will be available through August 12, 2020 and can be accessed by dialing 1-855-859-2056 and using conference ID 7234049 .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "2d721449c9694109f2c1",
     "brand": "Microchip",
     "title": "Microchip Delivers the Smallest Automotive maXTouch Controllers for Smart Surfaces and Multi-function Displays | Microchip Technology",
@@ -10589,6 +13274,21 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "b59ca327f807fdb0a74b",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Completion of Follow-on Public Offering",
+    "date": "2020-06-16",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-Announces-Completion-of-Follow-on-Public-Offering-06-16-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., June 16, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today the completion of its follow-on public offering of 4,025,000 shares of its common stock at a price to the public of $32.00 per share, including the full exercise of the underwriters’ option to purchase an additional 525,000 shares from SiTime (the “Option Shares”). MegaChips Corporation sold 2,500,000 shares of common st",
+    "body": [
+      "SANTA CLARA, Calif., June 16, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today the completion of its follow-on public offering of 4,025,000 shares of its common stock at a price to the public of $32.00 per share, including the full exercise of the underwriters’ option to purchase an additional 525,000 shares from SiTime (the “Option Shares”). MegaChips Corporation sold 2,500,000 shares of common stock and SiTime issued and sold 1,525,000 shares of common stock in the offering. After deducting underwriting discounts and commissions and estimated offering expenses payable by SiTime, the net proceeds to SiTime were approximately $45,126,000. SiTime did not receive any proceeds from the sale of shares of common stock by MegaChips Corporation. Net proceeds to SiTime are expected to be used for repayment of debt and general corporate purposes.",
+      "Barclays and Stifel acted as joint lead book-running managers for the offering. Needham & Company, Raymond James, and Roth Capital Partners acted as co-managers for the offering.",
+      "A registration statement relating to these securities has been filed with, and declared effective by, the U.S. Securities and Exchange Commission. This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry."
+    ]
+  },
+  {
     "id": "494f96be3f0581b9ca83",
     "brand": "Microchip",
     "title": "Microchip Technology and KIOXIA America Successfully Complete the Industry’s First 24G SAS End-to-End Storage Interoperability Testing | Microchip Technology",
@@ -10620,6 +13320,37 @@ export const manufacturerNews = [
       "Entry-level SmartRAID 3100E RAID adapters are well suited for applications such as computing and graphical applications, edge compute and storage nodes, and industrial and manufacturing servers. Enterprises and cloud service providers now have the option to update the popular Adaptec Series 6E and Series 8E RAID adapters to the Smart Storage platform for these applications and benefit from the unified drivers, firmware and management tools across the Smart Storage family.",
       "The SmartRAID 3100E adapters share the common Smart Storage deployment tools such as the Adaptec maxView Storage Manager and the new open-source, software-defined storage plug-ins. Public firmware, software and documentation are available at www.adaptec.com/support . A dedicated Adaptec knowledgebase is also available at ask.adaptec.com .",
       "Adaptec SmartRAID 3100E series board-level adapters are available in volume production quantities now. Two new devices, the 3102E-8i and 3101E-4i, supporting hardware RAID levels 0, 1 and 10, provide data reliability and performance acceleration for up to eight and four direct attach devices, respectively. For additional information, visit www.microchip.com/smartstorage or contact a Microchip sales representative or authorized worldwide distributor. To purchase products mentioned here visit our purchasing portal or contact a Microchip authorized distributor."
+    ]
+  },
+  {
+    "id": "17131e91827b334cc985",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Pricing of Follow-on Public Offering",
+    "date": "2020-06-11",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-Announces-Pricing-of-Follow-on-Public-Offering-06-11-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., June 11, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today the pricing of its follow-on public offering of 3,500,000 shares of its common stock at a price to the public of $32.00 per share, including 2,500,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares of common stock to be issued and sold by SiTime. SiTime will not receive any proceeds from ",
+    "body": [
+      "SANTA CLARA, Calif., June 11, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today the pricing of its follow-on public offering of 3,500,000 shares of its common stock at a price to the public of $32.00 per share, including 2,500,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares of common stock to be issued and sold by SiTime. SiTime will not receive any proceeds from the sale of shares of common stock by MegaChips Corporation. The gross proceeds of the offering to SiTime, before deducting underwriting discounts and commissions and other offering expenses, are expected to be $32,000,000, excluding any exercise of the underwriters’ option. Net proceeds to SiTime are expected to be used for repayment of debt and general corporate purposes. The offering is expected to close on June 16, 2020, subject to customary closing conditions.",
+      "SiTime has granted the underwriters a 30-day option to purchase up to 525,000 additional shares of common stock from SiTime at the public offering price, less underwriting discounts and commissions.",
+      "Barclays and Stifel are joint lead book-running managers for the offering. Needham & Company, Raymond James, and Roth Capital Partners are co-managers for the offering.",
+      "A registration statement relating to these securities has been filed with, and declared effective on June 11, 2020 by, the U.S. Securities and Exchange Commission. This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry."
+    ]
+  },
+  {
+    "id": "a9a838b0c2e18e6f147e",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Launch of Follow-on Public Offering",
+    "date": "2020-06-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-Announces-Launch-of-Follow-on-Public-Offering-06-09-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., June 09, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today it has publicly filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of 3,500,000 shares of its common stock, including 2,500,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares to be issued and sold by ",
+    "body": [
+      "SANTA CLARA, Calif., June 09, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today it has publicly filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission related to a proposed follow-on public offering of 3,500,000 shares of its common stock, including 2,500,000 shares of common stock to be sold by MegaChips Corporation and 1,000,000 shares to be issued and sold by SiTime. In addition, SiTime intends to grant the underwriters a 30-day option to purchase up to 525,000 additional shares of common stock from SiTime. SiTime will not receive any proceeds from the sale of shares of common stock by MegaChips Corporation. Net proceeds to SiTime are expected to be used for repayment of debt and general corporate purposes.",
+      "Barclays and Stifel are joint lead book-running managers for the offering. Needham & Company, Raymond James, and Roth Capital Partners are co-managers for the offering.",
+      "A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry."
     ]
   },
   {
@@ -10709,6 +13440,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "c588995594a01336aa06",
+    "brand": "SiTime",
+    "title": "SiTime Reports First Quarter 2020 Financial Results",
+    "date": "2020-05-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Reports-First-Quarter-2020-Financial-Results-05-06-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., May 06, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the first quarter ended March 31, 2020.",
+    "body": [
+      "SANTA CLARA, Calif., May 06, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a market leader in MEMS timing, today announced financial results for the first quarter ended March 31, 2020.",
+      "Net revenue in the first quarter of 2020 was $21.7 million, a 46.7% increase from the $14.8 million in the first quarter of 2019.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "Net loss for the first quarter of 2020 was $5.1 million, or $0.34 per diluted share. Gross margins were 45.9%, operating expenses were 68.2% of revenue, and GAAP loss from operations was 22.3% of revenue.",
+      "Total cash and cash equivalents were $71.2 million on March 31, 2020.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In the first quarter of 2020, non-GAAP net loss was $2.1 million, or $0.14 per diluted share. Non-GAAP gross margins were 46.1%, operating expenses were 54.8% of revenue, and non-GAAP loss from operations was 8.7% of revenue.",
+      "SiTime will broadcast its first quarter of 2020 financial results conference call today, May 6, 2020, at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 4128279. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
     "id": "cc58d82a128366cc6132",
     "brand": "Microchip",
     "title": "New Functional Safety Ready AVR® DA Microcontroller Family Enables Real-Time Control, Connectivity and HMI Applications",
@@ -10779,6 +13532,59 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "a0be3129ba635ddc11aa",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce First Quarter 2020 Financial Results on May 6, 2020",
+    "date": "2020-04-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-to-Announce-First-Quarter-2020-Financial-Results-on-May-6-2020-04-09-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., April 09, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its first quarter 2020 financial results on Wednesday, May 6, 2020 after market close.",
+    "body": [
+      "SANTA CLARA, Calif., April 09, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its first quarter 2020 financial results on Wednesday, May 6, 2020 after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, May 6, 2020 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference Dial-in: 1-844-467-7657 International Dial-in: +1-414-238-9725 Conference ID: 4128279",
+      "A telephone replay of the conference call will be available through May 13, 2020 and can be accessed by dialing 1-855-859-2056 and using conference ID 4128279.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit https://www.sitime.com/ ."
+    ]
+  },
+  {
+    "id": "1202b6481e58ba15547a",
+    "brand": "SiTime",
+    "title": "SiTime Boosts Performance, Reliability, and Extends Battery Life for Several Garmin Devices",
+    "date": "2020-03-24",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Boosts-Performance-Reliability-and-Extends-Battery-Life-for-Several-Garmin-Devices-03-24-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)--Mar. 24, 2020-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that Garmin International, Inc. , a unit of Garmin Ltd. (NASDAQ:GRMN), has chosen SiTime’s MEMS timing solutions for several of Garmin’s automotive, aviation, marine, fitness, and outdoor products.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)--Mar. 24, 2020-- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced that Garmin International, Inc. , a unit of Garmin Ltd. (NASDAQ:GRMN), has chosen SiTime’s MEMS timing solutions for several of Garmin’s automotive, aviation, marine, fitness, and outdoor products.",
+      "“Garmin makes products that are engineered on the inside for life on the outside,” said Patrick Desbois , Garmin executive vice president of operations. “Our innovation focuses on developing technologies that enable our customers to enrich their experiences as they pursue their passions. SiTime’s MEMS timing solutions help extend battery life across several of our product lines.”",
+      "SiTime timing solutions are the heartbeat of customers’ electronic systems. With the deployment of 5G, IoT, and automotive electronics in challenging outdoor environments, manufacturers will need timing solutions that enable environmental robustness and solve difficult challenges, such as power, size, and reliability. With the proliferation of electronic devices, the timing market is expected to grow to $10.1B by 2024.",
+      "“Garmin creates products for active people,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Precise time is at the heart of every GPS receiver and impacts the speed of signal acquisition as well as position accuracy. Garmin’s outdoor products encounter many environmental stresses such as shock, vibration, rapid temperature changes, and extreme temperatures. SiTime’s MEMS timing solutions are engineered to provide the highest level of robustness to such stressors and provide a powerful value-add to Garmin’s high-performing, robust, and reliable products.”",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry.",
+      "For more than 30 years, Garmin has pioneered new GPS navigation and wireless devices and applications that are designed for people who live an active lifestyle. Garmin serves five primary markets, including automotive, aviation, fitness, marine, and outdoor recreation. For more information, visit Garmin’s virtual pressroom at newsroom.garmin.com , contact the Media Relations department at 913-397-8200, or follow us at facebook.com/garmin , instagram.com/garmin , twitter.com/garminnews , or youtube.com/garmin .",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20200324005752/en/"
+    ]
+  },
+  {
+    "id": "a9c5a4a37aa5dd465fd2",
+    "brand": "SiTime",
+    "title": "SiTime to Be Added to Russell 3000 and Russell 2000 Indexes",
+    "date": "2020-03-16",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-to-Be-Added-to-Russell-3000-and-Russell-2000-Indexes-03-16-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., March 16, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced the company will be added to the Russell 3000 ® and Russell 2000 ® Indexes, effective after the market opens on March 23, 2020, as part of the quarterly addition of qualifying IPOs.",
+    "body": [
+      "SANTA CLARA, Calif., March 16, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced the company will be added to the Russell 3000 ® and Russell 2000 ® Indexes, effective after the market opens on March 23, 2020, as part of the quarterly addition of qualifying IPOs.",
+      "Membership in the Russell 3000 Index, which is comprised of the 3,000 largest U.S. companies as ranked by market capitalization, also means automatic inclusion in the Russell 2000 ® Index as well as the appropriate growth and value style indexes. FTSE Russell determines membership for its respective Russell U.S. Indexes primarily by objective, market-capitalization rankings and style attributes.",
+      "“Our inclusion in the Russell 3000 Index marks another exciting milestone following the company’s successful IPO in November 2019 and serves to further increase awareness of SiTime as a leading pure-play provider of advanced timing solutions,” said Rajesh Vashist, president and CEO of SiTime Corporation. “With our differentiated silicon MEMS technology, industry-leading analog capabilities and unmatched system-level integration expertise, SiTime is uniquely positioned to capitalize on opportunities in the $8 billion timing market.”",
+      "The Russell U.S. Indexes are widely used by investment managers and institutional investors for passive funds and investment products and as benchmarks for active investment strategies.",
+      "FTSE Russell is a global index leader that provides innovative benchmarking, analytics and data solutions for investors worldwide. FTSE Russell calculates thousands of indexes that measure and benchmark markets and asset classes in more than 70 countries, covering 98% of the investable market globally. FTSE Russell is wholly owned by London Stock Exchange Group. For more information, visit www.ftserussell.com .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry. For more information, visit www.sitime.com ."
+    ]
+  },
+  {
     "id": "57bd3f002a29e27ea922",
     "brand": "Microchip",
     "title": "Microchip Expands Silicon Carbide (SiC) Family of Power Electronics to Provide System Level Improvements in Efficiency, Size and Reliability",
@@ -10841,6 +13647,27 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "5828f764cb9fabc5ccef",
+    "brand": "SiTime",
+    "title": "SiTime Accelerates Customers’ Designs with 48-Hour Worldwide Availability of MEMS Oscillators",
+    "date": "2020-03-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Accelerates-Customers-Designs-with-48-Hour-Worldwide-Availability-of-MEMS-Oscillators-03-04-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif. --(BUSINESS WIRE)-- Mar. 4, 2020 -- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced 48-hour availability of its MEMS oscillators, enabling customers to accelerate their design time, reduce development efforts, and speed time to revenue.",
+    "body": [
+      "SANTA CLARA, Calif. --(BUSINESS WIRE)-- Mar. 4, 2020 -- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced 48-hour availability of its MEMS oscillators, enabling customers to accelerate their design time, reduce development efforts, and speed time to revenue.",
+      "Previously, customers had to wait up to 20 weeks and sometimes pay non-recurring engineering (NRE) fees to get oscillators that were configured to their exact requirements. SiTime’s programmable MEMS oscillator architecture, and a global support network of distributors and channel partners, are transforming the availability and breadth of options in the oscillator market. With 48-hour availability for samples and low-volume production quantities, industrial and IoT customers can dramatically accelerate their time to revenue.",
+      "“We are excited about our new value-add partnership with SiTime Corporation and the ability to offer custom programmed MEMS timing solutions to our customers worldwide,” said David Stein , vice president of global supplier management at Digi-Key Electronics . “SiTime’s customizable, highly-integrated MEMS technology, combined with Digi-Key’s ability to process an order within 48 hours and seamlessly ship globally, will enable faster time-to-market.”",
+      "SiTime’s popular low-power oscillators: SiT8008/9, SiT8208/9, SiT2001/2; high-temp and automotive oscillators: SiT8918/9, ST8920/1, SiT8924/5, SiT2018/9, SiT2020/1, SiT2024/5; differential oscillators: SiT9121/2; VCXOs: SiT3808/9; µPower oscillators and TCXOs: SiT1569, SiT1576/9, and spread spectrum oscillators SiT9002/3/5, SiT9025 can be customized and shipped in 48 hours from Digi-Key, SE-Spezial in Europe , Jointech in China , Seungjun in South Korea , and from SiTime. The Elite Platform™ of differential oscillators and precision TCXOs will be available for 48-hour shipment starting in early Q2 2020. SiTime’s Endura™ series of high reliability, ruggedized oscillators will be available for 48-hour shipment in late 2020.",
+      "“With the introduction of programming services for SiTime’s MEMS timing solutions in the EMEA market, SiTime’s solutions have become an even more obvious choice for customers,” said Christopher Wuttke , chief executive officer of SE-Spezial. “We are able to offer the desired frequency, accuracy and temperature range with prompt lead times of just 48 hours, a flexibility benefit that is just not available from traditional quartz suppliers.”",
+      "SiTime’s rapid programming service accelerates the phases of typical product development to help technology innovators take an industrial and IoT product idea to design and production quickly and easily. SiTime datasheets , as well as the Part Number Generator on the SiTime website, list all the programmable configurations available for these MEMS oscillators. Among the most popular programmable options are frequency (with up to six decimal places of accuracy), supply voltage, output drive type and drive strength, operating temperature range, and frequency stability.",
+      "“Fast, efficient delivery of oscillators has been the Achilles heel of the quartz industry for decades,\" said Piyush Sevalia , executive vice president of marketing at SiTime. \"With 48-hour lead time for our MEMS timing solutions, SiTime is once again transforming the timing market and leading the industry in availability.”",
+      "Compared to legacy timing solutions, SiTime’s MEMS timing solutions offer programmability along with high performance, reliability, small size, low power consumption, frequency stability over temperature, and resilience to mechanical shock and vibration. Customers are using these benefits to solve unique and stringent timing problems.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry.",
+      "View source version on businesswire.com : https://www.businesswire.com/news/home/20200304005155/en/"
+    ]
+  },
+  {
     "id": "b539e968467bcc9acb3d",
     "brand": "Taitien",
     "title": "High Precision and Wide Temperature Range SMD TCXO",
@@ -10851,6 +13678,20 @@ export const manufacturerNews = [
     "body": [
       "Ultra-High Precision SMD TCXO (7.0 x 5.0 and 5.0 x 3.2)",
       "Taitien has introduced a higher precision SMD TCXO with frequency stability up to ± 50ppb and a wider temperature range from -40˚C to 105˚C. High-precision TCXOs are widely used in IEEE 1588, Stratum 3 and signal synchronization applications. Taitien, thus, introduced the ultra-high-precision TCXO products which deliver stable signal transmission and excellent signal quality for communication devices. The ultra-high-precision TCXOs are also the ideal solutions for high-speed networks where high temperature issues often occur."
+    ]
+  },
+  {
+    "id": "eb79d66083ffd3120ba7",
+    "brand": "SiTime",
+    "title": "SiTime to Present at Upcoming Financial Conferences",
+    "date": "2020-02-24",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-to-Present-at-Upcoming-Financial-Conferences-02-24-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 24, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced that management will present at the Raymond James 41 st Annual Institutional Investors Conference to be held at the JW Marriott Grande Lakes Hotel in Orlando, FL on Tuesday, March 3 rd at 1:05 p.m. Eastern Time. The company will also present at the 32 nd Annual ROTH Conference at the Ritz-Carlton Hotel in Dana Point, CA ",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 24, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced that management will present at the Raymond James 41 st Annual Institutional Investors Conference to be held at the JW Marriott Grande Lakes Hotel in Orlando, FL on Tuesday, March 3 rd at 1:05 p.m. Eastern Time. The company will also present at the 32 nd Annual ROTH Conference at the Ritz-Carlton Hotel in Dana Point, CA on Monday, March 16 th at 1:30 p.m. Pacific Time.",
+      "A live audio webcast and archived replay of the company’s presentations will be available in the investor relations section of the company’s website at: investor.sitime.com .",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry."
     ]
   },
   {
@@ -10869,6 +13710,46 @@ export const manufacturerNews = [
       "The PIC18-Q43 family is supported by Microchip’s MPLAB ® X IDE and MPLAB Xpress IDE development environments, and MPLAB Code Configurator (MCC) — a free software plug-in that provides a graphical interface to configure peripherals and functions specific to an application. It’s also supported by the PIC18F57Q43 Curiosity Nano board — a compact, cost-effective development board with programming and debugging capabilities.",
       "The PIC18-Q43 product family offers a range of memory sizes, packages and price points to match a wide range of application needs. All products are available for volume production and sampling in a variety of packages. Volume pricing begins at $0.64 each.",
       "For additional information, contact a Microchip sales representative, authorized worldwide distributor or visit Microchip’s website. To purchase products mentioned here, click to order now or contact a Microchip authorized distributor."
+    ]
+  },
+  {
+    "id": "1df784e9542b9eda7359",
+    "brand": "SiTime",
+    "title": "SiTime Reports Fourth Quarter and Fiscal Year 2019 Financial Results",
+    "date": "2020-02-05",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Reports-Fourth-Quarter-and-Fiscal-Year-2019-Financial-Results-02-05-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Feb. 05, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a leader in MEMS-based silicon timing system solutions, today announced financial results for the fourth quarter and fiscal year ended December 31, 2019.",
+    "body": [
+      "SANTA CLARA, Calif., Feb. 05, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation, (Nasdaq: SITM), a leader in MEMS-based silicon timing system solutions, today announced financial results for the fourth quarter and fiscal year ended December 31, 2019.",
+      "Net revenue in the fourth quarter of 2019 was $28.1 million, a 22.9% increase from the $22.9 million in the fourth quarter of 2018. Net revenue for the year ended December 31, 2019 was $84.1 million, a 1.3% decrease from the $85.2 million in the year ended December 31, 2018.",
+      "Generally Accepted Accounting Principles (GAAP) Results",
+      "Net income for the fourth quarter of 2019 was $0.6 million, or $0.05 per diluted share. Gross margins were 47.9%, operating expenses were 44.2% of revenue, and GAAP income from operations was 3.7% of revenue.",
+      "Total cash and cash equivalents were $63.4 million at December 31, 2019.",
+      "This press release and its attachments include certain non-GAAP supplemental performance measures. The presentation of this financial information is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with GAAP.",
+      "SiTime believes that the presentation of non-GAAP financial measures provides important supplemental information to management and investors regarding financial and business trends relating to SiTime’s financial condition and results of operations. SiTime believes that these non-GAAP financial measures provide additional insight into SiTime’s ongoing performance and core operational activities and has chosen to provide these measures for more consistent and meaningful comparison between periods. These measures should only be used to evaluate SiTime’s results of operations in conjunction with the corresponding GAAP measures. The non-GAAP results exclude the effect of stock-based compensation and related payroll taxes.",
+      "The reconciliation between GAAP and non-GAAP financial results is provided in the financial statements portion of this release.",
+      "In the fourth quarter of 2019, non-GAAP net income was $2.0 million, or $0.16 per diluted share. Non-GAAP gross margins were 48.0%, operating expenses were 39.4% of revenue, and non-GAAP income from operations was 8.6% of revenue.",
+      "SiTime will broadcast its fourth quarter of 2019 financial results conference call today, February 5, 2020, at 2 p.m. Pacific Time (5 p.m. Eastern Time), which can be accessed by calling +1-844-467-7657 and using conference ID 2295684. The conference call will also be available via a live webcast on the investor relations section of the SiTime website at investor.sitime.com . Please access the website at least a few minutes prior to the start of the call to download and install any necessary audio software. An archived webcast replay of the call will be available on the website for a limited period of time.",
+      "SiTime Corporation is a market leader in silicon MEMS timing. Our programmable solutions offer a rich feature set that enables customers to differentiate their products with higher performance, smaller size, lower power, and better reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry."
+    ]
+  },
+  {
+    "id": "cdce6c2016183d8025f0",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Announce Fourth Quarter 2019 Financial Results on February 5, 2020",
+    "date": "2020-01-21",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-to-Announce-Fourth-Quarter-2019-Financial-Results-on-February-5-2020-01-21-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Jan. 21, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its fourth quarter 2019 financial results on Wednesday, February 5, 2020 after market close.",
+    "body": [
+      "SANTA CLARA, Calif., Jan. 21, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, will announce its fourth quarter 2019 financial results on Wednesday, February 5, 2020 after market close.",
+      "Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will host a conference call at 2:00 p.m. Pacific Time to discuss the company’s results.",
+      "A live audio webcast of the conference call will be available and archived for approximately 90 days in the investor relations section of the company’s website at investor.sitime.com",
+      "Analysts and investors are invited to join the conference call using the following information:",
+      "Date: Wednesday, February 5, 2020 Time: 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) Conference dial-in: 1-844-467-7657 International dial-in: +1 (414) 238-9725 Conference ID: 2295684",
+      "A telephone replay of the conference call will also be available through February 12, 2020, and can be accessed by dialing 1-855-859-2056 and using conference ID 2295684.",
+      "SiTime Corporation, a market leader in MEMS-timing, offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped to date, SiTime is changing the timing industry."
     ]
   },
   {
@@ -10949,6 +13830,20 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "175ae46cbb00ae65d6a4",
+    "brand": "SiTime",
+    "title": "SiTime Corporation to Present at Needham Growth Conference on January 15, 2020",
+    "date": "2020-01-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2020/SiTime-Corporation-to-Present-at-Needham-Growth-Conference-on-January-15-2020-01-07-2020/default.aspx",
+    "summary": "SANTA CLARA, Calif., Jan. 07, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced that Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will present at the 22nd Annual Needham Growth Conference to be held at the Lotte New York Palace Hotel. Management is scheduled to present on Wednesday, January 15th at 10:00 a.m. Eastern Time.",
+    "body": [
+      "SANTA CLARA, Calif., Jan. 07, 2020 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced that Rajesh Vashist, SiTime’s chief executive officer, and Art Chadwick, chief financial officer, will present at the 22nd Annual Needham Growth Conference to be held at the Lotte New York Palace Hotel. Management is scheduled to present on Wednesday, January 15th at 10:00 a.m. Eastern Time.",
+      "A live audio webcast and archived replay of the company’s presentation will be available in the investor relations section of the company’s website at: investor.sitime.com .",
+      "SiTime Corporation, a market leader in MEMS timing, offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped to date, SiTime is changing the timing industry."
+    ]
+  },
+  {
     "id": "93b083e49721e32f596a",
     "brand": "Microchip",
     "title": "Microchip Unveils Family Details and Opens Early Access Program for RISC-V Enabled Low-Power PolarFire SoC FPGA Family | Microchip Technology",
@@ -10986,6 +13881,38 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "d646e215ba7b122283c4",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces IPO Completion",
+    "date": "2019-11-25",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/SiTime-Corporation-Announces-IPO-Completion-11-25-2019/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 25, 2019 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced the completion of its previously announced initial public offering (“IPO”) of 4,945,000 shares of its common stock at a price to the public of $13.00 per share, including the full exercise of the underwriters’ over-allotment option to purchase an additional 645,000 shares. The shares began trading on The Nasdaq Global Ma",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 25, 2019 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, today announced the completion of its previously announced initial public offering (“IPO”) of 4,945,000 shares of its common stock at a price to the public of $13.00 per share, including the full exercise of the underwriters’ over-allotment option to purchase an additional 645,000 shares. The shares began trading on The Nasdaq Global Market on November 21, 2019 under the ticker symbol “SITM.”",
+      "After deducting underwriting discounts and commissions and estimated offering expenses payable by SiTime, the net proceeds to SiTime were approximately $57.1 million.",
+      "Barclays and Stifel acted as joint lead book-running managers for the offering. Needham & Company, Raymond James, and Roth Capital Partners acted as co-managers for the offering.",
+      "A registration statement relating to these securities has been filed with, and declared effective by, the U.S. Securities and Exchange Commission. This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation, a market leader in MEMS timing, offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped to date, SiTime is changing the timing industry."
+    ]
+  },
+  {
+    "id": "30dda8f2c5640ac3df71",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Pricing of Initial Public Offering",
+    "date": "2019-11-20",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/SiTime-Corporation-Announces-Pricing-of-Initial-Public-Offering-11-20-2019/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 20, 2019 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today the pricing of its initial public offering (“IPO”) of 4,300,000 shares of its common stock at a price to the public of $13.00 per share. The shares are expected to begin trading on The Nasdaq Global Market under the ticker symbol “SITM” on November 21, 2019. The gross proceeds of the offering, before deducting underwriti",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 20, 2019 (GLOBE NEWSWIRE) -- SiTime Corporation (Nasdaq: SITM), a market leader in MEMS timing, announced today the pricing of its initial public offering (“IPO”) of 4,300,000 shares of its common stock at a price to the public of $13.00 per share. The shares are expected to begin trading on The Nasdaq Global Market under the ticker symbol “SITM” on November 21, 2019. The gross proceeds of the offering, before deducting underwriting discounts and commissions and other offering expenses, are expected to be $55.9 million, excluding any exercise of the underwriters’ over-allotment option. The offering is expected to close on November 25, 2019, subject to customary closing conditions.",
+      "SiTime has granted the underwriters a 30-day option to purchase up to 645,000 additional shares of common stock at the initial price to the public, less underwriting discounts and commissions.",
+      "Barclays and Stifel are joint lead book-running managers for the offering. Needham & Company, Raymond James, and Roth Capital Partners are co-managers for the offering.",
+      "A registration statement relating to these securities has been filed with, and declared effective on November 20, 2019 by, the U.S. Securities and Exchange Commission. This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "SiTime Corporation, a market leader in MEMS timing and a wholly-owned subsidiary of MegaChips Corporation, offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped to date, SiTime is changing the timing industry."
+    ]
+  },
+  {
     "id": "f582b9ae918831d9fe38",
     "brand": "Microchip",
     "title": "Microchip Smart Storage Adapters Now Interoperate Seamlessly with MegaRAC® | Microchip Technology",
@@ -10998,6 +13925,39 @@ export const manufacturerNews = [
       "“Our Adaptec Smart Storage adapters are now easily combined with AMI’s widely adopted MegaRAC SP-X remote storage management firmware solutions that enable server component monitoring, auto-discovery of system issues and other diagnostics from anywhere in the world,” said Pete Hazen, vice president of Microchip’s Data Center Solutions business unit. “Support for our adapters in the MegaRAC development framework speeds time to market for solutions that provide baseline remote management functionality and allows for easy customization to support additional features.”",
       "Interoperability between Adaptec Smart Storage adapters and MegaRAC SP-X manageability firmware powering embedded base management controllers (BMCs) reduces data center operational costs by enabling remote management capabilities including platform status monitoring and problem notifications, diagnosis and recovery. Out-of-band management enables the adapters to be reached directly over a network connection if the server is powered off or unresponsive and improves security by eliminating the need for proprietary software or host tools on either the server or storage system. AMI has leveraged a combination of the widely adopted management component transport protocol (MCTP) protocol and Microchip’s StorageCore application programming interface (API) to add basic support for the Adaptec Smart Storage adapters in its MegaRAC development framework’s Storage Adapter management tool.",
       "“Combining Microchip’s Adaptec Smart Storage adapters with MegaRAC SP-X BMC management firmware greatly simplifies the development of remote secure storage management solutions,” said Stephen Bignault, director of business development with AMI. “We are proud to have worked closely with Microchip to add support for its adapters in our MegaRAC development framework and will deliver the required code packages, tools and development expertise to our mutual valued customers, enabling them to speed TTM and enhance their platform management capabilities.”"
+    ]
+  },
+  {
+    "id": "5a20b851daa135b53d83",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Announces Launch of IPO Roadshow",
+    "date": "2019-11-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/SiTime-Corporation-Announces-Launch-of-IPO-Roadshow-11-07-2019/default.aspx",
+    "summary": "SANTA CLARA, Calif., Nov. 7, 2019 – SiTime Corporation, a market leader in MEMS timing, today announced it has launched a roadshow for the initial public offering (“IPO”) of 4,300,000 shares of its common stock. The underwriters will also have a 30-day option to purchase up to 645,000 additional shares of common stock at the IPO price, less underwriting discounts and commissions. The IPO price is currently expected to be between $13.00 and $15.00 per share",
+    "body": [
+      "SANTA CLARA, Calif., Nov. 7, 2019 – SiTime Corporation, a market leader in MEMS timing, today announced it has launched a roadshow for the initial public offering (“IPO”) of 4,300,000 shares of its common stock. The underwriters will also have a 30-day option to purchase up to 645,000 additional shares of common stock at the IPO price, less underwriting discounts and commissions. The IPO price is currently expected to be between $13.00 and $15.00 per share. SiTime expects to list its common stock on The Nasdaq Global Market under the ticker symbol “SITM.”",
+      "The net proceeds from the IPO are expected to be used for general corporate purposes.",
+      "Barclays and Stifel are joint lead book-running managers for the offering. Needham & Company, Raymond James, and Roth Capital Partners are co-managers for the offering.",
+      "A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. This press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+      "About SiTime SiTime Corporation, a market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation, offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped to date, SiTime is changing the timing industry.",
+      "Forward-Looking Statements This press release contains forward-looking statements that are based on management's current expectations, but actual results may differ materially due to various factors. These statements relate to the proposed offering , the anticipated use of the net proceeds therefrom and the anticipated terms of the proposed offering. There are significant risks and uncertainties relating to the offering. There can be no guarantees that the IPO will be consummated on the timeline or the terms anticipated or at all or that SiTime will achieve the anticipated benefits of the IPO. SiTime’s ability to consummate and achieve the anticipated benefits of the IPO may be materially affected by such factors as changes to the business, results of operation or financial condition of SiTime, changes in the MEMS-based silicon timing industry, adverse market or macroeconomic conditions and other factors outside SiTime’s control that could affect the advisability, pricing and timing of the potential IPO. SiTime undertakes no duty to update forward-looking statements, except as may be required by law."
+    ]
+  },
+  {
+    "id": "56939c5bbbb3c420e109",
+    "brand": "SiTime",
+    "title": "SiTime Corporation Files Registration Statement for Proposed Initial Public Offering",
+    "date": "2019-10-23",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/SiTime-Corporation-Files-Registration-Statement-for-Proposed-Initial-Public-Offering-10-23-2019/default.aspx",
+    "summary": "SANTA CLARA, Calif., October 23, 2019 – SiTime Corporation, a market leader in MEMS timing, today announced that it has publicly filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to a proposed initial public offering of its common stock.",
+    "body": [
+      "SANTA CLARA, Calif., October 23, 2019 – SiTime Corporation, a market leader in MEMS timing, today announced that it has publicly filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to a proposed initial public offering of its common stock.",
+      "The number of shares to be offered and the price range for the offering have not been determined. SiTime has applied to list its common stock on The Nasdaq Global Select Market under the ticker symbol “SITM.”",
+      "Barclays and Stifel are acting as book-running managers for the proposed offering. Needham & Company, Raymond James, and Roth Capital Partners are acting as co-managers for the proposed offering.",
+      "A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. This press release shall not constitute an offer to sell or the solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction. Any offers, solicitations or offers to buy, or any sales of securities will be made in accordance with the registration requirements of the Securities Act of 1933, as amended.",
+      "About SiTime SiTime Corporation, a market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. With over 1.5 billion devices shipped, SiTime is changing the timing industry."
     ]
   },
   {
@@ -11164,6 +14124,44 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "508b9182177eaa116de6",
+    "brand": "SiTime",
+    "title": "PARTNER NEWS: ES Components appointed as Distributor and Logistics Provider for SiTime’s Endura MEMS Oscillators",
+    "date": "2019-08-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/PARTNER-NEWS-ES-Components-appointed-as-Distributor-and-Logistics-Provider-for-SiTimes-Endura-MEMS-Oscillators/default.aspx",
+    "summary": "Sterling, Massachusetts – August 7, 2019 – ES Components (Eastern States Components, LLC), a niche distributor and manufacturer of microelectronic components for Military/Aerospace and High Reliability markets, today announced an agreement with SiTime Corporation , a market leader in MEMS Oscillators, headquartered in Santa Clara, CA.",
+    "body": [
+      "Sterling, Massachusetts – August 7, 2019 – ES Components (Eastern States Components, LLC), a niche distributor and manufacturer of microelectronic components for Military/Aerospace and High Reliability markets, today announced an agreement with SiTime Corporation , a market leader in MEMS Oscillators, headquartered in Santa Clara, CA.",
+      "ES Components distributes all SiTime products and is designated as logistics provider for Military and High Reliability applications. Following the recent SiTime Endura press release , for ruggedized MEMS products with unprecedented g-sensitivity, frequency stability and reliability, ES Components offers SiTime’s standard and Endura products with options for up-screening, based on Military drawings and methods .",
+      "“SiTime already has 90% market share in MEMS oscillators and provides significant advantages in performance and size over quartz crystal oscillators. The Endura products are specified to deliver even better performance, where low g-sensitivity and stability are critical. In addition to Commercial Off The Shelf (COTS) distribution of all SiTime’s products, ES Components can provide further reliability by sample or 100% screening of these devices based on MIL-PRF-55310 methods, including: environmental, burn-in and full temperature electrical tests,” said Mehrdad Namin, vice president and general manager of ES Components. “Based on decades of experience, we understand the requirements of the Military market including Source Controlled Drawings (SCDs), Military specifications, International Traffic in Arms Regulations (ITAR) and quality requirements. ES Components is very pleased to provide this enabling technology to our customers.”",
+      "“Together, SiTime and ES Components will deliver our MEMS timing solutions to customers in the aerospace and defense markets, especially those that require up-screening and other value-added services,” said Lionel Bonnot, executive vice president of worldwide sales and business development at SiTime. “Our Endura precision TCXOs deliver 4 parts per trillion per g (ppt/g) of acceleration sensitivity, which is 50 times better than legacy quartz-based solutions. With such performance, we believe that Endura will transform the oscillator landscape in aerospace and defense and we are excited these products are now available through ES Components.”",
+      "For more information about SiTime’s products from ES Components including 50,000+ part numbers in stock, Application notes and videos, please visit: https://www.escomponents.com/sitimehome",
+      "About SiTime SiTime Corporation, a market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. By using standard semiconductor processes and high-volume packaging, SiTime offers short lead times and can meet unforecasted demand. With over 1.3 billion devices shipped, SiTime is changing the timing industry. www.sitime.com .",
+      "About ES Components With over 35 years of experience and an impeccable quality reputation, ES Components is a franchised distributor and MIL-PRF-38535 certified manufacturer of microelectronic components, focused on providing solutions to Military/Aerospace and High Reliability customers.",
+      "For more information, please visit: www.escomponents.com ."
+    ]
+  },
+  {
+    "id": "2c7d8ae61e51678744c8",
+    "brand": "SiTime",
+    "title": "PARTNER NEWS: ES Components appointed as Distributor and Logistics Provider for SiTime’s Endura MEMS Oscillators",
+    "date": "2019-08-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/PARTNER-NEWS-ES-Components-appointed-as-Distributor-and-Logistics-Provider-for-SiTimes-Endura-MEMS-Oscillators-08-07-2019/default.aspx",
+    "summary": "Sterling, Massachusetts – August 7, 2019 – ES Components (Eastern States Components, LLC), a niche distributor and manufacturer of microelectronic components for Military/Aerospace and High Reliability markets, today announced an agreement with SiTime Corporation , a market leader in MEMS Oscillators, headquartered in Santa Clara, CA.",
+    "body": [
+      "Sterling, Massachusetts – August 7, 2019 – ES Components (Eastern States Components, LLC), a niche distributor and manufacturer of microelectronic components for Military/Aerospace and High Reliability markets, today announced an agreement with SiTime Corporation , a market leader in MEMS Oscillators, headquartered in Santa Clara, CA.",
+      "ES Components distributes all SiTime products and is designated as logistics provider for Military and High Reliability applications. Following the recent SiTime Endura press release , for ruggedized MEMS products with unprecedented g-sensitivity, frequency stability and reliability, ES Components offers SiTime’s standard and Endura products with options for up-screening, based on Military drawings and methods .",
+      "“SiTime already has 90% market share in MEMS oscillators and provides significant advantages in performance and size over quartz crystal oscillators. The Endura products are specified to deliver even better performance, where low g-sensitivity and stability are critical. In addition to Commercial Off The Shelf (COTS) distribution of all SiTime’s products, ES Components can provide further reliability by sample or 100% screening of these devices based on MIL-PRF-55310 methods, including: environmental, burn-in and full temperature electrical tests,” said Mehrdad Namin, vice president and general manager of ES Components. “Based on decades of experience, we understand the requirements of the Military market including Source Controlled Drawings (SCDs), Military specifications, International Traffic in Arms Regulations (ITAR) and quality requirements. ES Components is very pleased to provide this enabling technology to our customers.”",
+      "“Together, SiTime and ES Components will deliver our MEMS timing solutions to customers in the aerospace and defense markets, especially those that require up-screening and other value-added services,” said Lionel Bonnot, executive vice president of worldwide sales and business development at SiTime. “Our Endura precision TCXOs deliver 4 parts per trillion per g (ppt/g) of acceleration sensitivity, which is 50 times better than legacy quartz-based solutions. With such performance, we believe that Endura will transform the oscillator landscape in aerospace and defense and we are excited these products are now available through ES Components.”",
+      "For more information about SiTime’s products from ES Components including 50,000+ part numbers in stock, Application notes and videos, please visit: https://www.escomponents.com/sitimehome",
+      "About SiTime SiTime Corporation, a market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. By using standard semiconductor processes and high-volume packaging, SiTime offers short lead times and can meet unforecasted demand. With over 1.3 billion devices shipped, SiTime is changing the timing industry. www.sitime.com .",
+      "About ES Components With over 35 years of experience and an impeccable quality reputation, ES Components is a franchised distributor and MIL-PRF-38535 certified manufacturer of microelectronic components, focused on providing solutions to Military/Aerospace and High Reliability customers.",
+      "For more information, please visit: www.escomponents.com ."
+    ]
+  },
+  {
     "id": "8d7b2d40a2cacc62eeb6",
     "brand": "Microchip",
     "title": "Enhancing System Architecture Implementation for AI Applications, Microchip Delivers its Analog Embedded SuperFlash® Technology",
@@ -11228,6 +14226,31 @@ export const manufacturerNews = [
       "To support customers building systems that are compliant with the OMI standard, the SMC 1000 comes with design-in collateral and ChipLink diagnostic tools that provide extensive debug, diagnostics, configuration and analysts tools with an intuitive GUI.",
       "The SMC 1000 8x25G is sampling now. For additional information, visit: https://www.microchip.com/en-us/products/memory/smart-memory-controllers .",
       "To order samples, contact a Microchip sales representative."
+    ]
+  },
+  {
+    "id": "a4be94428b905ca2f444",
+    "brand": "SiTime",
+    "title": "SiTime’s Endura Timing Solutions for Aerospace and Defense – A Standout in Ruggedized Performance",
+    "date": "2019-07-23",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/SiTimes-Endura-Timing-Solutions-for-Aerospace-and-Defense--A-Standout-in-Ruggedized-Performance-07-07-2019/default.aspx",
+    "summary": "SANTA CLARA, July 23, 2019 – SiTime Corporation , a market leader in MEMS timing, today unveiled its Endura™ MEMS timing solutions for aerospace and defense applications such as field and satellite communications, precision GNSS, avionics, and space. The Endura products are engineered to offer unmatched performance in harsh conditions – such as severe shock, vibration, and extreme temperature – that are routinely experienced in these applications. The devi",
+    "body": [
+      "SANTA CLARA, July 23, 2019 – SiTime Corporation , a market leader in MEMS timing, today unveiled its Endura™ MEMS timing solutions for aerospace and defense applications such as field and satellite communications, precision GNSS, avionics, and space. The Endura products are engineered to offer unmatched performance in harsh conditions – such as severe shock, vibration, and extreme temperature – that are routinely experienced in these applications. The devices also offer maximum choice to customers with 5 million possible part numbers that can be created from 17 programmable products.",
+      "“When exposed to high levels of shock, vibration and extreme temperatures, legacy timing components have been prone to failure, degrading system performance and reliability,” said Piyush Sevalia, executive vice president of marketing. “To solve these problems, SiTime created an oscillator system of silicon MEMS, analog circuits, compensation algorithms and advanced packaging, which is designed to outperform any other available timing solution in harsh environments. For example, Endura precision TCXOs deliver 4 parts per trillion per g (ppt/ g ) of acceleration sensitivity, which is 50 times better than legacy quartz-based solutions. With such performance, we believe that Endura will transform the oscillator landscape in aerospace and defense.”",
+      "About the Endura products SiTime’s broad portfolio of commercial off-the-shelf (COTS) Endura products spans six oscillator types and 17 products. All devices offer programmable options such as frequency, operating voltage, and stability. In addition, some devices offer specialized programmable features such as spread spectrum, pull-range, and differential output type. Endura products are available with up to two grades of acceleration sensitivity, as low as 4 ppt/ g (typical). This breadth of products provides customers with a large selection and the ability to configure each device for their application requirements.",
+      "Endura products are also designed for continuity of supply for long-life programs. For more information and datasheets, click on the part links below.",
+      "Endura Super-TCXOs (temperature compensated oscillators) for use in high-speed communications and GNSS applications",
+      "Endura single-ended oscillators for use in ruggedized applications",
+      "Endura spread spectrum oscillators to reduce EMI (electro-magnetic interference)",
+      "Endura differential oscillators for high-speed serial communications",
+      "Endura VCXOs (voltage controlled oscillators) for clock synchronization",
+      "Endura DCXOs (digitally controlled oscillators) for noiseless clock synchronization",
+      "Availability Samples of Endura products are available now. Production quantities will be available in Q4 2019. Pricing is provided upon request.",
+      "In addition to commercial off-the-shelf (COTS) products, value-added services are also available. These services include",
+      "Additional up-screening flows for levels S and B in MIL-PRF-55310E Table III are available from SiTime partners that are on the Qualified Suppliers List of Distributors (QSLD) of the Defense Logistics Agency (DLA). These ITAR-registered suppliers can 100 percent up-screen SiTime Endura devices or sample test them in accordance with MIL-PRF-55310 requirements and MIL-STD-883 methods.",
+      "About SiTime SiTime Corporation, a market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. By using standard semiconductor processes and high-volume packaging, SiTime offers short lead times and can meet unforecasted demand. With over 1.3 billion devices shipped, SiTime is changing the timing industry. www.sitime.com ."
     ]
   },
   {
@@ -11567,6 +14590,26 @@ export const manufacturerNews = [
       "High-res image available through Flickr or editorial contact (feel free to publish):",
       "Application image: www.flickr.com/photos/microchiptechnology/46825823045/sizes/l",
       "Microchip Technology Inc. is a leading semiconductor supplier of smart, connected and secure embedded control solutions . Its easy-to-use development tools and comprehensive product portfolio enable customers to create optimal designs which reduce risk while lowering total system cost and time to market. The company's solutions serve more than 125,000 customers across the industrial, automotive, consumer, aerospace and defense, communications and computing markets. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com ."
+    ]
+  },
+  {
+    "id": "ad17160f7e6533b67969",
+    "brand": "SiTime",
+    "title": "SiTime Delivers Timing Products for 5G Radio Synchronization in Global Wireless Network",
+    "date": "2019-05-14",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/SiTime-Delivers-Timing-Products-for-5G-Radio-Synchronization-in-Global-Wireless-Network-05-14-2019/default.aspx",
+    "summary": "SANTA CLARA, May 14, 2019 – SiTime Corporation , a market leader in MEMS-based silicon timing system solutions, announced volume production of its award-winning Elite Platform of temperature-compensated oscillators (TCXOs) that provide high stability and dynamic performance at 105°C for IEEE 1588-based synchronization in 5G/4G+ radios and enable wireless service providers to begin their network overhaul.",
+    "body": [
+      "SANTA CLARA, May 14, 2019 – SiTime Corporation , a market leader in MEMS-based silicon timing system solutions, announced volume production of its award-winning Elite Platform of temperature-compensated oscillators (TCXOs) that provide high stability and dynamic performance at 105°C for IEEE 1588-based synchronization in 5G/4G+ radios and enable wireless service providers to begin their network overhaul.",
+      "\"5G is expected to revolutionize the data economy but first it is re-writing the rules for wireless network deployment,” said Piyush Sevalia, executive vice president of marketing at SiTime. “5G radios will be deployed in outdoor environments – on lamp posts, buildings, traffic lights – with exposure to heat and rapid temperature changes that can cause loss of radio synchronization, which can disrupt services like advanced driver assistance systems and telemedicine. Unlike other timing vendors, SiTime takes a systems approach to solve these problems. We optimize our SiT5356/7 Super-TCXO system of MEMS, analog, advanced packaging and temperature compensation to deliver industry-leading performance of ±100 ppb stability and ±1 ppb/°C frequency slope (ΔF/ΔT) over -40°C to 105°C. We believe that radios with SiTime’s Super-TCXOs will minimize disruptions to 5G/4G+ services and ensure a better user experience.”",
+      "Meeting 5G’s Tougher Timing Requirements Radio synchronization is a crucial technology that enables 5G and 4G+ to maintain service quality and reliability. The use of eCPRI and distributed architectures in 5G and 4G+ networks, along with outdoor deployment, increases timing complexity for synchronization.",
+      "Video: Watch the dynamic performance of a ±100-ppb Elite Super-TCXO versus a ±50-ppb quartz TCXO under airflow, temperature ramp, tap test, and VDD fluctuation",
+      "About Elite Super-TCXOs Leveraging SiTime’s unique DualMEMS™ temperature sensing and TurboCompensation™ technologies, the SiT5356 / 7 MEMS Super-TCXOs deliver dynamic performance for timing stability in the presence of environmental stressors due to air flow, temperature changes, vibration, shock, and electromagnetic interference. The SiT5356/7 can be factory-programmed to many combinations of frequency, stability, voltage, and pull range. This programmability enables designers to optimize the clock configuration while significantly reducing the lead-time and customization costs associated with quartz TCXOs where each frequency is custom built. The device also integrates multiple on-chip regulators to filter power supply noise, eliminating the need for a dedicated external LDO.",
+      "Availability Samples and production volume of Elite Platform Super-TCXOs are available now. Pricing is available upon request.",
+      "For more information and datasheets, visit: Elite Platform SiT5356: https://www.sitime.com/datasheet/SiT5356 Elite Platform SiT5357: https://www.sitime.com/datasheet/SiT5357",
+      "Elite Platform 105°C Super-TCXO for 5G image: https://www.sitime.com/sites/default/files/news/105C-Elite-5G-PR-image-W1200.jpg",
+      "About SiTime SiTime Corporation, a market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing system solutions. SiTime’s configurable solutions offer a rich feature set that enables customers to differentiate their products with high performance, small size, low power, and high reliability. By using standard semiconductor processes and high-volume packaging, SiTime offers short lead times and can meet unforecasted demand. With over 1 billion devices shipped, SiTime is changing the timing industry. www.sitime.com ."
     ]
   },
   {
@@ -11970,6 +15013,25 @@ export const manufacturerNews = [
       "Microchip Technology Inc. (NASDAQ: MCHP) is a leading provider of microcontroller, mixed-signal, analog and Flash-IP solutions, providing low-risk product development, lower total system cost and faster time to market for thousands of diverse customer applications worldwide. Headquartered in Chandler, Arizona, Microchip offers outstanding technical support along with dependable delivery and quality. For more information, visit the Microchip website at www.microchip.com .",
       "Acacia Communications develops, manufactures and sells high-speed coherent optical interconnect products that are designed to transform communications networks through improvements in performance, capacity and cost. By leveraging silicon technology to build optical interconnects, a process Acacia Communications refers to as the \"siliconization of optical interconnect,\" Acacia Communications is able to offer products at higher sp",
       "and density with lower power consumption, that meet the needs of cloud and service providers and can be"
+    ]
+  },
+  {
+    "id": "1fbcc82ac4d680cb33fe",
+    "brand": "SiTime",
+    "title": "SiTime’s +105°C Elite Super-TCXOs Named Product of the Year by Electronic Products Magazine",
+    "date": "2019-01-23",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2019/SiTimes-105C-Elite-Super-TCXOs-Named-Product-of-the-Year-by-Electronic-Products-Magazine-01-23-2019/default.aspx",
+    "summary": "MEMS Timing Devices Recognized for Enabling 5G Anywhere with Best Dynamic Performance and 30x Better Reliability",
+    "body": [
+      "MEMS Timing Devices Recognized for Enabling 5G Anywhere with Best Dynamic Performance and 30x Better Reliability",
+      "SANTA CLARA, Calif., January 23, 2019 – SiTime Corporation , a leading provider of MEMS timing, today announced that its +105°C Elite Platform™ Super-TCXOs ™ have been named the Product of the Year by Electronic Products magazine in the Analog/Mixed-Signal ICs category.",
+      "“The SiTime Elite Platform Super-TCXOs are outstanding timing products with high-performance features, including high dynamic stability, ultra-low jitter, wide frequency range, and programmability,” said Gina Roos, editor-in-chief, Electronic Products. “These are high-frequency and tight-stability TCXOs that deliver ±100-ppb frequency stability over an extended temperature range up to 105°C, enabling them to be used in a wide range of high-reliability end markets from networking and RF/wireless to avionics and defense and including 5G applications.”",
+      "From thousands of products launched in 2018, the editors of Electronic Products have chosen those they feel are among the most outstanding. As always, the selection is based on a significant advance in technology or its application, innovation in design, or gain in price/performance.",
+      "“5G’s goal of delivering multi-gigabit bandwidth with very low latency requires a 10x improvement in timing and synchronization performance. As 5G equipment is deployed closer to the consumer, in uncontrolled environments, the timing system needs to sustain its performance in the presence of environmental disturbers such as vibration, shock, high temperature and fast thermal ramps,” said Piyush Sevalia executive vice president of marketing at SiTime. “SiTime’s Elite Platform Super-TCXOs exceed 5G’s timing requirements and enable 5G to be deployed anywhere. We’re honored that Electronics Products has recognized the unique capabilities of the Elite Super-TCXOs with their prestigious Product of the Year award.”",
+      "About Elite Platform Super-TCXOs The only high-frequency (1 to 220 MHz) TCXOs in the industry with ±100 ppb frequency stability up to 105°C, successfully deployed across many 4G+ and 5G systems, Elite Platform Super-TCXOs continue to redefine TCXO performance.",
+      "SiTime’s Elite Platform Super-TCXOs are designed with a novel DualMEMS™ architecture. This architecture combines the world’s most accurate temperature sensor, along with a proprietary temperature compensation scheme (TurboCompensation™) and a low-noise frequency synthesizer, to deliver exceptional dynamic stability, ultra-low jitter, wide frequency range, and programmability.",
+      "About SiTime SiTime Corporation, the leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power, and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply chain, reducing the cost of ownership and time to market. By using standard semiconductor processes and high-volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 1 billion devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
     ]
   },
   {
@@ -12441,6 +15503,28 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "eef129c51473971aab82",
+    "brand": "SiTime",
+    "title": "SiTime and Bosch Accelerate Innovation in MEMS Timing for 5G and IoT",
+    "date": "2018-09-04",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2018/SiTime-and-Bosch-Accelerate-Innovation-in-MEMS-Timing-for-5G-and-IoT-09-04-2018/default.aspx",
+    "summary": "SANTA CLARA, Calif., September 4, 2018 – SiTime Corporation , a leading provider of MEMS timing, and Bosch, a global supplier of technology and services, announced a strategic technology partnership to accelerate innovation in micro-electro-mechanical systems (MEMS) timing. SiTime will work with Bosch to develop processes for next-generation MEMS resonator products. These MEMS resonators are the heartbeat of 5G, IoT and automotive electronics, and will ena",
+    "body": [
+      "SANTA CLARA, Calif., September 4, 2018 – SiTime Corporation , a leading provider of MEMS timing, and Bosch, a global supplier of technology and services, announced a strategic technology partnership to accelerate innovation in micro-electro-mechanical systems (MEMS) timing. SiTime will work with Bosch to develop processes for next-generation MEMS resonator products. These MEMS resonators are the heartbeat of 5G, IoT and automotive electronics, and will enable the higher speeds of 5G, long battery life of IoT devices and increased reliability of driver assistance systems in automotive. Bosch will utilize its expertise in MEMS manufacturing to produce these resonators for SiTime and ensure availability of high-volume capacity.",
+      "Mobile phones, high-speed trains and stock markets have one thing in common – they must stay on time. And they do thanks to accurate MEMS timing devices found in millions of telecom, enterprise, and consumer electronic products.",
+      "“Since 2009 SiTime has counted on Bosch to manufacture more than a billion MEMS resonators,” said Rajesh Vashist, CEO of SiTime. “Over the next decade, the 5G, IoT, and automotive markets will drive the growth of the timing industry by creating a 200 billion unit opportunity. Automation, communications, and computing applications in these markets will require more features, higher accuracy and reliability from timing components.”",
+      "SiTime has revolutionized the $6 billion timing industry with innovative MEMS timing solutions that offer unique benefits. SiTime has shipped over a billion units into all electronics markets, has over 90 percent share of the MEMS timing market, and has partnered with industry leaders, such as Intel , to drive timing innovation in 5G.",
+      "“Stable, reliable MEMS timing devices are needed for successful operation of new, high-bandwidth 5G, IoT and driver assistance systems,” said Jens Fabrowsky, executive vice president, Automotive Electronics at Robert Bosch GmbH. “Without ultra-precise timing, the benefits and opportunities for next generation systems will not be achieved. With Bosch’s MEMS leadership and manufacturing excellence, and SiTime’s groundbreaking MEMS timing technology, this partnership will make possible unique new features and mission-critical services in 5G, IoT, and automotive applications.”",
+      "Bosch has been both a pioneer and a global market leader in the MEMS sensor segment since 1995 and has sold more than 9.5 billion MEMS sensors. The company developed the manufacturing process behind MEMS technology nearly 25 years ago. More than every second smartphone worldwide uses a Bosch MEMS sensor.",
+      "“Bosch’s strong MEMS process capabilities are a foundation on which we can develop our next generation of higher performance MEMS resonators,” said Vashist. “Our partnership with Bosch will help extend our leadership into the coming decades.”",
+      "About SiTime SiTime Corporation, the leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power, and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply chain, reducing the cost of ownership and time to market. By using standard semiconductor processes and high-volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 1 billion devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com .",
+      "About Bosch Having established a regional presence in 1906 in North America, the Bosch Group employs nearly 34,500 associates in more than 100 locations, as of December 31, 2017. In 2017 Bosch generated consolidated sales of $13.7 billion in the U.S., Canada and Mexico. For more information, visit twitter.com/boschusa , twitter.com/boschmexico and www.bosch.ca .",
+      "The Bosch Group is a leading global supplier of technology and services. It employs roughly 402,000 associates worldwide (as of December 31, 2017). The company generated sales of 78.1 billion euros ($88.2 billion) in 2017. Its operations are divided into four business sectors: Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology. As a leading IoT company, Bosch offers innovative solutions for smart homes, smart cities, connected mobility, and connected manufacturing. It uses its expertise in sensor technology, software, and services, as well as its own IoT cloud, to offer its customers connected, cross-domain solutions from a single source. The Bosch Group’s strategic objective is to deliver innovations for a connected life. Bosch improves quality of life worldwide with products and services that are innovative and spark enthusiasm. In short, Bosch creates technology that is “Invented for life.” The Bosch Group comprises Robert Bosch GmbH and its roughly 440 subsidiary and regional companies in 60 countries. Including sales and service partners, Bosch’s global manufacturing, engineering, and sales network covers nearly every country in the world. The basis for the company’s future growth is its innovative strength. At 125 locations across the globe, Bosch employs some 64,500 associates in research and development.",
+      "Additional information is available online at www.bosch.com, www.iot.bosch.com, www.bosch-press.com, www.twitter.com/BoschPresse ."
+    ]
+  },
+  {
     "id": "4a5061190e0c5fa7e08c",
     "brand": "Microchip",
     "title": "Microsemi RTG4 FPGAs Become Industry's First High-Speed Signal Processing Radiation-Tolerant FPGAs to Achieve QML Class V Qualification | Microchip Technology",
@@ -12513,6 +15597,23 @@ export const manufacturerNews = [
       "Frequency range of CMOS: 10MHz to 250MHz. Frequency range of LVPECL and LVDS: 10MHz to 1.5GHz",
       "In recent years, 5G has been commercially operating in countries around the world. 5G end-to-end high-speed communication equipments such as satellite receivers, wireless broadband networks, high-speed routers are purchased and laid out in large quantity. Tens of thousands of devices are connected in series following the rise of Internet of Things (IoT). To meet the needs of ultra-high-speed communication equipment, high data transmission, as well as the rapid product development request from equipment manufacturers for 5G and IoT, Taitien introduced FASTXO series.",
       "OA-M Type is dedicated to satisfy different high frequency requirements of 5G communication equipments such as 155.52MHz, 312.5MHz, 491.52MHz, 622.08MHz, 1244.16MHz and other frequencies required for all kinds of IoT devices."
+    ]
+  },
+  {
+    "id": "36a4e9f948fce2b074d2",
+    "brand": "SiTime",
+    "title": "PARTNER NEWS: RFMW Ltd. Announces Distribution Agreement with SiTime",
+    "date": "2018-08-06",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2018/PARTNER-NEWS-RFMW-Ltd--Announces-Distribution-Agreement-with-SiTime-08-06-2018/default.aspx",
+    "summary": "August 6, 2018 – San Jose, California: RFMW Ltd. announces a distribution agreement with SiTime, the market leader in MEMS timing. Under the agreement, RFMW is franchised for worldwide marketing and sales of SiTime’s portfolio of MEMS based timing solutions. RFMW Ltd. is a specialized distributor providing customers and suppliers with focused distribution of RF and microwave components as well as specialized component-engineering support.",
+    "body": [
+      "August 6, 2018 – San Jose, California: RFMW Ltd. announces a distribution agreement with SiTime, the market leader in MEMS timing. Under the agreement, RFMW is franchised for worldwide marketing and sales of SiTime’s portfolio of MEMS based timing solutions. RFMW Ltd. is a specialized distributor providing customers and suppliers with focused distribution of RF and microwave components as well as specialized component-engineering support.",
+      "“SiTime is transforming the timing industry with high-precision timing products delivering the best stability and highest reliability in RF/wireless communications systems, while operating in the most challenging environments,” said Mark Lunsford, EVP of Sales at SiTime. “With RF engineering expertise and focus on value-added services, RFMW will allow a broader set of customers to experience SiTime’s expanding portfolio of RF products that deliver unmatched performance under harsh conditions such as shock, vibration, and fast temperature ramp.\"",
+      "According to Steve Takaki, Executive Vice President of RFMW Ltd. “The addition of SiTime’s portfolio offers our customers unique oscillators and resonators designed to solve challenging timing issues. SiTime MEMS technology provides robust, high reliability devices that fit into our overall timing products strategy and allows RFMW to grow business in both existing and new markets.”",
+      "SiTime Corporation, the market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power, and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply chain, reducing the cost of ownership and time to market. By using standard semiconductor processes and high-volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 1 billion devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com.",
+      "RFMW Ltd. is a specialty electronics distribution company focused exclusively on serving customers that require RF and microwave components and semiconductors, as well as component engineering support. The company continues to expand its list of products from selective suppliers with RF/microwave expertise. RFMW deploys a highly experienced, technically skilled team to assist customers with component selection and fulfillment.",
+      "For more information concerning this press release contact:"
     ]
   },
   {
@@ -12932,6 +16033,24 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "175397ec923dd4bcc752",
+    "brand": "SiTime",
+    "title": "MEDIA ALERT: SiTime Demonstrates Innovative MEMS-Based Timing and Synchronization Solutions in 5G Pavilion at IMS2018",
+    "date": "2018-06-11",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2018/MEDIA-ALERT-SiTime-Demonstrates-Innovative-MEMS-Based-Timing-and-Synchronization-Solutions-in-5G-Pavilion-at-IMS2018-06-11-2018/default.aspx",
+    "summary": "PHILADELPHIA, June 11 , 2018 – IMS 2018 – SiTime Corporation , the market leader in MEMS timing, invites attendees of the International Microwave Symposium (IMS2018) to Booth 1433 in the 5G Pavilion, where they can view a demonstration of our innovative MEMS-based timing solutions for 5G.",
+    "body": [
+      "PHILADELPHIA, June 11 , 2018 – IMS 2018 – SiTime Corporation , the market leader in MEMS timing, invites attendees of the International Microwave Symposium (IMS2018) to Booth 1433 in the 5G Pavilion, where they can view a demonstration of our innovative MEMS-based timing solutions for 5G.",
+      "5G is expected to transform connectivity with significantly higher bandwidth and lower latency. These features, offered after network densification and infrastructure upgrades, are expected to enable a host of new services such as network slicing and virtualization, broadband everywhere, faster machine-to-machine connectivity as well as automated driver assistance systems (ADAS).",
+      "In a dense 5G network that transmits at higher speeds, radio-to-radio time accuracy must be within 65 nanoseconds – 20 times better than 4G. SiTime’s MEMS-based timing solutions enable this crucial requirement by ensuring synchronization in the toughest environment, such as in the presence of disturbers such as shock, vibration, rapid temperature changes, and extreme temperatures. SiTime’s solutions do this while offering 20 times better reliability and one-fifth the power.",
+      "SiTime will showcase our Elite family of Super-TCXOs, including:",
+      "SiTime will also be presenting at the time and location below. The presentation will detail SiTime’s over-temperature stability and the impact of the oscillator frequency-over-temperature slope (ΔF/ΔT) performance, which plays a critical role in time accuracy during clock recovery with 5G networks.",
+      "Title: Overcoming 5G Time Synchronization Challenges Date: Tuesday, June 12, 11:30-12:00 pm and Thursday, June 14, 10:00-10:30 am Location: 5G Pavilion Theater, Booth 1433",
+      "About SiTime SiTime Corporation, the market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power, and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply chain, reducing the cost of ownership and time to market. By using standard semiconductor processes and high-volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 1 billion devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
+    ]
+  },
+  {
     "id": "bd23fa1f21f9ed6b7644",
     "brand": "Microchip",
     "title": "Streamline Deployment of Smart Energy Equipment with Flexible | Microchip Technology",
@@ -13117,6 +16236,25 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "bb3f6bdd670ec2d30a22",
+    "brand": "SiTime",
+    "title": "SiTime Expands Global Presence with New Center of Excellence in Michigan",
+    "date": "2018-05-16",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2018/SiTime-Expands-Global-Presence-with-New-Center-of-Excellence-in-Michigan-05-16-2018/default.aspx",
+    "summary": "SANTA CLARA, Calif., May 17 , 2018 – SiTime Corporation , the market leader in MEMS timing , announced it has expanded its global footprint to support its rapid growth with the opening of a new Center of Excellence in Michigan.",
+    "body": [
+      "SANTA CLARA, Calif., May 17 , 2018 – SiTime Corporation , the market leader in MEMS timing , announced it has expanded its global footprint to support its rapid growth with the opening of a new Center of Excellence in Michigan.",
+      "“SiTime’s mission is to solve the most difficult timing challenges for our customers,” said Rajesh Vashist, CEO of SiTime. “To fulfill our mission, SiTime’s strategy is to deliver leading-edge solutions by employing the best talent in communities that offer the highest quality of life. Our Michigan Center is near many world-class universities. The rich talent pool in the region, especially in engineering, will help us accelerate our product development. Additionally, Michigan is at the forefront of connected and autonomous vehicle innovation, which is of strategic importance to SiTime. Our proximity and collaborative cooperation with the industry will extend our leadership in automotive timing solutions. We look forward to SiTime Michigan becoming a key contributor to our success.”",
+      "By combining unique MEMS and analog technology with a fabless semiconductor model and significant knowhow, SiTime has transformed the timing industry over the past decade. Today, SiTime sets the benchmark in performance, reliability, size, and flexibility, and is the preferred timing supplier for high-performance electronics. SiTime has cumulatively shipped 1 billion units since 2005 and has 90% share of the MEMS timing market. To support this rapid global growth and fuel innovation, SiTime has a significant presence worldwide, including China, Japan, the Netherlands, Russia, Taiwan, and Ukraine.",
+      "In Michigan, to assist with office space location, new talent acquisition, and business support services, SiTime collaborated with Ann Arbor SPARK, a non-profit economic development organization.",
+      "“The Ann Arbor region is a unique place where business intersects with advanced research, out-of-the-box thinkers, abundant financial resources, vibrant economic development and an immense talent pool,” said Paul Krutko, president/CEO, Ann Arbor SPARK. “We are thrilled to work with SiTime to help them get settled and to find the talent that will fuel their continued growth, while further energizing our technology sector.”",
+      "SiTime is hiring to fill numerous engineering positions. Interested in joining SiTime’s growing team? Visit our Career site to learn more.",
+      "SiTime’s new Center of Excellence is located at 2830 Baker Road Suite 200, Dexter, MI 48130",
+      "About SiTime SiTime Corporation, the market leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power, and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply chain, reducing the cost of ownership and time to market. By using standard semiconductor processes and high-volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 1 billion devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
+    ]
+  },
+  {
     "id": "cff388d6eefcb9f5ed3d",
     "brand": "SiTime",
     "title": "The Heartbeat of Ambient Intelligence",
@@ -13261,6 +16399,26 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "43f223241b8885ece28d",
+    "brand": "SiTime",
+    "title": "A Billion Devices from SiTime Empower Self-Driving Cars, Mobile Phones, and Everything in Between",
+    "date": "2018-02-07",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2018/A-Billion-Devices-from-SiTime-Empower-Self-Driving-Cars-Mobile-Phones-and-Everything-in-Between-02-07-2018/default.aspx",
+    "summary": "SANTA CLARA, Calif. – February 7, 2018 – SiTime Corporation , the market leader in MEMS timing , announced today that it has shipped cumulatively over 1 billion timing devices.",
+    "body": [
+      "SANTA CLARA, Calif. – February 7, 2018 – SiTime Corporation , the market leader in MEMS timing , announced today that it has shipped cumulatively over 1 billion timing devices.",
+      "“SiTime is redefining timing technology, and we’ve only just begun our journey,” said Rajesh Vashist, CEO of SiTime. “SiTime is uniquely focused on solving the most difficult timing problems for the electronics industry. That is why customers are using our timing products in self-driving cars, the Internet of Things, artificial intelligence systems, and 5G infrastructure. We believe that our timing components will be the device of choice for the next 50 years.”",
+      "A timing device plays a critical role in most electronic systems. When timing fails, mobile phones miss calls, GPS navigation systems send drivers down the wrong streets, and financial transactions are not completed. SiTime products help prevent events like these from happening. Devices such as mobile phones, fitness trackers, and tablets rely on the small size and low power consumption of SiTime products. Mission-critical electronics such as space rockets, self-driving vehicles, and earthquake detection systems rely on the reliability and precision of the company’s solutions.",
+      "The market for all timing devices is $6 billion, and SiTime supplies 90% of the MEMS timing components sold.",
+      "“The performance and reliability of MEMS timing have improved dramatically over the past 10 years, making it a superior alternative to legacy technologies such as quartz for many applications,” said Jérémie Bouchaud, senior director of MEMS and sensors at IHS Markit, a global business information provider. “The use of oscillators in end products, as revealed by IHS Markit teardowns, is a great validation of MEMS timing as an established technology.”",
+      "SiTime first began operations in 2005 with the goal of transforming the timing industry. Today, the company has over 60 product families, which have garnered multiple industry awards and are being used across every major electronics segment. Even in challenging environments, with shock, vibration, extreme temperatures, and heavy airflow, SiTime products continue to exhibit excellent performance. This makes the company’s timing solutions ideal for automotive, telecommunications, networking, and industrial IoT applications.",
+      "“SiTime has made impressive growth in the timing market with its strong portfolio,” said Jean-Christophe Eloy, CEO of analyst firm Yole D é veloppement. “Their devices are gaining market share in today’s and tomorrow’s growing markets: wearables, IoT, networking, storage, and telecom. Thanks to the dedication and expertise of its teams, SiTime has made the law of semiconductors come true once again: silicon technology always wins in the end.”",
+      "To learn more about SiTime, visit www.sitime.com .",
+      "About SiTime SiTime Corporation, the leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power, and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply chain, reducing the cost of ownership and time to market. By using standard semiconductor processes and high-volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 1 billion devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
+    ]
+  },
+  {
     "id": "d89ecb27aee9886cbed5",
     "brand": "SiTime",
     "title": "Understanding Phase Noise in High-Speed Systems",
@@ -13361,6 +16519,23 @@ export const manufacturerNews = [
       "These applications require high performance and reliability. The SiT9386/7 oscillators combine best-in-class RMS phase jitter (<230 fs typ.), superior PSNR (0.02 ps/mV), and exceptional robustness. These products deliver the best shock resistance (10,000 g ), the best vibration resistance (70 g ), and the lowest vibration sensitivity (0.1 ppb/ g ).",
       "We’ve seen nothing but enthusiasm. Several customers are evaluating the SiT9386 and SiT9387 for their automotive applications, and they’re seeing positive results in their systems. All in all, customers are extremely excited about our entrance into ADAS computing, as we’re delivering a technology that no one else can deliver.",
       "The SiT9386/7 oscillators are built on our Elite Platform™, a revolutionary DualMEMS ™ architecture that delivers the most stable timing in harsh operating conditions. This platform combines our TempFlat MEMS™ technology with the world’s most accurate temperature sensor, a proprietary temperature compensation scheme and a low-noise frequency synthesizer. The end result is exceptional dynamic performance with high stability and ultra-low jitter. Because of this platform, we expect to be a key player in the ADAS industry."
+    ]
+  },
+  {
+    "id": "4ab9bf8a364df85bb864",
+    "brand": "SiTime",
+    "title": "SiTime Takes Driverless Cars One Step Closer to Reality",
+    "date": "2017-12-12",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2017/SiTime-Takes-Driverless-Cars-One-Step-Closer-to-Reality-12-12-2017/default.aspx",
+    "summary": "SANTA CLARA, Calif. – December 12, 2017 – SiTime Corporation , the market leader in MEMS timing , today announced new oscillators for automotive networking in advanced driver-assistance systems (ADAS). These solutions will propel the automotive industry forward in their development of driverless cars. For successful ADAS operation, supercomputers in these cars will need to process massive amounts of data reliably and with low latency. The SiT9386 and SiT93",
+    "body": [
+      "SANTA CLARA, Calif. – December 12, 2017 – SiTime Corporation , the market leader in MEMS timing , today announced new oscillators for automotive networking in advanced driver-assistance systems (ADAS). These solutions will propel the automotive industry forward in their development of driverless cars. For successful ADAS operation, supercomputers in these cars will need to process massive amounts of data reliably and with low latency. The SiT9386 and SiT9387 oscillators enable just that. They deliver stable and reliable timing signals for AI processors in automotive supercomputers, as well as for the interfaces that move data, such as PCI Express and 10G, 40G, and 100G Ethernet.",
+      "“With our unique MEMS and analog technologies, SiTime is the only timing company that is disrupting automotive applications,” said Piyush Sevalia, executive vice president of marketing at SiTime. “Timing is the heartbeat of electronics. Temperature changes, shock, and vibration can all destroy timing signals and can cause ADAS to fail. The SIT938X differential MEMS oscillators are the only timing solutions that are capable of withstanding such environmental stressors, while still delivering precision timing for ADAS operation.”",
+      "Earlier this year, SiTime introduced the SiT8924 / 5 oscillators, a family of ultra-robust oscillators for all-around cameras. The SiT9386/7 oscillators further extend the company’s offerings for the ADAS market. These devices are the first automotive products built on the Elite Platform™, a proprietary architecture that delivers excellent performance in harsh operating conditions:",
+      "In addition, the SiT9386/7 differential MEMS oscillators offer:",
+      "Samples of the SiT9386/7 oscillators are available now from SiTime and will be available from catalog distributors, such as Digi-Key and Mouser, in the first half of 2018. Production Part Approval Process (PPAP) documentation, compliant with the AIAG manual, will be available in the first half of 2018. Pricing is available upon request.",
+      "About SiTime SiTime Corporation, the leader in MEMS timing and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power, and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply chain, reducing the cost of ownership and time to market. By using standard semiconductor processes and high-volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 1 billion devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
     ]
   },
   {
@@ -13833,6 +17008,25 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "9e157224dfdd399cf42b",
+    "brand": "SiTime",
+    "title": "SiTime Expands Global Presence with Opening of Netherlands Office",
+    "date": "2017-06-26",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2017/SiTime-Expands-Global-Presence-with-Opening-of-Netherlands-Office-06-26-2017/default.aspx",
+    "summary": "SANTA CLARA, Calif. – June 26, 2017 – SiTime Corporation , the leader in MEMS-based timing solutions and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), announced the opening of an office in Delft, Netherlands. The new location expands SiTime’s global presence and enables the company to bring game-changing products to market faster.",
+    "body": [
+      "SANTA CLARA, Calif. – June 26, 2017 – SiTime Corporation , the leader in MEMS-based timing solutions and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), announced the opening of an office in Delft, Netherlands. The new location expands SiTime’s global presence and enables the company to bring game-changing products to market faster.",
+      "“SiTime’s mission is to solve the most difficult timing challenges for our customers,” said Rajesh Vashist, CEO of SiTime. “Delft has a rich talent pool of design experts from renowned institutions like the Delft University of Technology. With this new research and development team, we can design revolutionary products faster and accelerate the transformation of the $6 billion timing market.”",
+      "Since 2005, SiTime has been changing the face of the timing industry. By combining the inherent advantages of silicon with the company’s analog expertise, SiTime is driving the electronics industry to use 100% silicon-based timing. And the company has done so with great success, capturing 90% market share and shipping over 700 million devices.",
+      "To meet customer demand, SiTime has expanded its international footprint, opening sales, operations, and engineering offices worldwide. In addition to its Santa Clara, California headquarters, the company has centers in Thailand, Malaysia, Taiwan, China, Japan, Ukraine, Russia, the United Kingdom, and now the Netherlands.",
+      "SiTime’s Delft office will launch as a research and development facility. Together with the Santa Clara office, the Delft team will focus on improving and expanding SiTime’s product offering for its customers.",
+      "“Timing is the heartbeat of every electronic device. Rapid innovation from SiTime is enabling unprecedented miniaturization, power savings, and performance in the next generation of electronics,” said Vashist. “Our new team in Delft will play a pivotal role in accelerating the pace of innovation.”",
+      "Interested in joining SiTime’s growing team? Visit http://www.sitime.com/company/careers to learn more.",
+      "About SiTime SiTime Corporation, a MEMS analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply-chain, reducing cost of ownership and time to market. By using standard semiconductor processes and high volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 700 million devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
+    ]
+  },
+  {
     "id": "3ead25d680e4f05b7ef0",
     "brand": "Microchip",
     "title": "Industry’s First CAN Flexible Data-rate and CAN Partial Networking Transceiver Family Including Automotive Grade 0 Qualified Parts | Microchip Technology",
@@ -13889,6 +17083,25 @@ export const manufacturerNews = [
       "“The PIC32MX family was a natural fit to include XLP technology,” said Rod Drake, vice president of Microchip’s MCU32 division. “The family has already been successful in the wearable market with a vast array of software and support. Customers will be able to easily enjoy the benefits associated with this latest expansion.”",
       "For more information about PIC32MX1/2 XLP, visit:",
       "https://ww1.microchip.com/downloads/en/DeviceDoc/60001325C.pdf"
+    ]
+  },
+  {
+    "id": "19ae192b3be2416e746d",
+    "brand": "SiTime",
+    "title": "SiTime Enables Industrial IoT Applications with Smallest, Lowest-Power, Precision MEMS Reference Clocks",
+    "date": "2017-06-12",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2017/SiTime-Enables-Industrial-IoT-Applications-with-Smallest-Lowest-Power-Precision-MEMS-Reference-Clocks-06-12-2017/default.aspx",
+    "summary": "SANTA CLARA, Calif. – June 12, 2017 – SiTime Corporation , the leader in MEMS-based timing solutions and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), today introduced the SiT1569 oscillator and SiT1576 Super-TCXO with expanded frequency range. These unique timing solutions, available in a tiny CSP (chip-scale package), enable coin-cell battery operated IoT sensors to run up to 10 years. By using SiTime’s revolutionary Te",
+    "body": [
+      "SANTA CLARA, Calif. – June 12, 2017 – SiTime Corporation , the leader in MEMS-based timing solutions and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), today introduced the SiT1569 oscillator and SiT1576 Super-TCXO with expanded frequency range. These unique timing solutions, available in a tiny CSP (chip-scale package), enable coin-cell battery operated IoT sensors to run up to 10 years. By using SiTime’s revolutionary TempFlat™ MEMS and mixed-signal technology, these devices deliver increased timekeeping accuracy and system power savings. The ultra-reliable, low-jitter SiT1576 and SiT1569 reference clocks are designed to drive microcontrollers (MCUs) and analog front end (AFE) modules in a range o f portable and IoT applications such as railroad activity sensors in harsh environments, seismic sensor interface applications, and personal medical diagnostics.",
+      "“SiTime’s unique timing solutions are solving the most difficult design challenges. Smaller size, long battery life, and timing accuracy are becoming increasingly important with the rapid growth of IoT,” said Piyush Sevalia, executive vice president of marketing at SiTime. “The SiT1569 oscillator and SiT1576 Super-TCXO offer the best size, power, and accuracy to enable new IoT applications.”",
+      "About the SiT1569 Oscillator and SiT1576 Super-TCXO",
+      "These MEMS timing solutions enable unprecedented size reduction and battery life by replacing bulky quartz oscillators that have limited frequency options, or internally-generated (MCU) power-hungry frequencies that lack accuracy and consume I/O pins.",
+      "Samples of the SiT1576 Super-TCXO and SiT1569 oscillator are available now from SiTime for qualified customers. Production volume is planned for Q3 2017. Pricing is available upon request.",
+      "For more information and datasheets, visit: SiT1569: http://www.sitime.com/products/1-hz-462-khz-oscillators/sit1569 SiT1576: http://www.sitime.com/products/1-hz-2-mhz-oscillatorstcxo/sit1576",
+      "SiTime SiT1569-SiT1576 image: https://www.sitime.com/sit1569-sit1576-graphic",
+      "About SiTime SiTime Corporation, a MEMS analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply-chain, reducing cost of ownership and time to market. By using standard semiconductor processes and high volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 625 million devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
     ]
   },
   {
@@ -14308,6 +17521,41 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "4da4e03a3542dcc05638",
+    "brand": "SiTime",
+    "title": "SE Spezial-Electronic starts Europe-wide 24-hour programming service for SiTime's MEMS Oscillators",
+    "date": "2017-01-26",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2017/SE-Spezial-Electronic-starts-Europe-wide-24-hour-programming-service-for-SiTimes-MEMS-Oscillators-01-26-2017/default.aspx",
+    "summary": "Bückeburg, 26. January 2017 – As the first authorized distributor in Europe SE Spezial-Electronic offers as of now for all standard MEMS oscillator families by SiTime an in-house 24-hour programming service. The selection of the respective components including definition of the desired technical components occurs simply by mouse click in the newly created e-shop. The components programmed in-house by our service center will be delivered 24 hours after rece",
+    "body": [
+      "Bückeburg, 26. January 2017 – As the first authorized distributor in Europe SE Spezial-Electronic offers as of now for all standard MEMS oscillator families by SiTime an in-house 24-hour programming service. The selection of the respective components including definition of the desired technical components occurs simply by mouse click in the newly created e-shop. The components programmed in-house by our service center will be delivered 24 hours after receipt of order at the latest.",
+      "MEMS-based oscillators are no longer a niche product. Due to the manifold technical and economic advantages they conquer more and more of the markets so far dominated by quartz-based components. Thus the products from SiTime in the meantime have become very popular even as high-precision timers for Telekom and network applications or as AEC-Q-100 qualified oscillators Automotive Safety Integrity Level (ASIL)-applications. Subsequently the demand for MEMS-based oscillators has continually increased for a considerable time. More than 500 million MEMS oscillators could be sold by SiTime as market leader so far.",
+      "For Rolf Aschhoff, Vice President Marketing & Sales at SE Spezial-Electronic, this development is no surprise. “One important reason for the increasing customer acceptance is surely that MEMS oscillators offer – apart from their excelling technical values – an additional advantage of individual programming. The use of standard semiconductor processes and packaging processes of the semiconductor industry guarantees an almost unlimited availability and extremely short lead times, especially if the components are programmed close to the customer.”",
+      "The new MEMS oscillator programming center by SE Spezial-Electronic is able to deliver almost every desired quantity from single samples up to big production quantities within the shortest time. At present up to 3000 components per hour can be programmed and taped, providing the customer with a choice of eight component series and four frame sizes at the beginning. “I assume that the high level of supply reliability and the drastically reduced delivery times due to our latest service offer will soon induce even more potential users in favor of MEMS oscillators”, Rolf Aschhoff is convinced.",
+      "Rolf Aschhoff, Vice President Marketing & Sales: “With a production capacity of presently 3000 components per hour SE Spezial-Electronic is best prepared for the future increasing demands of MEMS oscillators”.",
+      "About SE Spezial-Electronic GmbH SE Spezial-Electronic GmbH was founded in 1970 and is today a global distributor of electronic components. The company’s head office is in Bückeburg (Lower Saxony), with branch offices in Dortmund, Ellwangen and Munich as well as subsidiaries in Poland, Czech Republic, Russia, and the USA. The product range includes ICs for the analog signal path, the A/D and D/A conversion and the communication by radio and cable; adapter for GNSS, mobile radio, Bluetooth, WLAN and LAN; antennas; RFID transponder and reader; sensors; quartz- and silicon-based timing products; ICs, modules and complete solutions for AC/DC and DC/DC power supplies; TFT, passive LC, LED, OLED, and touch displays; flash memory solutions, DRAMs and EEPROMs; discrete semiconductors as well as passive and electromechanical components."
+    ]
+  },
+  {
+    "id": "e643b3db83260d70f25d",
+    "brand": "SiTime",
+    "title": "SiTime’s Elite Platform MEMS Super-TCXOs Named Product of the Year by Electronic Products Magazine",
+    "date": "2017-01-09",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2017/SiTimes-Elite-Platform-MEMS-Super-TCXOs-Named-Product-of-the-Year-by-Electronic-Products-Magazine-01-09-2017/default.aspx",
+    "summary": "Revolutionary MEMS Timing Devices Recognized for Improving Telecom and Networking Equipment",
+    "body": [
+      "Revolutionary MEMS Timing Devices Recognized for Improving Telecom and Networking Equipment",
+      "SANTA CLARA, Calif. – January 9, 2017 – SiTime Corporation , the leader in MEMS-based timing solutions and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), today announced the Elite Platform Super-TCXOs have been named the Product of the Year by Electronic Products . The editors of Electronic Products , a leading trade publication for electronic design engineers, evaluated thousands of products launched in 2016. The winning products were selected on the basis of innovative design, significant advancement in technology or application and substantial achievement in performance.",
+      "The Elite Platform™ Super-TCXOs are engineered to solve deep-rooted timing problems in telecom and networking equipment where they can enable the highest performance, best reliability and the highest quality of service, even in the presence of environmental stressors. SiTime’s Elite timing solutions deliver 30 times better dynamic performance, 10 times better dynamic stability, and 20 times better vibration resistance ( g sensitivity).",
+      "“Network densification is adding much-needed data capacity to carrier infrastructure. Densification requires timing references with higher dynamic performance that will enable equipment to operate in the presence of high temperature, thermal shock, vibration and unpredictable airflow,” said Piyush Sevalia , executive vice president of marketing at SiTime. “Because operating environments are becoming increasingly dense and less controlled, service providers are questioning if legacy quartz products are up to the challenge. Using a revolutionary Dual-MEMS architecture, SiTime’s Elite Platform has uniquely solved long-standing timing problems. We are honored by the industry’s recognition and by this prestigious award from Electronic Products .”",
+      "This is the second consecutive year in which a SiTime product has been named a Product of the Year by Electronic Products . This award is the fourth honor for SiTime’s Elite Platform products in the past two months – additional accolades include:",
+      "About the Elite Platform Super-TCXOs Based on an innovative Dual-MEMS™ architecture with TurboCompensation™, these products combine three key elements: a TempFlat MEMS™ resonator, a MEMS temperature sensor, and a highly integrated mixed-signal IC. Elite Super-TCXOs support any frequency between 1 to 220 MHz and offer the following unique features to deliver exceptional dynamic performance in the presence of common environmental hazards such as air flow, temperature perturbation, vibration, shock, power supply noise and electromagnetic interference (EMI).",
+      "About SiTime SiTime Corporation, a MEMS analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply-chain, reducing cost of ownership and time to market. By using standard semiconductor processes and high volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 500 million devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
+    ]
+  },
+  {
     "id": "61a98533ce80b9d7af81",
     "brand": "Microchip",
     "title": "Microchip’s Online Store Now Includes All Former Atmel Products",
@@ -14619,6 +17867,22 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "04438aa7bf55876b0024",
+    "brand": "SiTime",
+    "title": "SiTime Moves Headquarters, Doubles Office and R&D Space to Support Rapid Growth",
+    "date": "2016-10-23",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2016/SiTime-Moves-Headquarters-Doubles-Office-and-RD-Space-to-Support-Rapid-Growth-10-23-2016/default.aspx",
+    "summary": "SANTA CLARA, Calif. – October 24, 2016 – SiTime Corporation , the leader in MEMS-based timing solutions and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), today announced the company has relocated its headquarters to 5451 Patrick Henry Drive, Santa Clara, California 95054. The new space is 50,000 square feet, twice the size of the previous office, and supports SiTime’s growth plans.",
+    "body": [
+      "SANTA CLARA, Calif. – October 24, 2016 – SiTime Corporation , the leader in MEMS-based timing solutions and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), today announced the company has relocated its headquarters to 5451 Patrick Henry Drive, Santa Clara, California 95054. The new space is 50,000 square feet, twice the size of the previous office, and supports SiTime’s growth plans.",
+      "The company has invested extensively in improvements such as an expanded R&D lab, employee amenities, and an open floor plan to enhance collaboration and efficiency, all of which are expected to enrich SiTime’s creative entrepreneurial culture and inspire the development of breakthrough solutions.",
+      "SiTime has shipped over 500 million units to date and has grown at 60% CAGR (compound annual growth rate) since 2013. In the past year, SiTime has introduced ground-breaking 32-kHz Super-TCXOs ™ and Elite Platform™ MHz Super-TCXOs , products that are driving rapid growth and transforming the timing industry by offering unique customer benefits.",
+      "SiTime is hiring in engineering, sales and marketing. Please visit SiTime’s Career page for details.",
+      "About SiTime SiTime Corporation, a MEMS and analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply-chain, reducing cost of ownership and time to market. By using standard semiconductor processes and high volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 500 million devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
+    ]
+  },
+  {
     "id": "fcac24d96b144e74bd7f",
     "brand": "Microchip",
     "title": "New Memory Offering from Microchip Offers Unlimited Endurance Along with Safe Data Storage at Power Loss | Microchip Technology",
@@ -14739,6 +18003,24 @@ export const manufacturerNews = [
       "Pricing and Availability The AWS-ECC508 kit (part # AT88CKECC-AWS-XSTK) is available today at $249 each.",
       "The AWS-ECC508 (part # ATECC508A-MAHAW-S and ATECC508A-SSHAW-T) is available in UDFN and SOIC packages and is available today for sampling and volume production starting at $0.60 each in 10,000 unit quantities.",
       "For additional information, or to purchase the kit, visit AWS-ECC508 kit . To purchase other products mentioned in this press release, contact one of Microchip’s authorized distribution partners."
+    ]
+  },
+  {
+    "id": "5fbeeb66e4af92755ad2",
+    "brand": "SiTime",
+    "title": "Avnet Adds SiTime’s MEMS Timing Solutions to Line Cards in Americas and Asia",
+    "date": "2016-08-08",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2016/Avnet-Adds-SiTimes-MEMS-Timing-Solutions-to-Line-Cards-in-Americas-and-Asia-08-08-2016/default.aspx",
+    "summary": "PHOENIX and SUNNYVALE, CALIF.—August 8, 2016— Avnet, Inc . (NYSE: AVT ), a leading global technology distributor, today announced a distribution agreement with SiTime Corporation , a MEMS and analog semiconductor company and wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875). Effective immediately, Avnet will offer SiTime’s MEMS oscillators in the Americas and Asia, excluding Japan.",
+    "body": [
+      "PHOENIX and SUNNYVALE, CALIF.—August 8, 2016— Avnet, Inc . (NYSE: AVT ), a leading global technology distributor, today announced a distribution agreement with SiTime Corporation , a MEMS and analog semiconductor company and wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875). Effective immediately, Avnet will offer SiTime’s MEMS oscillators in the Americas and Asia, excluding Japan.",
+      "SiTime offers MEMS-based silicon timing solutions that can replace legacy quartz products, providing greater performance, programmability, simplified board layout and reduced cost. SiTime’s product line includes 60 base product families and over 200,000 individual parts. In 2016, SiTime’s SiT8021 µPower MEMS oscillator was an Electronic Products magazine Product of the Year award winner.",
+      "“Timing devices are an essential driving force for all digital electronic systems and the innovations SiTime has introduced, like the SiT8021, provide the size, power and reliability characteristics that are so crucial for next-generation wireless solutions, including IoT devices, wearables and other mobile applications,” said Lynn Torrel, senior vice president, semiconductor business development, worldwide, Avnet Electronics Marketing. “Expanding our portfolio with SiTime’s pioneering MEMS-based solutions extends our ability to support customers in the development of industry-leading IoT devices and systems.”",
+      "“SiTime and Avnet are well aligned to drive and fulfill the rapidly increasing demand for SiTime’s timing products. Avnet offers extensive market coverage, world class supply chain services and excellent design-in capabilities that will accelerate the adoption of MEMS timing,” said Mark Lunsford, executive vice president of sales, SiTime. “We believe SiTime’s leading timing solutions offer tremendous benefits to Avnet’s expansive base of customers.”",
+      "For more information on SiTime products available through Avnet, please click here .",
+      "About SiTime SiTime Corporation, a MEMS analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply-chain, reducing cost of ownership and time to market. By using standard semiconductor processes and high volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 450 million devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com .",
+      "About Avnet, Inc. From components to cloud and design to disposal, Avnet, Inc. (NYSE:AVT) accelerates the success of customers who build, sell and use technology globally by providing them with a comprehensive portfolio of innovative products, services and solutions. Avnet is a Fortune 500 company with revenues of $27.9 billion for the fiscal year 2015. For more information, visit www.avnet.com ."
     ]
   },
   {
@@ -14983,6 +18265,30 @@ export const manufacturerNews = [
     ]
   },
   {
+    "id": "5dd88b1cd7b4dac0c460",
+    "brand": "SiTime",
+    "title": "Acal BFi signs pan-European agreement with the world’s leading MEMS-timing product supplier, SiTime",
+    "date": "2016-04-19",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2016/Acal-BFi-signs-pan-European-agreement-with-the-worlds-leading-MEMS-timing-product-supplier-SiTime-04-19-2016/default.aspx",
+    "summary": "(Wokingham, UK) – Acal BFi , a European leader of advanced technology solutions, today added a broad range of high performance, robust and miniature MEMS timing components to its portfolio of frequency control products with the signing of a franchise agreement with SiTime .",
+    "body": [
+      "(Wokingham, UK) – Acal BFi , a European leader of advanced technology solutions, today added a broad range of high performance, robust and miniature MEMS timing components to its portfolio of frequency control products with the signing of a franchise agreement with SiTime .",
+      "The new agreement, effective immediately, means that Acal BFi can offer SiTime’s unrivaled MEMS-based silicon timing solutions to its European customer base.",
+      "SiTime joins Acal BFi’s product line-up as the world’s leading manufacturer of MEMS-based timing devices. The silicon MEMS technology in SiTime’s oscillators makes them highly reliable, immune to noise and resistant to shock and vibration, attributes that conventional quartz-based timing components typically do not offer.",
+      "OEM customers of Acal BFi can use SiTime’s timing products to achieve improved frequency stability and lower aging, which provides tighter accuracy and enhanced long-term performance, offering customers in the automotive, industrial, telecom and communications market a higher performance and more robust timing solution.",
+      "Due to SiTime’s miniature MEMs packaging, their products are also increasingly being designed-in to new applications such as wearable devices and IoT, which require a combination of miniature package size, low frequency and a low-power timing source.",
+      "By using SiTime’s MEMS-based silicon timing solutions, Acal BFi’s customers can draw on expert advice and design-in support from their pan-European team of sales engineers and timing technology specialists, who already support an extensive range of quartz-based frequency control products.",
+      "“SiTime’s MEMS technology is revolutionising the market for timing products, and is increasingly being considered as the essential choice for new designs and applications. SiTime provides a very valuable extension to Acal BFI’s frequency control portfolio, complementing the excellent range of conventional timing products that we already supply,” said Lee Austin, Business Development Director for frequency control products at Acal BFi.",
+      "“We are delighted to sign Acal BFi as a franchised partner for SiTime’s ground-breaking silicon-based MEMS timing technology. By choosing Acal BFi we are very confident that customers will appreciate the expert engineering support and guidance which is an integral part of Acal BFi’s service, particularly when using this revolutionary technology for the first time,” said Mark Lunsford, Executive Vice-President of Sales at SiTime.",
+      "More information about Acal Bfi may be found at www.acalbfi.com/comms.",
+      "Acal BFi is a European leader in advanced technology solutions, providing marketing, engineering, design, manufacturing and custom services and the only such provider with an infrastructure to deliver a broad complementary range of specialist products and bespoke solutions across Europe.",
+      "Serving all industrial sectors and operating with focused strategic business units covering all electronic and photonics technologies. Acal BFi is part of the Acal Plc Group - The Acal plc group has completed nine acquisitions in the last four years. Acal’s long-term strategy is to gain significant additional market share through both organic growth and acquisition and to further enhance its value-adding capabilities.",
+      "Acal has operating companies across Europe including the UK, Germany, France, Benelux, Italy, Poland, Spain and the Nordic region. Additionally, Acal has operating companies in India, USA, Asia (China and South Korea) and Africa (South Africa).",
+      "3 The Business Centre, Molly Millars Lane, Wokingham, Berkshire, RG41 2EY http://www.acalbfi.com"
+    ]
+  },
+  {
     "id": "ab5d2d710eda92d1ab9c",
     "brand": "Microchip",
     "title": "Microchip’s 20th Annual MASTERs Conference to Feature Mouser Spokesperson Grant Imahara of MythBusters Fame",
@@ -15067,6 +18373,25 @@ export const manufacturerNews = [
       "The MIC45404 is available today for sampling and volume production, starting at $4.22 each in 10,000-unit quantities. The MIC45404 is offered in a 10 x 2 x 6 mm QFN package and offers pin-selectable output voltages, switching frequencies, and current limits providing further design flexibility and space savings. To learn more about Microchip’s MIC45404, please visit www.microchip.com/MIC45404 .",
       "Microchip today also introduced the MIC45404 Evaluation Kit (part #MIC45404YMP-EV) which enables application development with the integrated switching power module. This kit is available now for $55.00 from microchipDIRECT and any of Microchip’s authorized worldwide distributors.",
       "For additional information, contact any Microchip sales representative or authorized worldwide distributor, or visit Microchip’s Web site at MIC45404 . To purchase products mentioned in this press release, go to microchipDIRECT or contact one of Microchip’s authorized distribution partners."
+    ]
+  },
+  {
+    "id": "a1fccb866627b00ef332",
+    "brand": "SiTime",
+    "title": "SiTime Introduces Smallest, Most Stable 32 kHz Super-TCXO with In-System Auto-Calibration",
+    "date": "2016-03-14",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2016/SiTime-Introduces-Smallest-Most-Stable-32-kHz-Super-TCXO-with-In-System-Auto-Calibration-03-14-2016/default.aspx",
+    "summary": "85% Smaller, Most Accurate MEMS Timing Solution is Ideal for Wearables, IoT",
+    "body": [
+      "85% Smaller, Most Accurate MEMS Timing Solution is Ideal for Wearables, IoT",
+      "SUNNYVALE, Calif. – March 14, 2016 – SiTime Corporation , a MEMS and analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), today introduced the SiT156x / 7x families of 32 kHz Super-TCXOs. These unique timing solutions are available in a tiny, 1.2 mm 2 footprint, which is up to 85% smaller than quartz products. Additionally, by using SiTime’s revolutionary TempFlat MEMS™ technology, these Super-TCXOs deliver ±5 ppm accuracy, which enables chronometer-grade timekeeping and the longest battery life. The SiT1568 also offers an innovative, in-system, auto-calibration feature that allows customers to eliminate timing inaccuracies introduced during system assembly, reflow, underfill, and overmolding. Designers of wearable, IoT and mobile applications such as miniaturized modules, smart watches, activity trackers, tablets, mobile phones and smart meters can use these unique features to offer the best timekeeping and longest battery life.",
+      "“In each of the past three years, SiTime has introduced innovative MEMS timing solutions for the wearable, IoT and mobile markets. These solutions have been tremendously successful – SiTime has already shipped 60 million units into these markets and growth is accelerating,” said Piyush Sevalia, executive vice president of marketing at SiTime. “The SiT156x/7x 32 kHz Super-TCXOs enable our customers to develop game-changing electronics with the smallest size, best timekeeping and the longest battery life – great examples of how SiTime’s MEMS timing solutions are transforming the timing industry.”",
+      "The SiT1566, SiT1568, and SiT1576 Super-TCXOs are available today in a 1.5 x 0.8 x 0.6 mm (l x w x h) chip scale package (CSP). These devices perform the following critical functions in a wearable, IoT or mobile system.",
+      "Compared to a 32 kHz quartz TCXO, oscillator, or resonator, the SiT156x/7x MEMS Super-TCXOs offer the following unique features.",
+      "Samples of the SiT156x and SiT157x families are now available from SiTime for qualified customers. General availability and production volumes will be available in Q2 2016. Pricing is available upon request.",
+      "SiT1566: http://www.sitime.com/products/32-khz-tcxo/sit1566 SiT1568: http://www.sitime.com/products/32-khz-tcxo/sit1568 SiT1576: http://www.sitime.com/products/1-hz-2-mhz-oscillatorstcxo/sit1576 Super-TCXO graphics and press kit: http://www.sitime.com/super-tcxo-press-kit",
+      "About SiTime SiTime Corporation, a MEMS analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply-chain, reducing cost of ownership and time to market. By using standard semiconductor processes and high volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 400 million devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
     ]
   },
   {
@@ -15319,6 +18644,25 @@ export const manufacturerNews = [
       "Renewable monthly subscription licenses for the following compilers are available today for $29.95 per month, for each compiler, by visiting SW006022-SUB",
       "MPLAB XC8 PRO Compiler Subscription License (Part # SW006021-SUB), MPLAB XC16 PRO Compiler Subscription License (Part #SW006022-SUB), MPLAB XC32/XC32++ PRO Compiler Subscription License (Part #SW006023-SUB).",
       "The subscription renews automatically on a monthly basis, and can be canceled and restarted at any time. Additionally, Free editions of the MPLAB XC compilers are available for download, and they include the option of a 60-day PRO evaluation trial, at https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers . For additional information, contact any Microchip sales representative or authorized worldwide distributor."
+    ]
+  },
+  {
+    "id": "1103b790e3554aada978",
+    "brand": "SiTime",
+    "title": "SiTime’s µPower MEMS Oscillator Named Product of the Year by Electronic Products Magazine",
+    "date": "2016-01-10",
+    "kind": "原厂新闻",
+    "url": "https://news.sitime.com/press-releases/press-release-details/2016/SiTimes-Power-MEMS-Oscillator-Named-Product-of-the-Year-by-Electronic-Products-Magazine-01-10-2016/default.aspx",
+    "summary": "Revolutionary SiT8021 Recognized for Breakthrough Innovation in Oscillators",
+    "body": [
+      "Revolutionary SiT8021 Recognized for Breakthrough Innovation in Oscillators",
+      "SUNNYVALE, Calif. – January 11, 2016 – SiTime Corporation , a MEMS and analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), today announced the SiT8021 µPower MEMS oscillator has won the Product of the Year award from Electronic Products. The editors of Electronic Products, a leading trade publication for electronic design engineers, evaluated thousands of products launched in 2015. The winning products were selected on the basis of innovative design, significant advancement in technology or application and substantial achievement in price and performance.",
+      "“Products in today’s fastest growing markets are becoming smaller and more power conscious, and MEMS timing is a transformative technology that’s key to continuing these trends,” said Richard Comerford, senior technical editor at Electronic Products . “Since SiTime’s MEMS-based SiT8021 is the first discrete oscillator we’ve seen that enables the significant size and power savings needed to advance mobile accessories, wearables, and IoT devices, it clearly merits recognition as a Product of the Year.”",
+      "The SiT8021 is a 1 to 26 MHz µPower oscillator based on SiTime’s TempFlat™ MEMS and low-power analog technologies and is aimed at battery-driven, small-form factor products. Compared to quartz-based oscillators, the SiT8021 offers 90% lower power consumption, 40% smaller size and 70% lighter weight.",
+      "“The SiT8021 µPower oscillator delivers breakthrough size, power and weight benefits far superior than any quartz-based device,” said Piyush Sevalia, executive vice president of marketing at SiTime. “Because of these benefits, wearable and mobile customers are designing our µPower oscillators into behavior-changing consumer electronics products. We are honored that Electronic Products magazine has chosen the SiT8021 as their Product of the Year.”",
+      "The Product of the Year award by Electronic Products is the second honor for SiTime’s SiT8021 since the opening of this year’s award season. In December 2015, the SiT8021 was listed in Microwave & RF magazine’s Top Microwave & RF Products of 2015 .",
+      "SiT8021 devices deliver the following features and benefits as compared to quartz products.",
+      "About SiTime SiTime Corporation, a MEMS analog semiconductor company and a wholly owned subsidiary of MegaChips Corporation (Tokyo Stock Exchange: 6875), offers MEMS-based silicon timing solutions that replace legacy quartz products. SiTime’s configurable solutions enable customers to differentiate their products with higher performance, smallest size, lowest power and best reliability. The rich feature set and flexibility of SiTime’s solutions allow customers to consolidate their supply-chain, reducing cost of ownership and time to market. By using standard semiconductor processes and high volume packaging, SiTime offers the best availability and shortest lead times in the industry. With 90% market share and over 350 million devices shipped, SiTime is driving the electronics industry to use 100% silicon-based timing. www.sitime.com ."
     ]
   },
   {
@@ -16000,6 +19344,66 @@ export const manufacturerNews = [
     "kind": "原厂新闻",
     "url": "https://www.sitime.com/company/news/sitime-talks-thermal-gradients-and-mems-tcxos",
     "summary": "",
+    "body": []
+  },
+  {
+    "id": "db0f1f982af5b5d96a18",
+    "brand": "SiTime",
+    "title": "SiTime Takes on GNSS Threats, Unveiling Jamming- and Spoofing-Resilient Precision Timing Solution",
+    "date": "",
+    "kind": "原厂新闻",
+    "url": "https://www.sitime.com/company/newsroom/press-release/sitime-takes-gnss-threats-unveiling-jamming-and-spoofing-resilient",
+    "summary": "Endura Super-TCXO Delivers Superior Holdover and Ruggedized Performance for Aerospace, Defense and Industrial Applications Dec. 3, 2025- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today launched the Endura® temperature compensated oscillator (Super-TCXO ® ), ENDR-TTT , for position, navigation and timing (PNT) applications. Engineered for superior holdover – uninterrupted operation when GNSS is not available – and resistance to…",
+    "body": []
+  },
+  {
+    "id": "a8c8e1c2f2baa3753459",
+    "brand": "SiTime",
+    "title": "SiTime Precision Timing Enables New Architectures for More Efficient AI Datacenters",
+    "date": "",
+    "kind": "原厂新闻",
+    "url": "https://www.sitime.com/company/newsroom/press-release/sitime-precision-timing-enables-new-architectures-more-efficient-ai",
+    "summary": "Uniquely Enables 3X Better Synchronization and 800G Network Connectivity in a 4X Smaller Footprint Solution Jan. 15, 2025- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced the differential-ended SiT5977 Super-TCXO®, the newest member of the SiTime Elite RF™ family. This is the only single-chip timing solution that delivers the most resilient performance for AI compute-nodes with high bandwidth and network synchronization…",
+    "body": []
+  },
+  {
+    "id": "0a5ace04d079f6045424",
+    "brand": "SiTime",
+    "title": "SiTime Enters $4B Resonator Market with Titan Platform™",
+    "date": "",
+    "kind": "原厂新闻",
+    "url": "https://www.sitime.com/company/newsroom/press-release/sitime-enters-4b-resonator-market-titan-platformtm",
+    "summary": "Titan Is the Timing Market's Smallest Resonator and Enables the Highest Levels of Integration Sep. 17, 2025- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today launched the Titan Platform™ , a breakthrough family of MEMS resonators that are at least 4x smaller than the smallest legacy quartz alternatives. Titan enables unprecedented miniaturization and integration in small, battery-powered, connected devices, powering the next wave of…",
+    "body": []
+  },
+  {
+    "id": "14ce4cf0da15a65b51ee",
+    "brand": "SiTime",
+    "title": "SiTime Boosts GPU Utilization in AI Data Centers with Elite 2 Super-TCXO",
+    "date": "",
+    "kind": "原厂新闻",
+    "url": "https://www.sitime.com/company/newsroom/press-release/sitime-boosts-gpu-utilization-ai-data-centers-elite-2-super-tcxo",
+    "summary": "Built for Time Synchronization—Addresses a Cumulative $1.5 Billion Market by 2030 May 4, 2026- SiTime Corporation (NASDAQ: SITM), the Precision Timing company, today announced the Elite 2 Super-TCXO ® to increase GPU utilization and compute efficiency in AI data centers by delivering better time synchronization. The product targets a $1.5 billion cumulative market by 2030. This press release features multimedia. View the full release here:…",
+    "body": []
+  },
+  {
+    "id": "523c68fe585d09c4494e",
+    "brand": "SiTime",
+    "title": "SiTime Acquires Clock Products from Aura Semiconductor",
+    "date": "",
+    "kind": "原厂新闻",
+    "url": "https://www.sitime.com/company/newsroom/press-release/sitime-acquires-clock-products-aura-semiconductor",
+    "summary": "Deal Accelerates SiTime’s Roadmap to Provide Communications and Datacenter Customers With Highly Differentiated Timing Products Nov. 1, 2023- SiTime Corporation (NASDAQ: SITM), the precision timing company, today announced it has entered into an exclusive agreement with Aura Semiconductor to acquire its clock products and license all of its clock IP. This is an all-cash transaction, comprised of fixed payments totaling $148 million , and earnouts capped…",
+    "body": []
+  },
+  {
+    "id": "0bfc7da5f75162d1ffd6",
+    "brand": "SiTime",
+    "title": "SiTime Accelerates Time to Revenue, Simplifies Inventory Management for Industrial and Medical Electronics Customers",
+    "date": "",
+    "kind": "原厂新闻",
+    "url": "https://www.sitime.com/company/newsroom/press-release/sitime-accelerates-time-revenue-simplifies-inventory-management",
+    "summary": "Download: 汉语 漢語 MEMS Oscillator Enables Single Qualification for Millions of Configurations, Available Now at Digi-Key Mar. 23, 2021- SiTime Corporation (NASDAQ: SITM), a market leader in MEMS timing, today announced the availability of a critical new feature that accelerates time to revenue and simplifies inventory management. The popular SiT8008 low-power MEMS oscillator can now operate at any voltage between 1.62V and 3.63V. With this feature and the…",
     "body": []
   },
   {
