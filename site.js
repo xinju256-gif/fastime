@@ -52,6 +52,7 @@ document.querySelector("[data-site-header]").innerHTML = `
         ["首页", home + "#top", !isInterior],
         ...Object.entries({ products:"产品中心", solutions:"应用方案", technical:"技术资源", service:"采购服务" }).map(([key,title]) =>
           [title, "guide.html?section=" + key, document.body.dataset.page === "guide" && (new URLSearchParams(location.search).get("section") || "products") === key]),
+        ["新闻中心","news.html",document.body.dataset.page === "news"],
         ["联系我们","contact.html",isContactPage]
       ].map(([title,link,active]) => `<a ${active ? 'class="active" aria-current="page"' : ""} href="${link}">${title}</a>`).join("")}</nav>
       ${isInterior ? '<a class="cart-button" href="index.html#purchase-list">' + icon("cart") + ' 采购清单</a>' : '<button class="cart-button" id="open-cart">' + icon("cart") + ' 采购清单 <b id="cart-count">0</b></button>'}
@@ -72,7 +73,7 @@ document.querySelector("[data-site-footer]").innerHTML = `
       </nav>
       <nav class="footer-links" aria-label="技术与服务">
         <h2>技术与服务</h2>
-        <a href="guide.html?section=service&topic=programming">可编程晶振烧录</a><a href="guide.html?section=solutions">应用方案</a><a href="guide.html?section=technical&topic=pdf">原厂规格书</a><a href="guide.html?section=service&topic=sample">样品申请</a><a href="guide.html?section=service&topic=invoice">开票与交付</a><a href="contact.html">联系我们</a>
+        <a href="guide.html?section=service&topic=programming">可编程晶振烧录</a><a href="guide.html?section=solutions">应用方案</a><a href="guide.html?section=technical&topic=pdf">原厂规格书</a><a href="guide.html?section=service&topic=sample">样品申请</a><a href="guide.html?section=service&topic=invoice">开票与交付</a><a href="news.html">新闻中心</a><a href="contact.html">联系我们</a>
       </nav>
       <div class="footer-qr"><h2>微信联系</h2>${qrCodes()}</div>
     </div>

@@ -92,8 +92,8 @@ function frequency(product) {
 }
 
 function datasheetLink(product) {
-  const target = product.datasheetUrl ?? product.url;
-  const label = product.datasheetUrl ? "原厂规格书" : product.level === "型号页" ? "原厂资料" : product.level;
+  const target = product.datasheetUrl ?? product.datasheetRequestUrl ?? product.url;
+  const label = product.datasheetUrl ? "原厂规格书" : product.datasheetRequestUrl ? "向原厂申请" : product.level === "型号页" ? "原厂资料" : product.level;
   return `<a class="doc" href="${escapeHtml(target)}" target="_blank" rel="noopener noreferrer">${icon("document")} ${escapeHtml(label)} ↗</a>`;
 }
 

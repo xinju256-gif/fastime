@@ -37,6 +37,18 @@ done
 
 公开商城读取 `data/official-products.js`。SiTime 的完整订购料号按系列索引，在搜索完整料号或订购前缀时按需加载。原厂索引覆盖其公开发布的记录，可编程系列的所有定制组合以原厂配置工具为准。下载的规格书及其 SHA-256 清单位于 `.fastime-import/documents/`。
 
+## 更新原厂新闻和分类型号
+
+安装上节的目录依赖后，可更新公开新闻归档和产品参数表。
+
+```sh
+.venv/bin/python -m pip install -r scripts/requirements-archives.txt
+.venv/bin/python scripts/expand_catalog.py
+.venv/bin/python scripts/import_news.py
+```
+
+新闻中心读取 `data/manufacturer-news.js`，每条记录使用固定的原文地址、厂商、标题和可获取的发布日期。产品更新基于现有目录补入原厂参数表和产品页资料。规格书库提供已收录和待补两种视图。
+
 ## 部署到 fastime.com.cn
 
 1. 在 GitHub 仓库的 **Settings → Pages** 中选择 **Deploy from a branch**，设置为 `main` 和 `/ (root)`。仓库包含 `.nojekyll`，静态文件可直接发布。

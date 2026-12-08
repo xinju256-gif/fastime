@@ -122,24 +122,15 @@ for (const [key, , , , entries] of libraryGroups) {
   }
 }
 
-const technicalReadingLists = [
-  ["structure", "振荡器组成与工作原理", "沿谐振、驱动与输出三级查看器件内部构成。", ["architecture","resonance"]],
-  ["fabrication", "制造、密封与封装", "从谐振结构到成品焊盘，核对每个工艺环节对应的原厂文件。", ["process","seal","assembly"]],
-  ["compare", "MEMS 与石英器件比较", "从电路连接、抗振、抗扰与温漂评估两种方案。", ["quartz","passive-active","shock","sensitivity","emi"]],
-  ["innovation", "精密时钟技术专题", "按系统架构、保持精度和长期老化查阅设计要点。", ["clock-tree","holdover","reliability","timekeeping"]],
-  ["configurable", "可编程器件与供货", "将目标配置、样品记录、空白料和量产需求关联起来。", ["small-power","blank","supply","programmer"]],
-  ["community", "技术资料与设计问答", "从当前问题进入封装、电气指标、应用笔记和上板验证。", ["glossary","design-faq","app-notes","evaluation"]],
-  ["performance", "时钟性能与测量", "先约定量纲、测试条件和积分带宽，再对比两个型号。", ["frequency","noise","output","sensitivity"]]
-];
-for (const [id,title,intro,ids] of technicalReadingLists) {
-  sections.technical.topics.push({
-    id, parent: id === "community" || id === "performance" ? "tools" : "principles",
-    title, intro, actions: ids.flatMap(key => nextStep("technical/" + key))
-  });
-}
-
 sections.service.topics.push({
   id: "purchasing-center", parent: "orders", title: "采购工作台",
   intro: "按采购阶段打开本机采购清单、生成询价邮件，或向销售核对已经确认的订单。",
   actions: ["cart","service/quote","service/transit","service/invoice"].flatMap(nextStep)
+});
+
+sections.technical.topics.push({
+  id: "news", title: "新闻中心", intro: "按厂商和日期浏览原厂新闻动态与技术文章。"
+});
+sections.products.topics.push({
+  id: "rtc", title: "实时时钟 RTC", types: ["实时时钟"], intro: "用于日历计时、掉电保持与低功耗时间记录。"
 });

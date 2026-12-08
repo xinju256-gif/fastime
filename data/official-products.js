@@ -259,7 +259,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/voltage-controlled-oscillators/sit3701",
     "summary": "SiT3701: Smallest Programmable Voltage-Controlled MEMS Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 8
+    "orderableCount": 8,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT3701-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT3807",
@@ -442,7 +444,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-oscillators/sit8004",
     "summary": "SiT8004 | SiTime",
     "level": "型号页",
-    "orderableCount": 8
+    "orderableCount": 8,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT8004-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT8008",
@@ -484,7 +488,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-oscillators/sit8102",
     "summary": "SiT8102 | SiTime",
     "level": "型号页",
-    "orderableCount": 14
+    "orderableCount": 14,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT8102-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT8103",
@@ -493,7 +499,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-oscillators/sit8103",
     "summary": "SiT8103 | SiTime",
     "level": "型号页",
-    "orderableCount": 154
+    "orderableCount": 154,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT8103-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT8208",
@@ -590,7 +598,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/spread-spectrum-oscillators/sit9001",
     "summary": "SiT9001 | SiTime",
     "level": "型号页",
-    "orderableCount": 43
+    "orderableCount": 43,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9001-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9002",
@@ -632,7 +642,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9102",
     "summary": "SiT9102: 1 to 220 MHz Differential Oscillator - LVPECL / HCSL / LVDS / CML | SiTime",
     "level": "型号页",
-    "orderableCount": 47
+    "orderableCount": 47,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9102-datasheet_0.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9103",
@@ -640,7 +652,9 @@ export const officialProducts = [
     "type": "时钟发生器",
     "url": "https://www.sitime.com/products/clock-generators/mems-clock-generators/sit9103",
     "summary": "SiT9103 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9103-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9104",
@@ -648,7 +662,9 @@ export const officialProducts = [
     "type": "时钟发生器",
     "url": "https://www.sitime.com/products/clock-generators/mems-clock-generators/sit9104",
     "summary": "SiT9104 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9104-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9105",
@@ -656,7 +672,9 @@ export const officialProducts = [
     "type": "时钟发生器",
     "url": "https://www.sitime.com/products/clock-generators/mems-clock-generators/sit9105",
     "summary": "SiT9105: 3-PLL, Programmable Clock Generator | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9105-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9107",
@@ -665,7 +683,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9107",
     "summary": "SiT9107: High-Frequency, Differential-Output, Programmable Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 3
+    "orderableCount": 3,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9107-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9120",
@@ -707,7 +727,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9156",
     "summary": "SiT9156 | SiTime",
     "level": "型号页",
-    "orderableCount": 50
+    "orderableCount": 50,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9156-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9201",
@@ -716,7 +738,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-oscillators/sit9201",
     "summary": "SiT9201: Single-Chip, One-Output Clock Generator | SiTime",
     "level": "型号页",
-    "orderableCount": 14
+    "orderableCount": 14,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT9201-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT9365",
@@ -774,7 +798,9 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-oscillators/sit8003",
     "summary": "SiT8003: Low-Power, Programmable Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 54
+    "orderableCount": 54,
+    "datasheetUrl": "https://www.sitime.com/sites/default/files/mature-datasheets/SiT8003-datasheet.pdf",
+    "datasheetVerified": true
   },
   {
     "model": "SiT3821",
@@ -801,7 +827,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/vc-super-tcxos/sit5002",
     "summary": "SiT5002 | SiTime",
     "level": "型号页",
-    "orderableCount": 43
+    "orderableCount": 43,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=20291"
   },
   {
     "model": "SiT8033",
@@ -1492,7 +1519,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5376",
     "summary": "SiT5376 | SiTime",
     "level": "型号页",
-    "orderableCount": 267
+    "orderableCount": 267,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=40969"
   },
   {
     "model": "SiT5377",
@@ -1501,7 +1529,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5377",
     "summary": "SiT5377 | SiTime",
     "level": "型号页",
-    "orderableCount": 88
+    "orderableCount": 88,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=40970"
   },
   {
     "model": "SiT9357",
@@ -1587,7 +1616,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/programmable-ocxos/holdover-ocxos/sit5801",
     "summary": "SiT5801 | SiTime",
     "level": "型号页",
-    "orderableCount": 217
+    "orderableCount": 217,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41190"
   },
   {
     "model": "SiT5802",
@@ -1596,7 +1626,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/programmable-ocxos/holdover-ocxos/sit5802",
     "summary": "SiT5802 | SiTime",
     "level": "型号页",
-    "orderableCount": 45
+    "orderableCount": 45,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41191"
   },
   {
     "model": "SiT5811",
@@ -1605,7 +1636,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/programmable-ocxos/holdover-ocxos/sit5811",
     "summary": "SiT5811 | SiTime",
     "level": "型号页",
-    "orderableCount": 304
+    "orderableCount": 304,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41192"
   },
   {
     "model": "SiT5812",
@@ -1614,7 +1646,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/programmable-ocxos/holdover-ocxos/sit5812",
     "summary": "SiT5812 | SiTime",
     "level": "型号页",
-    "orderableCount": 126
+    "orderableCount": 126,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41193"
   },
   {
     "model": "SiT95211",
@@ -1829,7 +1862,8 @@ export const officialProducts = [
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators/mhz-mems-resonators/sit11100",
     "summary": "SiT11100 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41342"
   },
   {
     "model": "SiT95901",
@@ -1971,7 +2005,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5977",
     "summary": "SiT5977: ±0.1 ppm Precision Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 8
+    "orderableCount": 8,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=43960"
   },
   {
     "model": "SiT9505",
@@ -1991,7 +2026,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/differential-lvpecl-lvds-hcsl-oscillators/sit9507",
     "summary": "SiT9507: Ultra-low Jitter Differential XO for Standard Networking Frequencies | SiTime",
     "level": "型号页",
-    "orderableCount": 116
+    "orderableCount": 116,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44063"
   },
   {
     "model": "SiT30100",
@@ -1999,7 +2035,8 @@ export const officialProducts = [
     "type": "时钟发生器",
     "url": "https://www.sitime.com/products/clock-generators/clock-generators/sit30100",
     "summary": "SiT30100 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44064"
   },
   {
     "model": "SiT1605",
@@ -2029,7 +2066,8 @@ export const officialProducts = [
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators/mhz-mems-resonators/sit11101",
     "summary": "SiT11101 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44416"
   },
   {
     "model": "SiT11102",
@@ -2037,7 +2075,8 @@ export const officialProducts = [
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators/mhz-mems-resonators/sit11102",
     "summary": "SiT11102 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44419"
   },
   {
     "model": "SiT11103",
@@ -2045,7 +2084,8 @@ export const officialProducts = [
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators/mhz-mems-resonators/sit11103",
     "summary": "SiT11103 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44420"
   },
   {
     "model": "SiT11104",
@@ -2053,7 +2093,8 @@ export const officialProducts = [
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators/mhz-mems-resonators/sit11104",
     "summary": "SiT11104 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44421"
   },
   {
     "model": "SiT7601",
@@ -2082,7 +2123,8 @@ export const officialProducts = [
     "type": "时钟发生器",
     "url": "https://www.sitime.com/products/clock-generators/clock-generators/sit95278",
     "summary": "SiT95278 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44512"
   },
   {
     "model": "SiT5435",
@@ -2090,7 +2132,8 @@ export const officialProducts = [
     "type": "TCXO",
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5435",
     "summary": "SiT5435 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44546"
   },
   {
     "model": "SiT5434",
@@ -2098,7 +2141,8 @@ export const officialProducts = [
     "type": "TCXO",
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5434",
     "summary": "SiT5434 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44547"
   },
   {
     "model": "SiT5235",
@@ -2106,7 +2150,8 @@ export const officialProducts = [
     "type": "TCXO",
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5235",
     "summary": "SiT5235 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44548"
   },
   {
     "model": "SiT5234",
@@ -2114,7 +2159,8 @@ export const officialProducts = [
     "type": "TCXO",
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5234",
     "summary": "SiT5234 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44549"
   },
   {
     "model": "SiT95924",
@@ -2132,7 +2178,8 @@ export const officialProducts = [
     "type": "时钟缓冲器",
     "url": "https://www.sitime.com/products/clock-buffers/pcie-buffers/sit92325",
     "summary": "SiT92325 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44634"
   },
   {
     "model": "SiT7204",
@@ -2140,7 +2187,8 @@ export const officialProducts = [
     "type": "TCXO",
     "url": "https://www.sitime.com/products/ruggedized-timing/low-noise-super-tcxos/sit7204",
     "summary": "SiT7204 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=44655"
   },
   {
     "model": "SiT5711",
@@ -2149,7 +2197,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/programmable-ocxos/holdover-ocxos",
     "summary": "Holdover OCXOs | SiTime",
     "level": "型号页",
-    "orderableCount": 135
+    "orderableCount": 135,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41190"
   },
   {
     "model": "SiT5721",
@@ -2268,7 +2317,8 @@ export const officialProducts = [
     "url": "https://www.sitime.com/parts/sit7112ab-ky528iv-a220000000",
     "summary": "SiT7112AB-KY528IV-A220.000000 OCXO",
     "level": "型号页",
-    "orderableCount": 1
+    "orderableCount": 1,
+    "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41301"
   },
   {
     "model": "SiT7102",
@@ -2291,550 +2341,251 @@ export const officialProducts = [
   {
     "model": "DSA1001",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
+    "type": "石英振荡器",
     "url": "https://www.microchip.com/en-us/product/dsa1001",
-    "summary": "Microchip DSA1001",
+    "summary": "Automotive Low Power MEMS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSA1001-3-4-1.8V-3.3V-Low-Power-Precision-CMOS-Oscillators-for-Automotive-DS20005889A.pdf"
   },
   {
     "model": "DSA1101",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1101",
-    "summary": "Microchip DSA1101",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1101",
+    "summary": "Automotive Low jitter MEMS Oscillator, CMOS",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1101-21-05-25-Low-Jitter-CMOS-Oscillator-for-Automotive-DS20005890C.pdf"
   },
   {
     "model": "DSA1103",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1103",
-    "summary": "Microchip DSA1103",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1103",
+    "summary": "DSA11x3, Automotive Low Jitter MEMS Oscillator, LVDS Output",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1103-23-Low-Jitter-Precision-LVDS-Oscillator-for-Automotive-DS20005891.pdf"
   },
   {
     "model": "DSA1104",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1104",
-    "summary": "Microchip DSA1104",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1104",
+    "summary": "DSC1125",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1104-24-Low-Jitter-Precision-HCSL-Oscillator-for-Automotive-DS20005894A.pdf"
   },
   {
     "model": "DSA1105",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1105",
-    "summary": "Microchip DSA1105",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1105",
+    "summary": "Automotive Low jitter MEMS Oscillator, CMOS",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1101-21-05-25-Low-Jitter-CMOS-Oscillator-for-Automotive-DS20005890C.pdf"
   },
   {
     "model": "DSA1121",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1121",
-    "summary": "Microchip DSA1121",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1121",
+    "summary": "Automotive low jitter MEMS Oscillator, HCMOS Output,",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1101-21-05-25-Low-Jitter-CMOS-Oscillator-for-Automotive-DS20005890C.pdf"
   },
   {
     "model": "DSA1123",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1123",
-    "summary": "Microchip DSA1123",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1123",
+    "summary": "Automotive Low Jitter MEMS Oscillator, LVDS Output",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1103-23-Low-Jitter-Precision-LVDS-Oscillator-for-Automotive-DS20005891.pdf"
   },
   {
     "model": "DSA1124",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1124",
-    "summary": "Microchip DSA1124",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1124",
+    "summary": "Automotive Low Jitter MEMS Oscillator, HCSL Output",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1104-24-Low-Jitter-Precision-HCSL-Oscillator-for-Automotive-DS20005894A.pdf"
   },
   {
     "model": "DSA1125",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1125",
-    "summary": "Microchip DSA1125",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1125",
+    "summary": "Automotive Low jitter MEMS Oscillator, CMOS",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA1101-21-05-25-Low-Jitter-CMOS-Oscillator-for-Automotive-DS20005890C.pdf"
   },
   {
     "model": "DSA1200",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1200",
-    "summary": "Microchip DSA1200",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1200",
+    "summary": "High Performance Differential MEMS Oscillator for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA12x2-3-4-High-Performance-Differential-MEMS-Oscillators-for-Automotive-DS20006378.pdf"
   },
   {
     "model": "DSA1201",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1201",
-    "summary": "Microchip DSA1201",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1201",
+    "summary": "Low Jitter CMOS MEMS oscillator for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA12x1-High-Performance-CMOS-MEMS-Oscillator-for-Automotive-DS20006385.pdf"
   },
   {
     "model": "DSA1500",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa1500",
-    "summary": "Microchip DSA1500",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA1500",
+    "summary": "DSA1502/22/01/21/03/23/04/24/05/25",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA150x-DSA152x-Low-Power-Low-Jitter-CMOS-MEMS-Oscillators-for-Automotive-DS20006992.pdf"
   },
   {
     "model": "DSA2311",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa2311",
-    "summary": "Microchip DSA2311",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA2311",
+    "summary": "Automotive MEMS Clock Generator,  Dual LVCMOS outputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSA2311-Crystal-less-Configurable-Two-Output-Clock-Generator-for-Automotive-DS20005893A.pdf"
   },
   {
     "model": "DSA400",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa400",
-    "summary": "Microchip DSA400",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSA400",
+    "summary": "4-Output MEMS Clock Generator For Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA400-Configurable-Four-Output-Low-Jitter-Clock-Generator-for-Automotive-DS20006356.pdf"
   },
   {
     "model": "DSA504RT",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa504rt",
-    "summary": "Microchip DSA504RT",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSA504RT",
+    "summary": "Radiation-Tolerant Low-Power Low Jitter Six-output Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/AERO/ProductDocuments/DataSheets/Low-Power-Low-Jitter-Six-Output-Clock-Generator-for-Space-Applications-DS50004033.pdf"
   },
   {
     "model": "DSA505",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
+    "type": "时钟发生器",
     "url": "https://www.microchip.com/en-us/product/dsa505",
-    "summary": "Microchip DSA505",
+    "summary": "PCIe Gen 1-7 Clock-Tree-on-a-Chip for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA505-Low-Power-Low-Jitter-Six-Output-Clock-Generator-for-Automotive-Applications-DS20007125.pdf"
   },
   {
     "model": "DSA50X",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
+    "type": "时钟发生器",
     "url": "https://www.microchip.com/en-us/product/dsa50x",
-    "summary": "Microchip DSA50X",
+    "summary": "Crystal-Less  PCIe Gen 1-6 Clock-Tree-on-a-Chip for Automotive",
     "level": "型号页"
   },
   {
     "model": "DSA557-03",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa557-03",
-    "summary": "Microchip DSA557-03",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSA557-03",
+    "summary": "MEMS PCIe Clock Generator for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA557-03-04-05-Multiple-Output-MEMS-PCIe-Gen1-2-3-4-Clocks-for-Automotive-DS20006175.pdf"
   },
   {
     "model": "DSA557-04",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa557-04",
-    "summary": "Microchip DSA557-04",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSA557-04",
+    "summary": "MEMS PCIe Clock Generator for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA557-03-04-05-Multiple-Output-MEMS-PCIe-Gen1-2-3-4-Clocks-for-Automotive-DS20006175.pdf"
   },
   {
     "model": "DSA557-05",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa557-05",
-    "summary": "Microchip DSA557-05",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSA557-05",
+    "summary": "MEMS PCIe Clock Generator for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA557-03-04-05-Multiple-Output-MEMS-PCIe-Gen1-2-3-4-Clocks-for-Automotive-DS20006175.pdf"
   },
   {
     "model": "DSA6000",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa6000",
-    "summary": "Microchip DSA6000",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA6000",
+    "summary": "Ultra-low Power Automotive Grade MEMS Osc.",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA60xx-Ultra-Small-Low-Power-MEMS-Oscillator-for-Automotive-DS20006221.pdf"
   },
   {
     "model": "DSA6100",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa6100",
-    "summary": "Microchip DSA6100",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA6100",
+    "summary": "Ultra- small, Low Power Automotive Grade MEMS Osc.",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA61xx-Ultra-Small-Low-Power-MEMS-Oscillator-for-Automotive-DS20006222.pdf"
   },
   {
     "model": "DSA612",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa612",
-    "summary": "Microchip DSA612",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSA612",
+    "summary": "2-output Low Power MEMS Clock Generator for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA612-Two-Output-Low-Power-MEMS-Clock-Generator-for-Automotive-DS20006263A.pdf"
   },
   {
     "model": "DSA613",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa613",
-    "summary": "Microchip DSA613",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSA613",
+    "summary": "3-output MEMS Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA613-Three-Output-Low-Power-MEMS-Clock-Generator-for-Automotive-DS20006262A.pdf"
   },
   {
     "model": "DSA6300",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsa6300",
-    "summary": "Microchip DSA6300",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSA6300",
+    "summary": "Industry’s smallest and lowest-power spread spectrum MEMS oscillator for Automotive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSA63xx-Ultra-Small-Ultra-Low-Power-MEMS-Oscillator-with-Spread-Spectrum-for-Automotive-DS20006189.pdf"
   },
   {
-    "model": "DSB0.2A20-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb02a20-rectifier",
-    "summary": "Microchip DSB0.2A20-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB0.2A30-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb02a30-rectifier",
-    "summary": "Microchip DSB0.2A30-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB0.2A40-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb02a40-rectifier",
-    "summary": "Microchip DSB0.2A40-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB0.5A20-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb05a20-rectifier",
-    "summary": "Microchip DSB0.5A20-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB0.5A30-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb05a30-rectifier",
-    "summary": "Microchip DSB0.5A30-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB0.5A40-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb05a40-rectifier",
-    "summary": "Microchip DSB0.5A40-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB1A100-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb1a100-rectifier",
-    "summary": "Microchip DSB1A100-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB1A20-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb1a20-rectifier",
-    "summary": "Microchip DSB1A20-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB1A30-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb1a30-rectifier",
-    "summary": "Microchip DSB1A30-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB1A40-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb1a40-rectifier",
-    "summary": "Microchip DSB1A40-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB1A50-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb1a50-rectifier",
-    "summary": "Microchip DSB1A50-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB1A60-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb1a60-rectifier",
-    "summary": "Microchip DSB1A60-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB1A80-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb1a80-rectifier",
-    "summary": "Microchip DSB1A80-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB2810-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb2810-schottky-diode",
-    "summary": "Microchip DSB2810-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/LDS-0040_r4%2C+1N5711-12_1N6857-58_DSB2810_5712%2C+MIL-PRF-19500-444.pdf"
-  },
-  {
-    "model": "DSB3A20-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb3a20-rectifier",
-    "summary": "Microchip DSB3A20-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N5822-DSB5820-5822.pdf"
-  },
-  {
-    "model": "DSB3A30-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb3a30-rectifier",
-    "summary": "Microchip DSB3A30-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N5822-DSB5820-5822.pdf"
-  },
-  {
-    "model": "DSB3A40-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb3a40-rectifier",
-    "summary": "Microchip DSB3A40-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5712-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5712-schottky-diode",
-    "summary": "Microchip DSB5712-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5712-TR-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5712-tr-schottky-diode",
-    "summary": "Microchip DSB5712-TR-Schottky-Diode",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N5711-12_1N6857-58_DSB2810_DBS5712.pdf"
-  },
-  {
-    "model": "DSB5817-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5817-rectifier",
-    "summary": "Microchip DSB5817-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N6759-6761-5819-DSB1A20-100-DSB5817-18.pdf"
-  },
-  {
-    "model": "DSB5817-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5817-schottky-diode",
-    "summary": "Microchip DSB5817-Schottky-Diode",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1n5817.pdf"
-  },
-  {
-    "model": "DSB5817-TR-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5817-tr-schottky-diode",
-    "summary": "Microchip DSB5817-TR-Schottky-Diode",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1n5817.pdf"
-  },
-  {
-    "model": "DSB5818-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5818-rectifier",
-    "summary": "Microchip DSB5818-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N6759-6761-5819-DSB1A20-100-DSB5817-18.pdf"
-  },
-  {
-    "model": "DSB5818-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5818-schottky-diode",
-    "summary": "Microchip DSB5818-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5818-TR-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5818-tr-schottky-diode",
-    "summary": "Microchip DSB5818-TR-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5819-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5819-schottky-diode",
-    "summary": "Microchip DSB5819-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5819-TR-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5819-tr-schottky-diode",
-    "summary": "Microchip DSB5819-TR-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5820-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5820-rectifier",
-    "summary": "Microchip DSB5820-Rectifier",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5820-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5820-schottky-diode",
-    "summary": "Microchip DSB5820-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5821-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5821-rectifier",
-    "summary": "Microchip DSB5821-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N5822-DSB5820-5822.pdf"
-  },
-  {
-    "model": "DSB5821-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5821-schottky-diode",
-    "summary": "Microchip DSB5821-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5821-TR-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5821-tr-schottky-diode",
-    "summary": "Microchip DSB5821-TR-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5822-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5822-rectifier",
-    "summary": "Microchip DSB5822-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N5822-DSB5820-5822.pdf"
-  },
-  {
-    "model": "DSB5822-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5822-schottky-diode",
-    "summary": "Microchip DSB5822-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5822-TR-Schottky-Diode",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5822-tr-schottky-diode",
-    "summary": "Microchip DSB5822-TR-Schottky-Diode",
-    "level": "型号页"
-  },
-  {
-    "model": "DSB5A40-Rectifier",
-    "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsb5a40-rectifier",
-    "summary": "Microchip DSB5A40-Rectifier",
-    "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N700-02%2C+DSB5A20-DSB5A40.pdf"
-  },
-  {
     "model": "DSC1001",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1001",
-    "summary": "Microchip DSC1001",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1001",
+    "summary": "MEMS Oscillator, Low Power, -40C-85C, 25ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1001-3-4-1-8V-3-3V-Low-Power-Precision-CMOS-Oscillator-DS20005529.pdf"
   },
   {
     "model": "DSC1003",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1003",
-    "summary": "Microchip DSC1003",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1003",
+    "summary": "MEMS Oscillator, Low Power, -20C-70C, 50ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1001-3-4-1-8V-3-3V-Low-Power-Precision-CMOS-Oscillator-DS20005529.pdf"
   },
   {
     "model": "DSC1004",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1004",
-    "summary": "Microchip DSC1004",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1004",
+    "summary": "MEMS Oscillator, Low Power, -40C-85C, 25ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1001-3-4-1-8V-3-3V-Low-Power-Precision-CMOS-Oscillator-DS20005529.pdf"
   },
@@ -2843,132 +2594,133 @@ export const officialProducts = [
     "brand": "Microchip",
     "type": "MEMS 振荡器",
     "url": "https://www.microchip.com/en-us/product/dsc1033",
-    "summary": "Microchip DSC1033",
-    "level": "型号页"
+    "summary": "DSC1033",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DSC1033%20Datasheet%20MKQBPD0318091-7.pdf"
   },
   {
     "model": "DSC1101",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1101",
-    "summary": "Microchip DSC1101",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1101",
+    "summary": "MEMS Oscillator,  High Perf, Single CMOS Output, -40C-85C, 10ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1101-21-Low-Jitter-Precision-CMOS-Oscillator-DS20005613.pdf"
   },
   {
     "model": "DSC1102",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1102",
-    "summary": "Microchip DSC1102",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1102",
+    "summary": "MEMS Oscillator, Low Jitter, LVPECL Output, -40C-85C, 50ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1102-22-Low-Jitter-Precision-LVPECL-Oscillator-DS20006254.pdf"
   },
   {
     "model": "DSC1103",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1103",
-    "summary": "Microchip DSC1103",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1103",
+    "summary": "MEMS Oscillator, Low Jitter, LVDS Output, -40C-105C, 25ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1103-23-Low-Jitter-Precision-LVDS-Oscillator-DS20005745.pdf"
   },
   {
     "model": "DSC1104",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1104",
-    "summary": "Microchip DSC1104",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1104",
+    "summary": "MEMS Oscillator, Low Jitter, HCSL Output, -40C-105C, 25ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1104-24-Low-Jitter-Precision-HCSL-Oscillator-DS20005870.pdf"
   },
   {
     "model": "DSC1105",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1105",
-    "summary": "Microchip DSC1105",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1105",
+    "summary": "high performance MEMS based oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005869A.pdf"
   },
   {
     "model": "DSC1121",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1121",
-    "summary": "Microchip DSC1121",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1121",
+    "summary": "MEMS Oscillator, High Perf, Single CMOS Output, -20C-70C, 10ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1101-21-Low-Jitter-Precision-CMOS-Oscillator-DS20005613.pdf"
   },
   {
     "model": "DSC1122",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1122",
-    "summary": "Microchip DSC1122",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1122",
+    "summary": "MEMS Oscillator, High Perf, Single LVPECL Output, -40C-85C, 25ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1102-22-Low-Jitter-Precision-LVPECL-Oscillator-DS20006254.pdf"
   },
   {
     "model": "DSC1123",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1123",
-    "summary": "Microchip DSC1123",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1123",
+    "summary": "MEMS Oscillator, Low Jitter , LVDS Output, -40C-105C, 10ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1103-23-Low-Jitter-Precision-LVDS-Oscillator-DS20005745.pdf"
   },
   {
     "model": "DSC1124",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1124",
-    "summary": "Microchip DSC1124",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1124",
+    "summary": "MEMS Oscillator, Low Jitter, HCSL Output, -40C-105C, 25ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC1104-24-Low-Jitter-Precision-HCSL-Oscillator-DS20005870.pdf"
   },
   {
     "model": "DSC1125",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1125",
-    "summary": "Microchip DSC1125",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1125",
+    "summary": "high performance MEMS based oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005869A.pdf"
   },
   {
     "model": "DSC1200",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1200",
-    "summary": "Microchip DSC1200",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1200",
+    "summary": "DSC1202/12/22/03/13/23/04/14/24",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC12x2-3-4-High-Performance-Differential-MEMS-Oscillators-DS20006011.pdf"
   },
   {
     "model": "DSC1201",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1201",
-    "summary": "Microchip DSC1201",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1201",
+    "summary": "DSC1201/11/21",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC12x1-High-Performance-CMOS-MEMS-Oscillator-DS20006010.pdf"
   },
   {
     "model": "DSC1500",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc1500",
-    "summary": "Microchip DSC1500",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC1500",
+    "summary": "DSC1502/22/01/21/03/23/04/24/05/25",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC150X-DSC152X-Low-Power-Low-Jitter-MEMS-Oscillators-DS20006516.pdf"
   },
   {
     "model": "DSC2010",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2010",
-    "summary": "Microchip DSC2010",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC2010",
+    "summary": "Low Jitter MEMS oscillator with freq. select",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2010DatasheetMKQBPD12042601-2.pdf"
   },
@@ -2976,8 +2728,8 @@ export const officialProducts = [
     "model": "DSC2011",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2011",
-    "summary": "Microchip DSC2011",
+    "url": "https://www.microchip.com/en-us/product/DSC2011",
+    "summary": "Dual-output MEMS oscillator with freq. select",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2011DatasheetMKQBPD12042602-2.pdf"
   },
@@ -2985,176 +2737,192 @@ export const officialProducts = [
     "model": "DSC2022",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2022",
-    "summary": "Microchip DSC2022",
+    "url": "https://www.microchip.com/en-us/product/DSC2022",
+    "summary": "Dual LVPECL MEMS oscillator with Freq. Select",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2022DatasheetMKQBPD12042605-3.pdf"
   },
   {
     "model": "DSC2030",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2030",
-    "summary": "Microchip DSC2030",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2030",
+    "summary": "Low-Jitter Configurable LVDS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2030DatasheetMKQBPD12042606-2.pdf"
   },
   {
     "model": "DSC2031",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2031",
-    "summary": "Microchip DSC2031",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2031",
+    "summary": "Low-Jitter Configurable Dual LVDS-CMOS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2031DatasheetMKQBPD12042607-2.pdf"
   },
   {
     "model": "DSC2033",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2033",
-    "summary": "Microchip DSC2033",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2033",
+    "summary": "Low-Jitter Configurable Dual LVDS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2033DatasheetMKQBPD12042609-2.pdf"
   },
   {
     "model": "DSC2040",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2040",
-    "summary": "Microchip DSC2040",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2040",
+    "summary": "Low-Jitter Configurable HCSL Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2040DatasheetMKQBPD12042610-2.pdf"
   },
   {
     "model": "DSC2041",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2041",
-    "summary": "Microchip DSC2041",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2041",
+    "summary": "Low-Jitter Configurable Dual HCSL-CMOS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2041DatasheetMKQBPD12042611-2.pdf"
   },
   {
     "model": "DSC2042",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2042",
-    "summary": "Microchip DSC2042",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2042",
+    "summary": "Low-Jitter Configurable HCSL-LVPECL Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2042DatasheetMKQBPD12042612-2.pdf"
   },
   {
     "model": "DSC2044",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2044",
-    "summary": "Microchip DSC2044",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2044",
+    "summary": "Low-Jitter Configurable Dual HCSL Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2044DatasheetMKQBPD12042614-2.pdf"
   },
   {
     "model": "DSC2110",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2110",
-    "summary": "Microchip DSC2110",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC2110",
+    "summary": "Low-Jitter I2C Programmable LVCMOS MEMS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2110DSC2210DatasheetMKQBPD12050101.pdf"
   },
   {
     "model": "DSC2130",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2130",
-    "summary": "Microchip DSC2130",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC2130",
+    "summary": "Low-Jitter I2C Programmable LVDS MEMS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2110DSC2210DatasheetMKQBPD12050101.pdf"
   },
   {
     "model": "DSC2210",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2210",
-    "summary": "Microchip DSC2210",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC2210",
+    "summary": "Low-Jitter I2C/SPI Programmable LVCMOS Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2110DSC2210DatasheetMKQBPD12050101.pdf"
   },
   {
     "model": "DSC2211",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2211",
-    "summary": "Microchip DSC2211",
-    "level": "型号页"
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2211",
+    "summary": "Low-Jitter I2C/SPI Programmable Dual CMOS Ocillators",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DSC2111_DSC2211_Datasheet.pdf"
   },
   {
     "model": "DSC2222",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2222",
-    "summary": "Microchip DSC2222",
-    "level": "型号页"
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2222",
+    "summary": "Low-Jitter I2C/SPI Programmable Dual LVPECL Oscillator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DSC2122_DSC2222_Datasheet_2.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/DSC2122_DSC2222_Datasheet.pdf",
+        "title": "DSC2122_DSC2222_Datasheet"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/DSC2122_DSC2222_Datasheet_1.pdf",
+        "title": "DSC2122_DSC2222_Datasheet_1"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/DSC2122_DSC2222_Datasheet_2.pdf",
+        "title": "DSC2122_DSC2222_Datasheet_2"
+      }
+    ]
   },
   {
     "model": "DSC2233",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2233",
-    "summary": "Microchip DSC2233",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2233",
+    "summary": "MEMS Clock Generator,  -40C-85C, 25ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC2133_DSC2233_Datasheet.pdf"
   },
   {
     "model": "DSC2311",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc2311",
-    "summary": "Microchip DSC2311",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC2311",
+    "summary": "MEMS Clock Generator,  -20C-70C, 50ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005611A.pdf"
   },
   {
     "model": "DSC400",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc400",
-    "summary": "Microchip DSC400",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC400",
+    "summary": "MEMS Clock Generator, 4 Output",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC400-Configurable-Four-Output-Low-Jitter-Crystal-less-Clock-Generator-DS20005612.pdf"
   },
   {
     "model": "DSC50X",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc50x",
-    "summary": "Microchip DSC50X",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC50X",
+    "summary": "6-Output Crystal-Less PCIe Gen 1-6 Clock-Tree-On-A-Chip",
     "level": "型号页"
   },
   {
     "model": "DSC557-03",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc557-03",
-    "summary": "Microchip DSC557-03",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC557-03",
+    "summary": "MEMS PCIe Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC557-03-04-05-Multiple-Output-MEMS-PCIe-Gen1-2-3-4-Clock-Generators-DS20006691.pdf"
   },
   {
     "model": "DSC557-04",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc557-04",
-    "summary": "Microchip DSC557-04",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC557-04",
+    "summary": "MEMS PCIe Clock Generator,  -40C-85C, 50ppm",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC557-03-04-05-Multiple-Output-MEMS-PCIe-Gen1-2-3-4-Clock-Generators-DS20006691.pdf"
   },
   {
     "model": "DSC557-05",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc557-05",
-    "summary": "Microchip DSC557-05",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC557-05",
+    "summary": "MEMS PCIe Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC557-03-04-05-Multiple-Output-MEMS-PCIe-Gen1-2-3-4-Clock-Generators-DS20006691.pdf"
   },
@@ -3162,17 +2930,17 @@ export const officialProducts = [
     "model": "DSC6000",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6000",
-    "summary": "Microchip DSC6000",
+    "url": "https://www.microchip.com/en-us/product/DSC6000",
+    "summary": "Smallest Oscillator, Lowest Power MEMS oscillator, XO,",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC60XX-Ultra-Small-Ultra-Low-Power-MEMS-Oscillator-DS20005625.pdf"
   },
   {
     "model": "DSC6000B",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6000b",
-    "summary": "Microchip DSC6000B",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC6000B",
+    "summary": "Smallest Oscillator, Lowest Power MEMS oscillator, XO,",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC60xxB-Ultra-Small-Ultra-Low-Power-MEMS-Oscillator-DS20006133.pdf"
   },
@@ -3180,35 +2948,35 @@ export const officialProducts = [
     "model": "DSC6100",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6100",
-    "summary": "Microchip DSC6100",
+    "url": "https://www.microchip.com/en-us/product/DSC6100",
+    "summary": "Smallest Oscillator, Lowest Power MEMS oscillator, XO,",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC61XX-Ultra-Small-Ultra-Low-Power-MEMS-Oscillator-DS20005624.pdf"
   },
   {
     "model": "DSC6100B",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6100b",
-    "summary": "Microchip DSC6100B",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC6100B",
+    "summary": "Smallest Oscillator, Lowest Power MEMS oscillator, XO,",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC61xxB-Ultra-Small-Ultra-Low-Power-MEMS-Oscillator-DS20006155.pdf"
   },
   {
     "model": "DSC612",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc612",
-    "summary": "Microchip DSC612",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC612",
+    "summary": "2-output Any-Rate MEMS Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DSC612-Two-Output-Ultra-Low-Power-MEMS-Clock-Generator-DS20006023A.pdf"
   },
   {
     "model": "DSC613",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc613",
-    "summary": "Microchip DSC613",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/DSC613",
+    "summary": "3-output MEMS Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC613-Three-Output-Ultra-Low-Power-MEMS-Clock-Generator-DS20006024.pdf"
   },
@@ -3216,17 +2984,17 @@ export const officialProducts = [
     "model": "DSC6300",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6300",
-    "summary": "Microchip DSC6300",
+    "url": "https://www.microchip.com/en-us/product/DSC6300",
+    "summary": "Industry’s smallest and lowest-power spread spectrum MEMS oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005808A.pdf"
   },
   {
     "model": "DSC6300B",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6300b",
-    "summary": "Microchip DSC6300B",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC6300B",
+    "summary": "Industry’s smallest and lowest-power spread spectrum MEMS oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/DSC63xxB-Ultra-Small-Ultra-Low-Power-MEMS-Oscillator-with-Spread-Spectrum-DS20006154.pdf"
   },
@@ -3234,8 +3002,8 @@ export const officialProducts = [
     "model": "DSC6301",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6301",
-    "summary": "Microchip DSC6301",
+    "url": "https://www.microchip.com/en-us/product/DSC6301",
+    "summary": "Industry’s smallest and lowest-power spread spectrum MEMS oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005808A.pdf"
   },
@@ -3243,8 +3011,8 @@ export const officialProducts = [
     "model": "DSC6302",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6302",
-    "summary": "Microchip DSC6302",
+    "url": "https://www.microchip.com/en-us/product/DSC6302",
+    "summary": "Industry’s smallest and lowest-power spread spectrum MEMS oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005808A.pdf"
   },
@@ -3252,8 +3020,8 @@ export const officialProducts = [
     "model": "DSC6311",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6311",
-    "summary": "Microchip DSC6311",
+    "url": "https://www.microchip.com/en-us/product/DSC6311",
+    "summary": "Industry’s smallest and lowest-power spread spectrum MEMS oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005808A.pdf"
   },
@@ -3261,18 +3029,19 @@ export const officialProducts = [
     "model": "DSC6331",
     "brand": "Microchip",
     "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc6331",
-    "summary": "Microchip DSC6331",
+    "url": "https://www.microchip.com/en-us/product/DSC6331",
+    "summary": "Industry’s smallest and lowest-power spread spectrum MEMS oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005808A.pdf"
   },
   {
     "model": "DSC8001",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/dsc8001",
-    "summary": "Microchip DSC8001",
-    "level": "型号页"
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/DSC8001",
+    "summary": "Programmable MEMS based CMOS oscillator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DSC8001%20Datasheet%20MKQBPD09011003-2.pdf"
   },
   {
     "model": "PL102-10",
@@ -3296,8 +3065,8 @@ export const officialProducts = [
     "model": "PL130-05",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl130-05",
-    "summary": "Microchip PL130-05",
+    "url": "https://www.microchip.com/en-us/product/PL130-05",
+    "summary": "High Speed Translator Buffer to PECL (Enable Low)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL130-05.pdf"
   },
@@ -3314,8 +3083,8 @@ export const officialProducts = [
     "model": "PL130-08",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl130-08",
-    "summary": "Microchip PL130-08",
+    "url": "https://www.microchip.com/en-us/product/PL130-08",
+    "summary": "High Speed Translator Buffer to PECL",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PLL130-08.pdf"
   },
@@ -3323,62 +3092,62 @@ export const officialProducts = [
     "model": "PL130-09",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl130-09",
-    "summary": "Microchip PL130-09",
+    "url": "https://www.microchip.com/en-us/product/PL130-09",
+    "summary": "High Speed Translator Inverting Buffer to LVDS",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PL130-09-High-Speed-Translator-Buffer-to-LVDS-DS20006427A.pdf"
   },
   {
     "model": "PL133-21",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl133-21",
-    "summary": "Microchip PL133-21",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/PL133-21",
+    "summary": "2-Output 1 to 150 to MHz Inverting LVCMOS Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PL133-21-Low-Power-1.62V-to-3.63V-1-2-Inverting-Fanout-Buffer-IC-DS20006309B.pdf"
   },
   {
     "model": "PL133-27",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl133-27",
-    "summary": "Microchip PL133-27",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/PL133-27",
+    "summary": "2-Output DC to MHz Inverting CMOS Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PL133-27-Low-Power-1-62V-to-3-63V-1-2-Inverting-Fanout-Buffer-IC-DS20006429.pdf"
   },
   {
     "model": "PL133-37",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl133-37",
-    "summary": "Microchip PL133-37",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/PL133-37",
+    "summary": "Low-Power, 1MHz to 150MHz, 1:3 Inverting Fanout Buffer  1.8-3.3V",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PL133-37-Low-Power-1-62V-to-3-63V-1MHz-to-150MHz-Inverting-1-3-Fanout-Buffer-IC-DS20006403A.pdf"
   },
   {
     "model": "PL133-47",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl133-47",
-    "summary": "Microchip PL133-47",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/PL133-47",
+    "summary": "4 Output CMOS Buffer - Industrial Grade",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PL133-47-Low-Power-DC-to-160MHz-1-to-4-Fanout-Buffer-IC-DS20007034.pdf"
   },
   {
     "model": "PL133-67",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl133-67",
-    "summary": "Microchip PL133-67",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/PL133-67",
+    "summary": "1:6 Low Skew Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PL133-67-Low-Power-DC-to-160MHz-1-to-6-Fanout-Buffer-IC-DS20007035.pdf"
   },
   {
     "model": "PL133-97",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl133-97",
-    "summary": "Microchip PL133-97",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/PL133-97",
+    "summary": "9-Output CMOS Buffer in QFN Package",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PL133-97-Low-Power-DC-to-160MHz-1-to-9-Fanout-Buffer-IC-DS20007036.pdf"
   },
@@ -3394,9 +3163,9 @@ export const officialProducts = [
   {
     "model": "PL138-48",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl138-48",
-    "summary": "Microchip PL138-48",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/PL138-48",
+    "summary": "Low Skew 1:4 LVPECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005543B.pdf"
   },
@@ -3405,61 +3174,61 @@ export const officialProducts = [
     "brand": "Microchip",
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/pl360b",
-    "summary": "Microchip PL360B",
+    "summary": "PL360B",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL360-Data-Sheet-DS70005364C.pdf"
   },
   {
     "model": "PL502-00",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl502-00",
-    "summary": "Microchip PL502-00",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/PL502-00",
+    "summary": "12 to 25MHz Crystal Input, 12 to 200MHz LVCMOS Output VCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL502-00.pdf"
   },
   {
     "model": "PL502-30",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl502-30",
-    "summary": "Microchip PL502-30",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/PL502-30",
+    "summary": "12 to 25MHz Crystal Input, 750kHz to 800MHz LVCMOS, LVPECL or LVDS Output VCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL502-30.pdf"
   },
   {
     "model": "PL520-00",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl520-00",
-    "summary": "Microchip PL520-00",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/PL520-00",
+    "summary": "Low Phase Noise VCXO (9.5-65MHz)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL520-00.pdf"
   },
   {
     "model": "PL520-20",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl520-20",
-    "summary": "Microchip PL520-20",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/PL520-20",
+    "summary": "Low Phase Noise VCXO (for 100-200MHz Fundamental Crystals)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL520-20.pdf"
   },
   {
     "model": "PL520-30",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl520-30",
-    "summary": "Microchip PL520-30",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/PL520-30",
+    "summary": "PECL and LVDS Low Phase Noise VCXO (for 65-130MHz Fund Xtal)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL520-30.pdf"
   },
   {
     "model": "PL520-80",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl520-80",
-    "summary": "Microchip PL520-80",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/PL520-80",
+    "summary": "Low Phase Noise VCXO (9.5-65MHz)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL520-80.pdf"
   },
@@ -3476,24 +3245,24 @@ export const officialProducts = [
     "model": "PL602-00",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl602-00",
-    "summary": "Microchip PL602-00",
+    "url": "https://www.microchip.com/en-us/product/PL602-00",
+    "summary": "Multiplier XO IC Die for 12 to 25MHz Parallel Resonant Crystals",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL602-00.pdf"
   },
   {
     "model": "PL602-21",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl602-21",
-    "summary": "Microchip PL602-21",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL602-21",
+    "summary": "HCSL Compatible Clock Generator for PCI Express",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL602-XX.pdf"
   },
   {
     "model": "PL602033",
     "brand": "Microchip",
-    "type": "时钟器件",
+    "type": "时钟发生器",
     "url": "https://www.microchip.com/en-us/product/pl602033",
     "summary": "Microchip PL602033",
     "level": "型号页",
@@ -3502,27 +3271,27 @@ export const officialProducts = [
   {
     "model": "PL602041",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl602041",
-    "summary": "Microchip PL602041",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL602041",
+    "summary": "4-Outputs, Ultra-Low Jitter, PCIe Clock",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL602041.pdf"
   },
   {
     "model": "PL602081",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl602081",
-    "summary": "Microchip PL602081",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL602081",
+    "summary": "8-Outputs, Ultra-Low Jitter, PCIe Clock",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL60208X.pdf"
   },
   {
     "model": "PL607041",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl607041",
-    "summary": "Microchip PL607041",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL607041",
+    "summary": "4-Output PCIe Clock with EMI",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL607041.pdf"
   },
@@ -3530,16 +3299,17 @@ export const officialProducts = [
     "model": "PL610",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl610",
-    "summary": "Microchip PL610",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/PL610",
+    "summary": "high performance general purpose clock",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL610-6X.pdf"
   },
   {
     "model": "PL611-01",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl611-01",
-    "summary": "Microchip PL611-01",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL611-01",
+    "summary": "PicoPLL Programmable Clock",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL611-01.pdf"
   },
@@ -3547,17 +3317,17 @@ export const officialProducts = [
     "model": "PL611S-02",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl611s-02",
-    "summary": "Microchip PL611S-02",
+    "url": "https://www.microchip.com/en-us/product/PL611S-02",
+    "summary": "1.8V-3.3V PicoPLL™ Programmable Clock",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005670A.pdf"
   },
   {
     "model": "PL611S-19",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl611s-19",
-    "summary": "Microchip PL611S-19",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL611s-19",
+    "summary": "Programmable Clock",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL611s-19.pdf"
   },
@@ -3574,8 +3344,8 @@ export const officialProducts = [
     "model": "PL620-00",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl620-00",
-    "summary": "Microchip PL620-00",
+    "url": "https://www.microchip.com/en-us/product/PL620-00",
+    "summary": "Low Phase Noise XO with Multipliers",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL620-00.pdf"
   },
@@ -3583,8 +3353,8 @@ export const officialProducts = [
     "model": "PL620-20",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl620-20",
-    "summary": "Microchip PL620-20",
+    "url": "https://www.microchip.com/en-us/product/PL620-20",
+    "summary": "Low Phase Noise XO (for HF Fund. And 3rd O.T.)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL620-20.pdf"
   },
@@ -3592,8 +3362,8 @@ export const officialProducts = [
     "model": "PL620-21",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl620-21",
-    "summary": "Microchip PL620-21",
+    "url": "https://www.microchip.com/en-us/product/PL620-21",
+    "summary": "Low Phase Noise XO (for HF Fund. and 3rd O.T.)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL620-21.pdf"
   },
@@ -3601,8 +3371,8 @@ export const officialProducts = [
     "model": "PL620-30",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl620-30",
-    "summary": "Microchip PL620-30",
+    "url": "https://www.microchip.com/en-us/product/PL620-30",
+    "summary": "LVPECL/ LVDS Low Phase Noise XO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL620-30.pdf"
   },
@@ -3610,26 +3380,26 @@ export const officialProducts = [
     "model": "PL620-80",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl620-80",
-    "summary": "Microchip PL620-80",
+    "url": "https://www.microchip.com/en-us/product/PL620-80",
+    "summary": "19 - 65MHz in, 9.5 – 65MHz out",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL620-80.pdf"
   },
   {
     "model": "PL671-01",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl671-01",
-    "summary": "Microchip PL671-01",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL671-01",
+    "summary": "Programmable 10 - 40MHz Crystal or 1 - 200MHz Reference Clock Input, Up to 3 Pro",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL671-01.pdf"
   },
   {
     "model": "PL902",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/pl902",
-    "summary": "Microchip PL902",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/PL902",
+    "summary": "3 Output JitterBlocker",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL902xxx.pdf"
   },
@@ -3647,7 +3417,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e101",
     "summary": "Microchip SY100E101",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e101.pdf"
   },
   {
     "model": "SY100E104",
@@ -3655,7 +3426,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e104",
     "summary": "Microchip SY100E104",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e104.pdf"
   },
   {
     "model": "SY100E107",
@@ -3663,7 +3435,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e107",
     "summary": "Microchip SY100E107",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e107.pdf"
   },
   {
     "model": "SY100E111",
@@ -3671,7 +3444,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e111",
     "summary": "Microchip SY100E111",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e111.pdf"
   },
   {
     "model": "SY100E111A",
@@ -3679,7 +3453,22 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e111a",
     "summary": "Microchip SY100E111A",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e111.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e111.pdf",
+        "title": "SY10/100E111 -   1:9 Differential Clock Driver With Enable"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy10-100e111a-l.pdf",
+        "title": "SY10/100E111A/L - 5V/3.3V 1:9 Differential Clock Driver (without Enable)"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e111ae-le.pdf",
+        "title": "SY10/100E111AE/L E- 5V/3.3V 1:9 Differential Clock Driver (without Enable)"
+      }
+    ]
   },
   {
     "model": "SY100E112",
@@ -3687,7 +3476,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e112",
     "summary": "Microchip SY100E112",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e112.pdf"
   },
   {
     "model": "SY100E116",
@@ -3695,7 +3485,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e116",
     "summary": "Microchip SY100E116",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e116.pdf"
   },
   {
     "model": "SY100E122",
@@ -3703,7 +3494,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e122",
     "summary": "Microchip SY100E122",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e122.pdf"
   },
   {
     "model": "SY100E136",
@@ -3711,7 +3503,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e136",
     "summary": "Microchip SY100E136",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e136.pdf"
   },
   {
     "model": "SY100E137",
@@ -3719,7 +3512,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e137",
     "summary": "Microchip SY100E137",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e137.pdf"
   },
   {
     "model": "SY100E141",
@@ -3727,7 +3521,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e141",
     "summary": "Microchip SY100E141",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e141.pdf"
   },
   {
     "model": "SY100E157",
@@ -3743,14 +3538,15 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e166",
     "summary": "Microchip SY100E166",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e166.pdf"
   },
   {
     "model": "SY100E222L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100e222l",
-    "summary": "Microchip SY100E222L",
+    "url": "https://www.microchip.com/en-us/product/SY100E222L",
+    "summary": "1:15 LVPECL Fanout w/ divide-by 1, 2 Dividers",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100e222l.pdf"
   },
@@ -3768,7 +3564,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100e404",
     "summary": "Microchip SY100E404",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e404.pdf"
   },
   {
     "model": "SY100E452",
@@ -3784,7 +3581,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100el01",
     "summary": "Microchip SY100EL01",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el01.pdf"
   },
   {
     "model": "SY100EL04",
@@ -3792,7 +3590,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100el04",
     "summary": "Microchip SY100EL04",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el04.pdf"
   },
   {
     "model": "SY100EL05",
@@ -3800,7 +3599,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100el05",
     "summary": "Microchip SY100EL05",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el05.pdf"
   },
   {
     "model": "SY100EL07",
@@ -3808,7 +3608,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100el07",
     "summary": "Microchip SY100EL07",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el07.pdf"
   },
   {
     "model": "SY100EL12",
@@ -3816,14 +3617,15 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100el12",
     "summary": "Microchip SY100EL12",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el12.pdf"
   },
   {
     "model": "SY100EL15L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el15l",
-    "summary": "Microchip SY100EL15L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY100EL15L",
+    "summary": "3.3V 1:4 Clock Distribution",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy10-100el15l.pdf"
   },
@@ -3831,8 +3633,8 @@ export const officialProducts = [
     "model": "SY100EL16V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el16v",
-    "summary": "Microchip SY100EL16V",
+    "url": "https://www.microchip.com/en-us/product/SY100EL16V",
+    "summary": "5V/3.3V ECL Differential Receive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EL16V-5V-3.3V-ECL-Differential-Receiver-DS20006115B.pdf"
   },
@@ -3840,8 +3642,8 @@ export const officialProducts = [
     "model": "SY100EL16VS",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el16vs",
-    "summary": "Microchip SY100EL16VS",
+    "url": "https://www.microchip.com/en-us/product/SY100EL16VS",
+    "summary": "Variable Output Swing Differential Receiver",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100EL16VS-3.3V-5V-Variable-Output-Swing-Differential-Receiver-DS20006240A.pdf"
   },
@@ -3849,8 +3651,8 @@ export const officialProducts = [
     "model": "SY100EL17",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el17",
-    "summary": "Microchip SY100EL17",
+    "url": "https://www.microchip.com/en-us/product/SY100EL17",
+    "summary": "Quad Differential Receiver",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100el17v.pdf"
   },
@@ -3858,8 +3660,8 @@ export const officialProducts = [
     "model": "SY100EL29",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el29",
-    "summary": "Microchip SY100EL29",
+    "url": "https://www.microchip.com/en-us/product/SY100EL29",
+    "summary": "3.3V/5V Dual Diff Data and Clock D Flip-Flop with S/R",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EL29V-5V-3.3V-Dual-Differential-Data-and-Clock-D-Flip-Flop-DS20006241A.pdf"
   },
@@ -3875,8 +3677,8 @@ export const officialProducts = [
     "model": "SY100EL32V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el32v",
-    "summary": "Microchip SY100EL32V",
+    "url": "https://www.microchip.com/en-us/product/SY100EL32V",
+    "summary": "5V/3.3V ECL Divide by 4 Divider",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EL32V-5V-3.3V-ECL-by2-Divider-DS20006083B.pdf"
   },
@@ -3902,8 +3704,8 @@ export const officialProducts = [
     "model": "SY100EL52",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el52",
-    "summary": "Microchip SY100EL52",
+    "url": "https://www.microchip.com/en-us/product/SY100EL52",
+    "summary": "Differential Data and Clock D Flip-Flop",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100EL52-5V-ECL-Differential-Data-and-Clock-D-Flip-Flop-DS20006066A.pdf"
   },
@@ -3911,8 +3713,8 @@ export const officialProducts = [
     "model": "SY100EL56V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el56v",
-    "summary": "Microchip SY100EL56V",
+    "url": "https://www.microchip.com/en-us/product/SY100EL56V",
+    "summary": "3.3V/5V Dual Differential 2:1 Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100EL56V-5V-3.3V-Dual-Differential-2-1-Multiplexer-DS20006242A.pdf"
   },
@@ -3945,8 +3747,8 @@ export const officialProducts = [
     "model": "SY100EL91L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100el91l",
-    "summary": "Microchip SY100EL91L",
+    "url": "https://www.microchip.com/en-us/product/SY100EL91L",
+    "summary": "3.3V Triple LVPECL-to-ECL Translators",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100el91l.pdf"
   },
@@ -3963,8 +3765,8 @@ export const officialProducts = [
     "model": "SY100ELT21L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100elt21l",
-    "summary": "Microchip SY100ELT21L",
+    "url": "https://www.microchip.com/en-us/product/SY100ELT21L",
+    "summary": "Differential PECL-to-TTL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100ELT21L-3-3V-Differential-LVPECL-to-LVTTL-Translator-DS20006213A.pdf"
   },
@@ -3972,8 +3774,8 @@ export const officialProducts = [
     "model": "SY100ELT22",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100elt22",
-    "summary": "Microchip SY100ELT22",
+    "url": "https://www.microchip.com/en-us/product/SY100ELT22",
+    "summary": "3.3V Dual TTL-to-Differential PECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100ELT22-Dual-TTL-to-Differental-PECL-Translator-DS20005996A.pdf"
   },
@@ -3981,8 +3783,8 @@ export const officialProducts = [
     "model": "SY100ELT23",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100elt23",
-    "summary": "Microchip SY100ELT23",
+    "url": "https://www.microchip.com/en-us/product/SY100ELT23",
+    "summary": "3.3V Dual Differential PECL-to- TTL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100ELT23-Dual-Differential-PECL-to-TTL-Translator-DS20006235A.pdf"
   },
@@ -3990,8 +3792,8 @@ export const officialProducts = [
     "model": "SY100ELT23L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100elt23l",
-    "summary": "Microchip SY100ELT23L",
+    "url": "https://www.microchip.com/en-us/product/SY100ELT23L",
+    "summary": "3.3V Ultrasmall Dual LVTTL-to-LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100ELT23L-3.3V-Dual-Differential-LVPECL-to-LVTTL-Translator-DS20006236B.pdf"
   },
@@ -3999,8 +3801,8 @@ export const officialProducts = [
     "model": "SY100ELT25",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100elt25",
-    "summary": "Microchip SY100ELT25",
+    "url": "https://www.microchip.com/en-us/product/SY100ELT25",
+    "summary": "Dual Diff ECL to TTL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100elt25.pdf"
   },
@@ -4010,23 +3812,24 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100elt98",
     "summary": "Microchip SY100ELT98",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy100elt982.pdf"
   },
   {
     "model": "SY100EP111",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep111",
-    "summary": "Microchip SY100EP111",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY100EP111",
+    "summary": "2.5V/3.3V 1:10 Differential LVPECL/LVECL/HSTL Clock Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EP111U-2.5V-3.3V-1-10-Differential-LVPECL-LVECL-HSTL-Clock-Driver-DS20006840.pdf"
   },
   {
     "model": "SY100EP11U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep11u",
-    "summary": "Microchip SY100EP11U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY100EP11U",
+    "summary": "2.5-5V 1:2 PECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EP11U-2.5V-3.3V-5V-1-2-Differential-PECL-LVPECL-ECL-Fanout-Buffer-DS20006778.pdf"
   },
@@ -4036,23 +3839,24 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100ep14au",
     "summary": "Microchip SY100EP14AU",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy100ep14au.pdf"
   },
   {
     "model": "SY100EP14U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep14u",
-    "summary": "Microchip SY100EP14U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY100EP14U",
+    "summary": "2.5V-5V 1:5 PECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EP14U-2.5V-3.3V-5V-1-to-5-LVPECL-PECL-ECL-HSTL-2-GHz-Clock-Driver-with-2-to-1-Differential-Input-MUX-DS20006842.pdf"
   },
   {
     "model": "SY100EP15V",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep15v",
-    "summary": "Microchip SY100EP15V",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY100EP15V",
+    "summary": "PECL/ECL 1:4 precision fanout buffer with a 2:1 mux",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100ep15v.pdf"
   },
@@ -4060,8 +3864,8 @@ export const officialProducts = [
     "model": "SY100EP195",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep195",
-    "summary": "Microchip SY100EP195",
+    "url": "https://www.microchip.com/en-us/product/SY100EP195",
+    "summary": "3.3V/5V 1.6 GHz Programmable Delay Line",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100EP195V-3-3V-5V-1-6GHz-Programmable-Delay-DS20006194A.pdf"
   },
@@ -4069,8 +3873,8 @@ export const officialProducts = [
     "model": "SY100EP196",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep196",
-    "summary": "Microchip SY100EP196",
+    "url": "https://www.microchip.com/en-us/product/SY100EP196",
+    "summary": "3.3V/5V 2.5 GHz Programmable Delay Line w/Fine Tune",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EP196V-3.3V-5V-2.5GHz-Programmable-Delay-Chip-with-Fine-Tune-Control-DS20006520A.pdf"
   },
@@ -4080,14 +3884,25 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100ep210",
     "summary": "Microchip SY100EP210",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100ep210u.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy10ep89v.pdf",
+        "title": "SY10EP89V_new.pmd"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100ep210u.pdf",
+        "title": "SY100EP210U - 2.5V/3.3V DUAL 1:5 DIFFERENTIAL LVECL/LVPECL/HSTL CLOCK DRIVER"
+      }
+    ]
   },
   {
     "model": "SY100EP56",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep56",
-    "summary": "Microchip SY100EP56",
+    "url": "https://www.microchip.com/en-us/product/SY100EP56",
+    "summary": "3.3V/5V Dual Differential 2:1 Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100ep56v.pdf"
   },
@@ -4095,8 +3910,8 @@ export const officialProducts = [
     "model": "SY100EP57",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ep57",
-    "summary": "Microchip SY100EP57",
+    "url": "https://www.microchip.com/en-us/product/SY100EP57",
+    "summary": "3.3V/5V Differential 4:1 Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100ep57v.pdf"
   },
@@ -4104,8 +3919,8 @@ export const officialProducts = [
     "model": "SY100EPT20",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ept20",
-    "summary": "Microchip SY100EPT20",
+    "url": "https://www.microchip.com/en-us/product/SY100EPT20",
+    "summary": "3.3V/5V LVTTL/LVCMOS-to-Differential LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100EPT20V-3.3V-5V-LVTTL-LVCMOS-to-Differential-LVPECL-Translator-DS20006245A.pdf"
   },
@@ -4113,8 +3928,8 @@ export const officialProducts = [
     "model": "SY100EPT21",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ept21",
-    "summary": "Microchip SY100EPT21",
+    "url": "https://www.microchip.com/en-us/product/SY100EPT21",
+    "summary": "single, differential LVPECL-to-LVTTL translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100EPT21L.pdf"
   },
@@ -4122,8 +3937,8 @@ export const officialProducts = [
     "model": "SY100EPT22V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ept22v",
-    "summary": "Microchip SY100EPT22V",
+    "url": "https://www.microchip.com/en-us/product/SY100EPT22V",
+    "summary": "3.3V/5V Dual LVTTL/LVCMOS-to-Differential LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100ept22v.pdf"
   },
@@ -4131,8 +3946,8 @@ export const officialProducts = [
     "model": "SY100EPT23",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100ept23",
-    "summary": "Microchip SY100EPT23",
+    "url": "https://www.microchip.com/en-us/product/SY100EPT23",
+    "summary": "dual, differential LVPECL-to-LVTTL translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy100ept23l.pdf"
   },
@@ -4150,7 +3965,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100h641",
     "summary": "Microchip SY100H641",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100h641.pdf"
   },
   {
     "model": "SY100H641L",
@@ -4183,7 +3999,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100s304",
     "summary": "Microchip SY100S304",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy100s304.pdf"
   },
   {
     "model": "SY100S307",
@@ -4191,15 +4008,17 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100s307",
     "summary": "Microchip SY100S307",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy100s307.pdf"
   },
   {
     "model": "SY100S314",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100s314",
-    "summary": "Microchip SY100S314",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY100S314",
+    "summary": "Quint Differential Line Receiver",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy100s314.pdf"
   },
   {
     "model": "SY100S322",
@@ -4207,7 +4026,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy100s322",
     "summary": "Microchip SY100S322",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy100s322.pdf"
   },
   {
     "model": "SY100S331",
@@ -4237,8 +4057,8 @@ export const officialProducts = [
     "model": "SY100S834L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy100s834l",
-    "summary": "Microchip SY100S834L",
+    "url": "https://www.microchip.com/en-us/product/SY100S834L",
+    "summary": "(÷1, 2, 4) or (÷2, 4, 8) Clock Generation",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY100S834L-3.3V-2-4-8-Clock-Generation-Chip-DS20006353A.pdf"
   },
@@ -4248,7 +4068,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e016",
     "summary": "Microchip SY10E016",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e016.pdf"
   },
   {
     "model": "SY10E101",
@@ -4256,7 +4077,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e101",
     "summary": "Microchip SY10E101",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e101.pdf"
   },
   {
     "model": "SY10E104",
@@ -4264,7 +4086,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e104",
     "summary": "Microchip SY10E104",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e104.pdf"
   },
   {
     "model": "SY10E107",
@@ -4272,7 +4095,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e107",
     "summary": "Microchip SY10E107",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e107.pdf"
   },
   {
     "model": "SY10E112",
@@ -4280,7 +4104,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e112",
     "summary": "Microchip SY10E112",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e112.pdf"
   },
   {
     "model": "SY10E116",
@@ -4288,7 +4113,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e116",
     "summary": "Microchip SY10E116",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e116.pdf"
   },
   {
     "model": "SY10E122",
@@ -4296,7 +4122,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e122",
     "summary": "Microchip SY10E122",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e122.pdf"
   },
   {
     "model": "SY10E131",
@@ -4312,7 +4139,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10e137",
     "summary": "Microchip SY10E137",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100e137.pdf"
   },
   {
     "model": "SY10EL01",
@@ -4320,7 +4148,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10el01",
     "summary": "Microchip SY10EL01",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el01.pdf"
   },
   {
     "model": "SY10EL04",
@@ -4328,7 +4157,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10el04",
     "summary": "Microchip SY10EL04",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el04.pdf"
   },
   {
     "model": "SY10EL07",
@@ -4336,15 +4166,17 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10el07",
     "summary": "Microchip SY10EL07",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100el07.pdf"
   },
   {
     "model": "SY10EL1189",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy10el1189",
-    "summary": "Microchip SY10EL1189",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY10EL1189",
+    "summary": "Fiberchannel port bypass circuit",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10el1189.pdf"
   },
   {
     "model": "SY10EL31",
@@ -4386,7 +4218,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10el89",
     "summary": "Microchip SY10EL89",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10el89.pdf"
   },
   {
     "model": "SY10EP01",
@@ -4401,8 +4234,8 @@ export const officialProducts = [
     "model": "SY10EP05V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy10ep05v",
-    "summary": "Microchip SY10EP05V",
+    "url": "https://www.microchip.com/en-us/product/SY10EP05V",
+    "summary": "3.3V/5V 4-input OR/NOR",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY10EP05V-3.3V-5V-ECL-Differential-AND-NAND-DS20006252A.pdf"
   },
@@ -4418,9 +4251,9 @@ export const officialProducts = [
   {
     "model": "SY10EP11U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy10ep11u",
-    "summary": "Microchip SY10EP11U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY10EP11U",
+    "summary": "2.5-5V 1:2 PECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy10-100ep11u.pdf"
   },
@@ -4437,8 +4270,8 @@ export const officialProducts = [
     "model": "SY10EP51",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy10ep51",
-    "summary": "Microchip SY10EP51",
+    "url": "https://www.microchip.com/en-us/product/SY10EP51",
+    "summary": "3.3V/5V Data and Differential Clock D Flip Flop with Reset",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy10ep51v.pdf"
   },
@@ -4446,8 +4279,8 @@ export const officialProducts = [
     "model": "SY10EP51V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy10ep51v",
-    "summary": "Microchip SY10EP51V",
+    "url": "https://www.microchip.com/en-us/product/SY10EP51V",
+    "summary": "3.3V/5V Data and Differential Clock D Flip Flop with Reset",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy10ep51v.pdf"
   },
@@ -4455,8 +4288,8 @@ export const officialProducts = [
     "model": "SY10EP89",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy10ep89",
-    "summary": "Microchip SY10EP89",
+    "url": "https://www.microchip.com/en-us/product/SY10EP89",
+    "summary": "3.3V/5V Coaxial Cable Driver",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy10ep89v.pdf"
   },
@@ -4472,8 +4305,8 @@ export const officialProducts = [
     "model": "SY10EPT23L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy10ept23l",
-    "summary": "Microchip SY10EPT23L",
+    "url": "https://www.microchip.com/en-us/product/SY10EPT23L",
+    "summary": "High Speed Communication - Transceivers",
     "level": "型号页"
   },
   {
@@ -4490,7 +4323,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy10h641",
     "summary": "Microchip SY10H641",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy10-100h641.pdf"
   },
   {
     "model": "SY10H842",
@@ -4504,8 +4338,8 @@ export const officialProducts = [
     "model": "SY54016AR",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy54016ar",
-    "summary": "Microchip SY54016AR",
+    "url": "https://www.microchip.com/en-us/product/SY54016AR",
+    "summary": "Low Voltage 1.2V/1.8V CML Differential Line Driver/Receiver 3.2Gbps, 3.2GHz",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy54016ar.pdf"
   },
@@ -4513,16 +4347,27 @@ export const officialProducts = [
     "model": "SY54017A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy54017a",
-    "summary": "Microchip SY54017A",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY54017A",
+    "summary": "1.2/1.8V Low Voltage CML 2:1 MUX",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy54017ar.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy54017ar.pdf",
+        "title": "SY54017AR Data Sheet"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy54017r.pdf",
+        "title": "SY54017R Data Sheet"
+      }
+    ]
   },
   {
     "model": "SY54020R",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy54020r",
-    "summary": "Microchip SY54020R",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY54020R",
+    "summary": "Low Voltage CML 1:4 Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy54020r.pdf"
   },
@@ -4530,9 +4375,10 @@ export const officialProducts = [
     "model": "SY54023A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy54023a",
-    "summary": "Microchip SY54023A",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY54023A",
+    "summary": "1.2/1.8V Low Voltage CML 2x2 Crosspoint Switch",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy54023ar.pdf"
   },
   {
     "model": "SY55851A",
@@ -4547,8 +4393,8 @@ export const officialProducts = [
     "model": "SY55852U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy55852u",
-    "summary": "Microchip SY55852U",
+    "url": "https://www.microchip.com/en-us/product/SY55852U",
+    "summary": "2.5Gbps D-Flip Flop",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy55852u.pdf"
   },
@@ -4556,8 +4402,8 @@ export const officialProducts = [
     "model": "SY55854U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy55854u",
-    "summary": "Microchip SY55854U",
+    "url": "https://www.microchip.com/en-us/product/SY55854U",
+    "summary": "Precision 3Gbps 2x2 CML Crosspoint Switch",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy55854u.pdf"
   },
@@ -4565,8 +4411,8 @@ export const officialProducts = [
     "model": "SY55855V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy55855v",
-    "summary": "Microchip SY55855V",
+    "url": "https://www.microchip.com/en-us/product/SY55855V",
+    "summary": "LVDS translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy55855v.pdf"
   },
@@ -4583,8 +4429,8 @@ export const officialProducts = [
     "model": "SY55857L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy55857l",
-    "summary": "Microchip SY55857L",
+    "url": "https://www.microchip.com/en-us/product/SY55857L",
+    "summary": "Dual 2-5 GHz Any Input to LV PECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY55857L-3.3V-2.5Gbps-Any-Input-to-LVPECL-Dual-Translator-DS20006853.pdf"
   },
@@ -4592,8 +4438,8 @@ export const officialProducts = [
     "model": "SY55858U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy55858u",
-    "summary": "Microchip SY55858U",
+    "url": "https://www.microchip.com/en-us/product/SY55858U",
+    "summary": "Precision 3Gbps 2x2 CML Crosspoint Switch",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy55858u.pdf"
   },
@@ -4601,17 +4447,17 @@ export const officialProducts = [
     "model": "SY55859L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy55859l",
-    "summary": "Microchip SY55859L",
+    "url": "https://www.microchip.com/en-us/product/SY55859L",
+    "summary": "Dual 2x2 CML Crosspoint Switch",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy55859l.pdf"
   },
   {
     "model": "SY56011R",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56011r",
-    "summary": "Microchip SY56011R",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY56011R",
+    "summary": "Low Voltage CML 1:2 Fanout w/ EQ",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY56011R-Low-Voltage-1.2V-1.8V-2.5V-CML-1-2-Fanout-Buffer-6.4Gbps-with-Equalization-DS20006167A.pdf"
   },
@@ -4619,8 +4465,8 @@ export const officialProducts = [
     "model": "SY56016R",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56016r",
-    "summary": "Microchip SY56016R",
+    "url": "https://www.microchip.com/en-us/product/SY56016R",
+    "summary": "1.2/1.8/2.5V Low Voltage CML Line Driver/Receiver w/ EQ",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy56016r.pdf"
   },
@@ -4628,27 +4474,28 @@ export const officialProducts = [
     "model": "SY56017R",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56017r",
-    "summary": "Microchip SY56017R",
+    "url": "https://www.microchip.com/en-us/product/SY56017R",
+    "summary": "1.2/1.8V Low Voltage CML 2:1 MUX w/ EQ",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY56017R-Low-Voltage-1.2V-1.8V-2.5V-CML2-1-MUX-6.4Gbps-with-Equalization-DS20006320A.pdf"
   },
   {
     "model": "SY56020R",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56020r",
-    "summary": "Microchip SY56020R",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY56020R",
+    "summary": "1.2/1.8/2.5V LV CML 1:4 Fanout w/ Equalization",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy56020r.pdf"
   },
   {
     "model": "SY56020XR",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56020xr",
-    "summary": "Microchip SY56020XR",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY56020XR",
+    "summary": "1.2/1.8/2.5V LV CML 1:4 Fanout w/ Equalization",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy56020xr.pdf"
   },
   {
     "model": "SY56023R",
@@ -4663,25 +4510,28 @@ export const officialProducts = [
     "model": "SY56028XR",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56028xr",
-    "summary": "Microchip SY56028XR",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY56028XR",
+    "summary": "1.2/1.8/2.5V LV CML 4:1 MUX w/ Equalization",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy56028xr.pdf"
   },
   {
     "model": "SY56034AR",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56034ar",
-    "summary": "Microchip SY56034AR",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY56034AR",
+    "summary": "LV CML 2x2 Crosspoint w/ 6 outputs & w/o EQ",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy56034ar.pdf"
   },
   {
     "model": "SY56040A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56040a",
-    "summary": "Microchip SY56040A",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY56040A",
+    "summary": "LV CML 4x4 Crosspoint w/o EQ",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy56040ar.pdf"
   },
   {
     "model": "SY56216R",
@@ -4696,34 +4546,35 @@ export const officialProducts = [
     "model": "SY56572XR",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy56572xr",
-    "summary": "Microchip SY56572XR",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY56572XR",
+    "summary": "1.2/1.8/2.5V LV CML 4:1 MUX w/ Equalization",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy56572xr.pdf"
   },
   {
     "model": "SY58011U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58011u",
-    "summary": "Microchip SY58011U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58011U",
+    "summary": "Ultra High Speed 1:2 CML Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58011U-7-GHz-1-to-2-CML-Fanout-Buffer-Translator-with-Internal-I-O-Termination-Precision-Edge-DS20006864.pdf"
   },
   {
     "model": "SY58012U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58012u",
-    "summary": "Microchip SY58012U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58012U",
+    "summary": "Ultra High Speed 1:2 800mV LVPECL Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58012U-5GHz-1-2-LVPECL-Fanout-Buffer-Translator-with-Internal-Input-Termination-DS20006319B.pdf"
   },
   {
     "model": "SY58013U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58013u",
-    "summary": "Microchip SY58013U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58013U",
+    "summary": "Ultra High Speed 1:2 400mV LVPECL Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58013u.pdf"
   },
@@ -4731,8 +4582,8 @@ export const officialProducts = [
     "model": "SY58016L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58016l",
-    "summary": "Microchip SY58016L",
+    "url": "https://www.microchip.com/en-us/product/SY58016L",
+    "summary": "3.3V 10Gbps Diff Line Receiver",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58016l.pdf"
   },
@@ -4740,8 +4591,8 @@ export const officialProducts = [
     "model": "SY58017U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58017u",
-    "summary": "Microchip SY58017U",
+    "url": "https://www.microchip.com/en-us/product/SY58017U",
+    "summary": "Ultra High Speed 2:1 CML Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58017u.pdf"
   },
@@ -4749,8 +4600,8 @@ export const officialProducts = [
     "model": "SY58018U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58018u",
-    "summary": "Microchip SY58018U",
+    "url": "https://www.microchip.com/en-us/product/SY58018U",
+    "summary": "Ultra High Speed 2:1 800mV LVPECL Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58018U-Ultra-Precision-Differential-LVPECL-2-1-MUX-DS20006286A.pdf"
   },
@@ -4758,35 +4609,35 @@ export const officialProducts = [
     "model": "SY58019U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58019u",
-    "summary": "Microchip SY58019U",
+    "url": "https://www.microchip.com/en-us/product/SY58019U",
+    "summary": "Ultra High Speed 2:1 400mV LVPECL Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58019u.pdf"
   },
   {
     "model": "SY58020U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58020u",
-    "summary": "Microchip SY58020U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58020U",
+    "summary": "Ultra High Speed 1:4 CML Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58020U-6-GHz-1-to-4-CML-Fanout-Buffer-Translator-with-Internal-IO-Termination-DS20006872.pdf"
   },
   {
     "model": "SY58021U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58021u",
-    "summary": "Microchip SY58021U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58021U",
+    "summary": "Ultra High Speed 1:4 800mV LVPECL Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58021U-4GHz-1-4-LVPECL-Fanout-Buffer-Translator-with-Internal-Termination-DS20006822.pdf"
   },
   {
     "model": "SY58022U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58022u",
-    "summary": "Microchip SY58022U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58022U",
+    "summary": "Ultra High Speed 1:4 400mV LVPECL Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58022U-5.5GHz-1-4-Fanout-Buffer-Translator-DS20006800.pdf"
   },
@@ -4794,8 +4645,8 @@ export const officialProducts = [
     "model": "SY58023U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58023u",
-    "summary": "Microchip SY58023U",
+    "url": "https://www.microchip.com/en-us/product/SY58023U",
+    "summary": "Ultra-Precision 2x2 CML Crosspoint Switch",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58023u.pdf"
   },
@@ -4803,8 +4654,8 @@ export const officialProducts = [
     "model": "SY58024U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58024u",
-    "summary": "Microchip SY58024U",
+    "url": "https://www.microchip.com/en-us/product/SY58024U",
+    "summary": "Ultra-Precision Dual 2x2 CML Crosspoint Switch",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58024u.pdf"
   },
@@ -4812,8 +4663,8 @@ export const officialProducts = [
     "model": "SY58025U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58025u",
-    "summary": "Microchip SY58025U",
+    "url": "https://www.microchip.com/en-us/product/SY58025U",
+    "summary": "10.7Gbps Dual 2:1 CML Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58025u.pdf"
   },
@@ -4821,8 +4672,8 @@ export const officialProducts = [
     "model": "SY58026U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58026u",
-    "summary": "Microchip SY58026U",
+    "url": "https://www.microchip.com/en-us/product/SY58026U",
+    "summary": "10.7Gbps Dual 2:1 800mV LVPECL Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58026u.pdf"
   },
@@ -4839,8 +4690,8 @@ export const officialProducts = [
     "model": "SY58028U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58028u",
-    "summary": "Microchip SY58028U",
+    "url": "https://www.microchip.com/en-us/product/SY58028U",
+    "summary": "10.7Gbps 4:1 CML Multiplexer w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58028u.pdf"
   },
@@ -4848,8 +4699,8 @@ export const officialProducts = [
     "model": "SY58029U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58029u",
-    "summary": "Microchip SY58029U",
+    "url": "https://www.microchip.com/en-us/product/SY58029U",
+    "summary": "5Gbps 4:1 800mV LVPECL Multiplexer w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58029u.pdf"
   },
@@ -4857,62 +4708,62 @@ export const officialProducts = [
     "model": "SY58030U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58030u",
-    "summary": "Microchip SY58030U",
+    "url": "https://www.microchip.com/en-us/product/SY58030U",
+    "summary": "10.7Gbps 4:1 400mV LVPECL Multiplexer w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58030u.pdf"
   },
   {
     "model": "SY58031U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58031u",
-    "summary": "Microchip SY58031U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58031U",
+    "summary": "Ultra High Speed 1:8 CML Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58031u.pdf"
   },
   {
     "model": "SY58032U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58032u",
-    "summary": "Microchip SY58032U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58032U",
+    "summary": "Ultra High Speed 1:8 800mV LVPECL Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58032U-Ultra-Precision-1-to-8-Fanout-Buffer-with-LVPECL-Outputs-and-Internal-Termination-Precision-Edge-DS20006845.pdf"
   },
   {
     "model": "SY58033U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58033u",
-    "summary": "Microchip SY58033U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58033U",
+    "summary": "Ultra High Speed 1:8 400mV LVPECL Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58033u.pdf"
   },
   {
     "model": "SY58034U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58034u",
-    "summary": "Microchip SY58034U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58034U",
+    "summary": "Ultra High Speed 1:6 CML Fanout Buffer/Translator w/ 2:1 MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58034u.pdf"
   },
   {
     "model": "SY58035U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58035u",
-    "summary": "Microchip SY58035U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58035U",
+    "summary": "Ultra High Speed 1:6 LVPECL Fanout Buffer/Translator w/ 2:1 Mux",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58035u.pdf"
   },
   {
     "model": "SY58036U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58036u",
-    "summary": "Microchip SY58036U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58036U",
+    "summary": "Ultra High Speed 1:6 400mV LVPECL Fanout Buffer/Translator w/ 2:1 Mux",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58036u.pdf"
   },
@@ -4920,8 +4771,8 @@ export const officialProducts = [
     "model": "SY58037U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58037u",
-    "summary": "Microchip SY58037U",
+    "url": "https://www.microchip.com/en-us/product/SY58037U",
+    "summary": "5Gbps 8:1 CML Multiplexer w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58037u.pdf"
   },
@@ -4929,8 +4780,8 @@ export const officialProducts = [
     "model": "SY58038U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58038u",
-    "summary": "Microchip SY58038U",
+    "url": "https://www.microchip.com/en-us/product/SY58038U",
+    "summary": "5Gbps 8:1 LVPECL Multiplexer w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58038u.pdf"
   },
@@ -4938,8 +4789,8 @@ export const officialProducts = [
     "model": "SY58040U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58040u",
-    "summary": "Microchip SY58040U",
+    "url": "https://www.microchip.com/en-us/product/SY58040U",
+    "summary": "5Gbps 4x4 CML Crosspoint Switch",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58040u.pdf"
   },
@@ -4949,7 +4800,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy58051au",
     "summary": "Microchip SY58051AU",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/SY58051AU.pdf"
   },
   {
     "model": "SY58052AU",
@@ -4957,14 +4809,15 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy58052au",
     "summary": "Microchip SY58052AU",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/SY58052AU.pdf"
   },
   {
     "model": "SY58600U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58600u",
-    "summary": "Microchip SY58600U",
+    "url": "https://www.microchip.com/en-us/product/SY58600U",
+    "summary": "Ultra-small, ultra-Low jitter CML Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58600u.pdf"
   },
@@ -4972,8 +4825,8 @@ export const officialProducts = [
     "model": "SY58601U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58601u",
-    "summary": "Microchip SY58601U",
+    "url": "https://www.microchip.com/en-us/product/SY58601U",
+    "summary": "Ultra-small, ultra-Low jitter LVPECL Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58601u.pdf"
   },
@@ -4990,8 +4843,8 @@ export const officialProducts = [
     "model": "SY58603U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58603u",
-    "summary": "Microchip SY58603U",
+    "url": "https://www.microchip.com/en-us/product/SY58603U",
+    "summary": "4.25Gbps CML Buffer w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58603u.pdf"
   },
@@ -4999,8 +4852,8 @@ export const officialProducts = [
     "model": "SY58604U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58604u",
-    "summary": "Microchip SY58604U",
+    "url": "https://www.microchip.com/en-us/product/SY58604U",
+    "summary": "4.25Gbps LVPECL Buffer w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58604u.pdf"
   },
@@ -5008,35 +4861,35 @@ export const officialProducts = [
     "model": "SY58605U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58605u",
-    "summary": "Microchip SY58605U",
+    "url": "https://www.microchip.com/en-us/product/SY58605U",
+    "summary": "3.2Gbps LVDS Buffer w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58605u.pdf"
   },
   {
     "model": "SY58606U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58606u",
-    "summary": "Microchip SY58606U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58606U",
+    "summary": "4.25Gbps 1:2 LVPECL Fanout Buffer w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY58606U-4-25Gbps-Precision-1-2-CML-Fanout-Buffer-DS20006199A.pdf"
   },
   {
     "model": "SY58607U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58607u",
-    "summary": "Microchip SY58607U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58607U",
+    "summary": "3.2Gbps 1:2 LVDS Fanout Buffer w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY58607U-3-2Gbps-Precision-1-2-LVPECL-Fanout-Buffer-DS20006227A.pdf"
   },
   {
     "model": "SY58608U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58608u",
-    "summary": "Microchip SY58608U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY58608U",
+    "summary": "4.25Gbps 2:1 LVPECL Multiplexer w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY58608U-3-point-2Gbps-Precision-1-2-LVDS-Fanout-Buffer-DS20005605A.pdf"
   },
@@ -5044,8 +4897,8 @@ export const officialProducts = [
     "model": "SY58609U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58609u",
-    "summary": "Microchip SY58609U",
+    "url": "https://www.microchip.com/en-us/product/SY58609U",
+    "summary": "4.25Gbps 2:1 CML Mux w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY58609U-4.25-Gbps-Precision-CML-2-to-1-MUX-with-Internal-Termination-and-Fail-Safe-Input-DS20006873.pdf"
   },
@@ -5053,8 +4906,8 @@ export const officialProducts = [
     "model": "SY58610U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58610u",
-    "summary": "Microchip SY58610U",
+    "url": "https://www.microchip.com/en-us/product/SY58610U",
+    "summary": "4.25Gbps 2:1 LVPECL Mux w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58610u.pdf"
   },
@@ -5062,8 +4915,8 @@ export const officialProducts = [
     "model": "SY58611U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58611u",
-    "summary": "Microchip SY58611U",
+    "url": "https://www.microchip.com/en-us/product/SY58611U",
+    "summary": "3.2Gbps 2:1 LVDS Mux w/ FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58611u.pdf"
   },
@@ -5071,8 +4924,8 @@ export const officialProducts = [
     "model": "SY58620L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58620l",
-    "summary": "Microchip SY58620L",
+    "url": "https://www.microchip.com/en-us/product/SY58620L",
+    "summary": "4.25Gbps Transceiver w/ CML Outputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58620l.pdf"
   },
@@ -5080,8 +4933,8 @@ export const officialProducts = [
     "model": "SY58621L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58621l",
-    "summary": "Microchip SY58621L",
+    "url": "https://www.microchip.com/en-us/product/SY58621L",
+    "summary": "4.25Gbps Transceiver w/ CML/LVPECL Outputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58621l.pdf"
   },
@@ -5089,8 +4942,8 @@ export const officialProducts = [
     "model": "SY58626",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy58626",
-    "summary": "Microchip SY58626",
+    "url": "https://www.microchip.com/en-us/product/SY58626",
+    "summary": "6.4Gbps Transmitter w/ Pre-emphasis",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy58626l.pdf"
   },
@@ -5107,79 +4960,80 @@ export const officialProducts = [
     "model": "SY69753AL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy69753al",
-    "summary": "Microchip SY69753AL",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY69753AL",
+    "summary": "3.3V 155 Mbps CDR",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy69753al.pdf"
   },
   {
     "model": "SY75572L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75572l",
-    "summary": "Microchip SY75572L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75572L",
+    "summary": "2-Output HCSL PCIe Buffer With Hi Drive",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75572L-267MHz-1-2-3.3V-HCSL-LVDS-Fanout-Buffer-DS20006669.pdf"
   },
   {
     "model": "SY75576L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75576l",
-    "summary": "Microchip SY75576L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75576L",
+    "summary": "1:4 HCSL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY75576L.pdf"
   },
   {
     "model": "SY75578L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75578l",
-    "summary": "Microchip SY75578L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75578L",
+    "summary": "1:8 HCSL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY75578L.pdf"
   },
   {
     "model": "SY75602",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75602",
-    "summary": "Microchip SY75602",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75602",
+    "summary": "Ultra-Low Additive Jitter PCIe 2 Outputs LP-HCSL PCIe Gen 7 Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75602A-02B-03A-03B-04A-04B-2-4-Outputs-Ultra-Low-Additive-Jitter-PCI-Express-Clock-Buffers-DS20006508.pdf"
   },
   {
     "model": "SY75603",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75603",
-    "summary": "Microchip SY75603",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75603",
+    "summary": "Ultra-Low Additive Jitter, 2 Outputs LP-HCSL PCIe Gen 7 Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75602A-02B-03A-03B-04A-04B-2-4-Outputs-Ultra-Low-Additive-Jitter-PCI-Express-Clock-Buffers-DS20006508.pdf"
   },
   {
     "model": "SY75604",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75604",
-    "summary": "Microchip SY75604",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75604",
+    "summary": "Ultra-Low Additive Jitter PCIe 4 Outputs LP-HCSL with per output enable control",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75602A-02B-03A-03B-04A-04B-2-4-Outputs-Ultra-Low-Additive-Jitter-PCI-Express-Clock-Buffers-DS20006508.pdf"
   },
   {
     "model": "SY75608",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75608",
-    "summary": "Microchip SY75608",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75608",
+    "summary": "8 Outputs Ultra-Low Additive Jitter PCIe Gen7 LP-HCSL with per output enable control",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75608-612-8-or-12-Output-Ultra-Low-Additive-Jitter-PCI-Express-Clock-Buffer-DS20006363.pdf"
   },
   {
     "model": "SY75612",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75612",
-    "summary": "Microchip SY75612",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY75612",
+    "summary": "12 Outputs Ultra-Low Additive Jitter PCIe Gen7 LP-HCSL with per output enable control",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75608-612-8-or-12-Output-Ultra-Low-Additive-Jitter-PCI-Express-Clock-Buffer-DS20006363.pdf"
   },
@@ -5187,24 +5041,24 @@ export const officialProducts = [
     "model": "SY75702",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75702",
-    "summary": "Microchip SY75702",
+    "url": "https://www.microchip.com/en-us/product/SY75702",
+    "summary": "Ultra--Low Additive Jitter LVCMOS Clock Buffer",
     "level": "型号页"
   },
   {
     "model": "SY75705",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75705",
-    "summary": "Microchip SY75705",
+    "url": "https://www.microchip.com/en-us/product/SY75705",
+    "summary": "SY75701/03/04/05 Ultra-Low Additive Jitter LVCMOS Clock Buffer",
     "level": "型号页"
   },
   {
     "model": "SY75707",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75707",
-    "summary": "Microchip SY75707",
+    "url": "https://www.microchip.com/en-us/product/SY75707",
+    "summary": "Ultra--Low Additive Jitter Differential input to LVCMOS buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75707-Ultra-Low-Additive-Jitter-Differential-Input-to-Two-1.2V-to-1.8V-Output-LVCMOS-Buffer-DS20007132.pdf"
   },
@@ -5212,16 +5066,16 @@ export const officialProducts = [
     "model": "SY75709",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75709",
-    "summary": "Microchip SY75709",
+    "url": "https://www.microchip.com/en-us/product/SY75709",
+    "summary": "SY75706/08/09 Ultra-Low Additive Jitter Differential input to LVCMOS buffers",
     "level": "型号页"
   },
   {
     "model": "SY75712",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75712",
-    "summary": "Microchip SY75712",
+    "url": "https://www.microchip.com/en-us/product/SY75712",
+    "summary": "Ultra-Low Additive Jitter LVCMOS Clock Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75712-14-2-or-4-Outputs-Ultra-Low-Additive-Jitter-12V-to-18V-LVCMOS-Clock-Buffers-DS20007045.pdf"
   },
@@ -5229,8 +5083,8 @@ export const officialProducts = [
     "model": "SY75714",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy75714",
-    "summary": "Microchip SY75714",
+    "url": "https://www.microchip.com/en-us/product/SY75714",
+    "summary": "Ultra-Low Additive Jitter LVCMOS Clock Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY75712-14-2-or-4-Outputs-Ultra-Low-Additive-Jitter-12V-to-18V-LVCMOS-Clock-Buffers-DS20007045.pdf"
   },
@@ -5238,8 +5092,8 @@ export const officialProducts = [
     "model": "SY84113BU",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy84113bu",
-    "summary": "Microchip SY84113BU",
+    "url": "https://www.microchip.com/en-us/product/SY84113BU",
+    "summary": "2.5V 1.25Gbps Limiting Post Amplifier w/ Wide LOS Range",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy84113bu.pdf"
   },
@@ -5247,8 +5101,8 @@ export const officialProducts = [
     "model": "SY84782U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy84782u",
-    "summary": "Microchip SY84782U",
+    "url": "https://www.microchip.com/en-us/product/SY84782U",
+    "summary": "2.5V 1.25Gbps Laser Diode Driver",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY84782U-Low-Power-2-5V-1-25-Gbps-FP-DFB-Laser-Diode-Driver-DS20007157.pdf"
   },
@@ -5256,8 +5110,8 @@ export const officialProducts = [
     "model": "SY87700",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy87700",
-    "summary": "Microchip SY87700",
+    "url": "https://www.microchip.com/en-us/product/SY87700",
+    "summary": "Low-Power, 3.3V, 32Mbps to 208Mbps AnyRate® Clock and Data Recovery",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY87700AL-Low-Power-3.3V-32Mbps-to-208Mbps-AnyRate-Clock-and-Data-Recovery-DS20006628A.pdf"
   },
@@ -5265,15 +5119,15 @@ export const officialProducts = [
     "model": "SY87701A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy87701a",
-    "summary": "Microchip SY87701A",
+    "url": "https://www.microchip.com/en-us/product/SY87701A",
+    "summary": "3.3V Any Rate 28-1300 Mbps CDR",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY87701AL-3-3V-28-Mbps-to-1-3-Gbps-AnyRate-Clock-and-Data-Recovery-DS20006927.pdf"
   },
   {
     "model": "SY87729L",
     "brand": "Microchip",
-    "type": "时钟器件",
+    "type": "时钟发生器",
     "url": "https://www.microchip.com/en-us/product/sy87729l",
     "summary": "Microchip SY87729L",
     "level": "型号页",
@@ -5285,7 +5139,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy88022a",
     "summary": "Microchip SY88022A",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/SY88022AL.pdf"
   },
   {
     "model": "SY88053CL",
@@ -5293,7 +5148,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy88053cl",
     "summary": "Microchip SY88053CL",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/SY88053CL.pdf"
   },
   {
     "model": "SY88063CL",
@@ -5301,7 +5157,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy88063cl",
     "summary": "Microchip SY88063CL",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/SY88063CL.pdf"
   },
   {
     "model": "SY88073L",
@@ -5325,8 +5182,8 @@ export const officialProducts = [
     "model": "SY88147DL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88147dl",
-    "summary": "Microchip SY88147DL",
+    "url": "https://www.microchip.com/en-us/product/SY88147DL",
+    "summary": "3.3V, 1.25 Gbps PECL Post Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88147dl.pdf"
   },
@@ -5334,8 +5191,8 @@ export const officialProducts = [
     "model": "SY88149CL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88149cl",
-    "summary": "Microchip SY88149CL",
+    "url": "https://www.microchip.com/en-us/product/SY88149CL",
+    "summary": "3.3V, 1.25Gbps PECL Limiting Post Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88149cl.pdf"
   },
@@ -5343,8 +5200,8 @@ export const officialProducts = [
     "model": "SY88149HAL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88149hal",
-    "summary": "Microchip SY88149HAL",
+    "url": "https://www.microchip.com/en-us/product/SY88149HAL",
+    "summary": "1.25Gbps GPON Burst Mode Limiting Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY88149HAL.pdf"
   },
@@ -5352,8 +5209,8 @@ export const officialProducts = [
     "model": "SY88149ND",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88149nd",
-    "summary": "Microchip SY88149ND",
+    "url": "https://www.microchip.com/en-us/product/SY88149ND",
+    "summary": "1.25Gbps GPON Burst Mode Limiting Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY88149NDL.pdf"
   },
@@ -5361,8 +5218,8 @@ export const officialProducts = [
     "model": "SY88303BL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88303bl",
-    "summary": "Microchip SY88303BL",
+    "url": "https://www.microchip.com/en-us/product/SY88303BL",
+    "summary": "3.3V 155-3200 Mbps CML Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88303bl.pdf"
   },
@@ -5387,8 +5244,8 @@ export const officialProducts = [
     "model": "SY88349ND",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88349nd",
-    "summary": "Microchip SY88349ND",
+    "url": "https://www.microchip.com/en-us/product/SY88349ND",
+    "summary": "2.5Gbps GPON Burst Mode Limting Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY88349NDL.pdf"
   },
@@ -5398,14 +5255,15 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy88353bl",
     "summary": "Microchip SY88353BL",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy88353bl.pdf"
   },
   {
     "model": "SY88403BL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88403bl",
-    "summary": "Microchip SY88403BL",
+    "url": "https://www.microchip.com/en-us/product/SY88403BL",
+    "summary": "3.3V 155-4,250Mbps CML Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88403bl.pdf"
   },
@@ -5413,8 +5271,8 @@ export const officialProducts = [
     "model": "SY88422L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88422l",
-    "summary": "Microchip SY88422L",
+    "url": "https://www.microchip.com/en-us/product/SY88422L",
+    "summary": "4.25 Gbps LDD with Bias and Monitor Functions",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88422l.pdf"
   },
@@ -5422,9 +5280,10 @@ export const officialProducts = [
     "model": "SY88713V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88713v",
-    "summary": "Microchip SY88713V",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY88713V",
+    "summary": "x",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy88713v.pdf"
   },
   {
     "model": "SY88773V",
@@ -5439,16 +5298,17 @@ export const officialProducts = [
     "model": "SY88793V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88793v",
-    "summary": "Microchip SY88793V",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY88793V",
+    "summary": "x",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy88793v.pdf"
   },
   {
     "model": "SY88803V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88803v",
-    "summary": "Microchip SY88803V",
+    "url": "https://www.microchip.com/en-us/product/SY88803V",
+    "summary": "3.3V/5V 155Mbps PECL Post Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88803v.pdf"
   },
@@ -5456,8 +5316,8 @@ export const officialProducts = [
     "model": "SY88822V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88822v",
-    "summary": "Microchip SY88822V",
+    "url": "https://www.microchip.com/en-us/product/SY88822V",
+    "summary": "3.3V-5V 1.25 Gbps 25 mA LDD",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88822v.pdf"
   },
@@ -5465,8 +5325,8 @@ export const officialProducts = [
     "model": "SY88903AL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88903al",
-    "summary": "Microchip SY88903AL",
+    "url": "https://www.microchip.com/en-us/product/SY88903AL",
+    "summary": "3.3V 1.25Gbps  PECL Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88903al.pdf"
   },
@@ -5474,8 +5334,8 @@ export const officialProducts = [
     "model": "SY88903V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88903v",
-    "summary": "Microchip SY88903V",
+    "url": "https://www.microchip.com/en-us/product/SY88903V",
+    "summary": "3.3V-5.0V 1.25Gbps  PECL Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88903v.pdf"
   },
@@ -5483,9 +5343,10 @@ export const officialProducts = [
     "model": "SY88913V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88913v",
-    "summary": "Microchip SY88913V",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/SY88913V",
+    "summary": "x",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy88913v.pdf"
   },
   {
     "model": "SY88922V",
@@ -5500,8 +5361,8 @@ export const officialProducts = [
     "model": "SY88923AV",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88923av",
-    "summary": "Microchip SY88923AV",
+    "url": "https://www.microchip.com/en-us/product/SY88923AV",
+    "summary": "5V/3.3V 3.2Gbps High-Speed Limiting Post Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88923av.pdf"
   },
@@ -5509,8 +5370,8 @@ export const officialProducts = [
     "model": "SY88927V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88927v",
-    "summary": "Microchip SY88927V",
+    "url": "https://www.microchip.com/en-us/product/SY88927V",
+    "summary": "3.3V-5V 2.5Gbps  PECL Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88927v.pdf"
   },
@@ -5518,8 +5379,8 @@ export const officialProducts = [
     "model": "SY88932L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88932l",
-    "summary": "Microchip SY88932L",
+    "url": "https://www.microchip.com/en-us/product/SY88932L",
+    "summary": "3.3V 4.5 Gbps AC coupled",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88932l.pdf"
   },
@@ -5527,8 +5388,8 @@ export const officialProducts = [
     "model": "SY88933AL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88933al",
-    "summary": "Microchip SY88933AL",
+    "url": "https://www.microchip.com/en-us/product/SY88933AL",
+    "summary": "3.3V 1.25Gbps  PECL Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88933al.pdf"
   },
@@ -5536,8 +5397,8 @@ export const officialProducts = [
     "model": "SY88933V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88933v",
-    "summary": "Microchip SY88933V",
+    "url": "https://www.microchip.com/en-us/product/SY88933V",
+    "summary": "3.3V-5.0V 1.25Gbps  PECL Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88933v.pdf"
   },
@@ -5545,8 +5406,8 @@ export const officialProducts = [
     "model": "SY88943V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88943v",
-    "summary": "Microchip SY88943V",
+    "url": "https://www.microchip.com/en-us/product/SY88943V",
+    "summary": "3.3V-5V 2.5Gbps  PECL Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88943v.pdf"
   },
@@ -5554,8 +5415,8 @@ export const officialProducts = [
     "model": "SY88982L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88982l",
-    "summary": "Microchip SY88982L",
+    "url": "https://www.microchip.com/en-us/product/SY88982L",
+    "summary": "3.3V 0.155-2.5Gbps DC coupled LDD",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88982l.pdf"
   },
@@ -5563,8 +5424,8 @@ export const officialProducts = [
     "model": "SY88992L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88992l",
-    "summary": "Microchip SY88992L",
+    "url": "https://www.microchip.com/en-us/product/SY88992L",
+    "summary": "3.3V 4.25 Gbps VCSEL driver with Peaking",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88992l.pdf"
   },
@@ -5572,8 +5433,8 @@ export const officialProducts = [
     "model": "SY88993AL",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88993al",
-    "summary": "Microchip SY88993AL",
+    "url": "https://www.microchip.com/en-us/product/SY88993AL",
+    "summary": "3.3V-5V 3.2 Gbps High-Speed Limiting Post Amplifier w/ High Input Sensitivity",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88993al.pdf"
   },
@@ -5581,26 +5442,26 @@ export const officialProducts = [
     "model": "SY88993AV",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy88993av",
-    "summary": "Microchip SY88993AV",
+    "url": "https://www.microchip.com/en-us/product/SY88993AV",
+    "summary": "3.3V-5V 3.2 Gbps CML Post Amp",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/sy88993av.pdf"
   },
   {
     "model": "SY89112U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89112u",
-    "summary": "Microchip SY89112U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89112U",
+    "summary": "1:12 LVPECL Fanout w/ 2:1 MUX Input",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89112U-2.5V-3.3V-Low-Jitter-Low-Skew-1-12-LVPECL-Fanout-Buffer-with-2-1-MUX-Input-and-Internal-Termination-DS20006829.pdf"
   },
   {
     "model": "SY89113U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89113u",
-    "summary": "Microchip SY89113U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89113U",
+    "summary": "1:12 LVPECL Fanout w/ 2:1 MUX Input",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89113U-2.5V-Low-Jitter-Low-Skew-1-to-12-LVDS-Fanout-Buffer-with-2-to-1-Input-MUX-and-Internal-Termination-DS20006881.pdf"
   },
@@ -5608,8 +5469,8 @@ export const officialProducts = [
     "model": "SY89200U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89200u",
-    "summary": "Microchip SY89200U",
+    "url": "https://www.microchip.com/en-us/product/SY89200U",
+    "summary": "2.5V 1:8 LVDS fanout w/ Divide by 1, 2, 4 Dividers",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89200u.pdf"
   },
@@ -5617,8 +5478,8 @@ export const officialProducts = [
     "model": "SY89202U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89202u",
-    "summary": "Microchip SY89202U",
+    "url": "https://www.microchip.com/en-us/product/SY89202U",
+    "summary": "1:8 LVPECL fanout w/ Divide by 1, 2, 4 Dividers",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89202u.pdf"
   },
@@ -5637,7 +5498,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy89208v",
     "summary": "Microchip SY89208V",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89208v.pdf"
   },
   {
     "model": "SY89218U",
@@ -5652,8 +5514,8 @@ export const officialProducts = [
     "model": "SY89221U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89221u",
-    "summary": "Microchip SY89221U",
+    "url": "https://www.microchip.com/en-us/product/SY89221U",
+    "summary": "2.5V/3.3V Integrated Divider + Fanout with 15 LVPECL Outputs asn FSI Inputs",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89221u.pdf"
   },
@@ -5661,8 +5523,8 @@ export const officialProducts = [
     "model": "SY89222L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89222l",
-    "summary": "Microchip SY89222L",
+    "url": "https://www.microchip.com/en-us/product/SY89222L",
+    "summary": "3.3V Ultrasmall Dual LVTTL-to-LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89222L-Precision-Edge-3-3V-Dual-TTL-to-Differential-PECL-Translator-DS20007041.pdf"
   },
@@ -5670,8 +5532,8 @@ export const officialProducts = [
     "model": "SY89228",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89228",
-    "summary": "Microchip SY89228",
+    "url": "https://www.microchip.com/en-us/product/SY89228",
+    "summary": "1GHz Precision, LVPECL Divide-by-3 and 5 Clock Divider",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89228u.pdf"
   },
@@ -5679,8 +5541,8 @@ export const officialProducts = [
     "model": "SY89230",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89230",
-    "summary": "Microchip SY89230",
+    "url": "https://www.microchip.com/en-us/product/SY89230",
+    "summary": "3.2GHz Precision, LVPECL Divide-by-3 and 5 Clock Divider",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89230u.pdf"
   },
@@ -5688,8 +5550,8 @@ export const officialProducts = [
     "model": "SY89231U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89231u",
-    "summary": "Microchip SY89231U",
+    "url": "https://www.microchip.com/en-us/product/SY89231U",
+    "summary": "Divide-by-3 and 5 LVDS Clock Divider with Internal Termination and FSI (3.2GHz)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89231u.pdf"
   },
@@ -5697,8 +5559,8 @@ export const officialProducts = [
     "model": "SY89250V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89250v",
-    "summary": "Microchip SY89250V",
+    "url": "https://www.microchip.com/en-us/product/SY89250V",
+    "summary": "3.3V/5V Ultrasmall Oscillator Amplifier",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89250v.pdf"
   },
@@ -5715,8 +5577,8 @@ export const officialProducts = [
     "model": "SY89295U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89295u",
-    "summary": "Microchip SY89295U",
+    "url": "https://www.microchip.com/en-us/product/SY89295U",
+    "summary": "2.5V/3.3V PECL Delay Line",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89295u.pdf"
   },
@@ -5724,8 +5586,8 @@ export const officialProducts = [
     "model": "SY89296",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89296",
-    "summary": "Microchip SY89296",
+    "url": "https://www.microchip.com/en-us/product/SY89296",
+    "summary": "2.5V/3.3V PECL Delay Line",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89296u.pdf"
   },
@@ -5733,8 +5595,8 @@ export const officialProducts = [
     "model": "SY89297U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89297u",
-    "summary": "Microchip SY89297U",
+    "url": "https://www.microchip.com/en-us/product/SY89297U",
+    "summary": "2.5/3.3V Dual Channel Delay Line with 5ps Step Delay (improved SY89295)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005835A.pdf"
   },
@@ -5751,35 +5613,35 @@ export const officialProducts = [
     "model": "SY89307V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89307v",
-    "summary": "Microchip SY89307V",
+    "url": "https://www.microchip.com/en-us/product/SY89307V",
+    "summary": "3.3V/5V Differential Receiver with Variable Output Swing",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89307v.pdf"
   },
   {
     "model": "SY89311U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89311u",
-    "summary": "Microchip SY89311U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89311U",
+    "summary": "2.5V/3.3V/5V Ultra-small 1:2 LVPECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89311U-2.5V-3.3V-5V-1-2-Differential-PECL-LVPECL-ECL-Fanout-Buffer-DS20006839.pdf"
   },
   {
     "model": "SY89312V",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89312v",
-    "summary": "Microchip SY89312V",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/SY89312V",
+    "summary": "3.3V/5V Ultrasmall Divide-by-2 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89312v.pdf"
   },
   {
     "model": "SY89313V",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89313v",
-    "summary": "Microchip SY89313V",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/SY89313V",
+    "summary": "3.3V/5V Ultrasmall Divide-by-4 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89313v.pdf"
   },
@@ -5796,8 +5658,8 @@ export const officialProducts = [
     "model": "SY89321L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89321l",
-    "summary": "Microchip SY89321L",
+    "url": "https://www.microchip.com/en-us/product/SY89321L",
+    "summary": "3.3V 800MHz Ultrasmall Dual LVTTL-to-LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89321L-3.3V-Differential-LVPECL-CML-LVDS-to-LVTTL-Translator-DS20007044.pdf"
   },
@@ -5805,8 +5667,8 @@ export const officialProducts = [
     "model": "SY89322V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89322v",
-    "summary": "Microchip SY89322V",
+    "url": "https://www.microchip.com/en-us/product/SY89322V",
+    "summary": "3.3V/5V 800MHz Ultrasmall Dual LVTTL-to-LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89322V-3point3V-5V-Dual-LVTTL-LVCMOS-to-Differential-LVPECL-Translator-DS20006904.pdf"
   },
@@ -5814,17 +5676,27 @@ export const officialProducts = [
     "model": "SY89323L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89323l",
-    "summary": "Microchip SY89323L",
+    "url": "https://www.microchip.com/en-us/product/SY89323L",
+    "summary": "3.3V, 275MHz Dual Differential LVPECL-to-LVTTL Translator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89323L-Precision-Edge-3-3V-Dual-Differential-LVPECL-to-LVTTL-Translator-DS20007032.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89323L-Precision-Edge-3-3V-Dual-Differential-LVPECL-to-LVTTL-Translator-DS20007032.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89323l.pdf",
+        "title": "SY89323L Data Sheet"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89323L-Precision-Edge-3-3V-Dual-Differential-LVPECL-to-LVTTL-Translator-DS20007032.pdf",
+        "title": "SY89323L - Precision Edge® 3.3V Dual Differential LVPECL-to-LVTTL Translator"
+      }
+    ]
   },
   {
     "model": "SY89325V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89325v",
-    "summary": "Microchip SY89325V",
+    "url": "https://www.microchip.com/en-us/product/SY89325V",
+    "summary": "3.3V/5V Ultrasmall Differential Input-to-LVDS Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89325v.pdf"
   },
@@ -5832,8 +5704,8 @@ export const officialProducts = [
     "model": "SY89327L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89327l",
-    "summary": "Microchip SY89327L",
+    "url": "https://www.microchip.com/en-us/product/SY89327L",
+    "summary": "3.3V Ultrasmall Any-Input-to-LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89327l.pdf"
   },
@@ -5841,8 +5713,8 @@ export const officialProducts = [
     "model": "SY89328L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89328l",
-    "summary": "Microchip SY89328L",
+    "url": "https://www.microchip.com/en-us/product/SY89328L",
+    "summary": "3.3V TTL-to-PECL & PECL-to-TTL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89328L-3.3V-LVTTL-to-Differential-LVPECL-and-Differential-LVPECL-to-LVTTL-Translator-DS20007038.pdf"
   },
@@ -5850,17 +5722,17 @@ export const officialProducts = [
     "model": "SY89329V",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89329v",
-    "summary": "Microchip SY89329V",
+    "url": "https://www.microchip.com/en-us/product/SY89329V",
+    "summary": "3.3V/5V Ultrasmall LVTTL/LVCMOS-to-Differential LVPECL Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89329V-3.3V-5V-800MHz-LVTTL-LVCMOS-to-Differential-LVPECL-Translator-DS20006859.pdf"
   },
   {
     "model": "SY89464U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89464u",
-    "summary": "Microchip SY89464U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89464U",
+    "summary": "2:1 RPE MUX w/ 1:10 LVPECL Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89464u.pdf"
   },
@@ -5868,35 +5740,35 @@ export const officialProducts = [
     "model": "SY89465U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89465u",
-    "summary": "Microchip SY89465U",
+    "url": "https://www.microchip.com/en-us/product/SY89465U",
+    "summary": "2:1 RPE MUX w/ 1:10 LVDS Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89465u.pdf"
   },
   {
     "model": "SY89467U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89467u",
-    "summary": "Microchip SY89467U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89467U",
+    "summary": "1:20 LVPECL Fanout w/ 2:1 FSI Input MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89467u.pdf"
   },
   {
     "model": "SY89468U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89468u",
-    "summary": "Microchip SY89468U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89468U",
+    "summary": "1:20 LVDS Fanout w/ 2:1 FSI Input MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89468u.pdf"
   },
   {
     "model": "SY89473U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89473u",
-    "summary": "Microchip SY89473U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89473U",
+    "summary": "2.5/3.3V 2:1 LVPECL MUX w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89473u.pdf"
   },
@@ -5904,17 +5776,17 @@ export const officialProducts = [
     "model": "SY89474U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89474u",
-    "summary": "Microchip SY89474U",
+    "url": "https://www.microchip.com/en-us/product/SY89474U",
+    "summary": "2.5/3.3V 2:1 LVDS MUX w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89474u.pdf"
   },
   {
     "model": "SY89537L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89537l",
-    "summary": "Microchip SY89537L",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/SY89537L",
+    "summary": "3.3V LVPECL/LVDS Clock Synthesizer System",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89537l.pdf"
   },
@@ -5922,8 +5794,8 @@ export const officialProducts = [
     "model": "SY89540U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89540u",
-    "summary": "Microchip SY89540U",
+    "url": "https://www.microchip.com/en-us/product/SY89540U",
+    "summary": "3.2Gbps 4x4 LVDS Crosspoint Switch",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89540u.pdf"
   },
@@ -5931,8 +5803,8 @@ export const officialProducts = [
     "model": "SY89542U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89542u",
-    "summary": "Microchip SY89542U",
+    "url": "https://www.microchip.com/en-us/product/SY89542U",
+    "summary": "2.5V, 3.2Gbps Dual 2:1 LVDS Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89542u.pdf"
   },
@@ -5940,8 +5812,8 @@ export const officialProducts = [
     "model": "SY89543L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89543l",
-    "summary": "Microchip SY89543L",
+    "url": "https://www.microchip.com/en-us/product/SY89543L",
+    "summary": "3.3V, 3.2Gbps Dual 2:1 LVDS Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89543l.pdf"
   },
@@ -5949,8 +5821,8 @@ export const officialProducts = [
     "model": "SY89544U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89544u",
-    "summary": "Microchip SY89544U",
+    "url": "https://www.microchip.com/en-us/product/SY89544U",
+    "summary": "2.5V, 3.2Gbps 4:1 LVDS Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY89544U-2point5V-3point2Gbps-Differential-4-to-1-LVDS-Mux-DS20006174A.pdf"
   },
@@ -5958,8 +5830,8 @@ export const officialProducts = [
     "model": "SY89545L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89545l",
-    "summary": "Microchip SY89545L",
+    "url": "https://www.microchip.com/en-us/product/SY89545L",
+    "summary": "3.3V, 3.2Gbps 4:1 LVDS Multiplexer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89545l.pdf"
   },
@@ -5967,8 +5839,8 @@ export const officialProducts = [
     "model": "SY89546U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89546u",
-    "summary": "Microchip SY89546U",
+    "url": "https://www.microchip.com/en-us/product/SY89546U",
+    "summary": "2.5V, 3.2Gbps 4:1 LVDS Multiplexer w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89546U-2.5V-3.2Gbps-Differential-4-1-LVDS-Multiplexer-DS20006333.pdf"
   },
@@ -5976,17 +5848,17 @@ export const officialProducts = [
     "model": "SY89547L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89547l",
-    "summary": "Microchip SY89547L",
+    "url": "https://www.microchip.com/en-us/product/SY89547L",
+    "summary": "3.3V, 3.2Gbps 4:1 LVDS Multiplexer w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89547l.pdf"
   },
   {
     "model": "SY89645L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89645l",
-    "summary": "Microchip SY89645L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89645L",
+    "summary": "1:4 CMOS/LVTTL-to-LVDS Translator+ Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89645l.pdf"
   },
@@ -5994,8 +5866,8 @@ export const officialProducts = [
     "model": "SY897132L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy897132l",
-    "summary": "Microchip SY897132L",
+    "url": "https://www.microchip.com/en-us/product/SY897132L",
+    "summary": "Link Replicator, 1:2 Fanout + 2:1 MUX, 2nd Sourced to ON's NB4N7132",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy897132l.pdf"
   },
@@ -6014,7 +5886,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/sy89809al",
     "summary": "Microchip SY89809AL",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/sy89809al.pdf"
   },
   {
     "model": "SY89809L",
@@ -6046,18 +5919,18 @@ export const officialProducts = [
   {
     "model": "SY89825U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89825u",
-    "summary": "Microchip SY89825U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89825U",
+    "summary": "3.3V 1:22 LVDS Fanout/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89825u.pdf"
   },
   {
     "model": "SY89826L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89826l",
-    "summary": "Microchip SY89826L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89826L",
+    "summary": "3.3V 1:22 LVDS Fanout/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89826l.pdf"
   },
@@ -6073,90 +5946,100 @@ export const officialProducts = [
   {
     "model": "SY89828L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89828l",
-    "summary": "Microchip SY89828L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89828L",
+    "summary": "3.3V Dual 1:10 LVDS Fanout/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89828l.pdf"
   },
   {
     "model": "SY89830U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89830u",
-    "summary": "Microchip SY89830U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89830U",
+    "summary": "2.5V-5V 1:4 PECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89830u.pdf"
   },
   {
     "model": "SY89831U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89831u",
-    "summary": "Microchip SY89831U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89831U",
+    "summary": "2.5V/3.3V 1:4 PECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89831U-Ultra-Precision-1-to-4-LVPECL-Fanout-Buffer-Translator-with-Internal-Termination-Precision-Edge-DS20006865.pdf"
   },
   {
     "model": "SY89832U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89832u",
-    "summary": "Microchip SY89832U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89832U",
+    "summary": "2.5V 1:4 LVDS Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89832U-2-5V-Ultra-Precision-1-4-LVDS-Fanout-Buffer-Translator-with-Internal-Termination-DS20006659A.pdf"
   },
   {
     "model": "SY89833AL",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89833al",
-    "summary": "Microchip SY89833AL",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89833AL",
+    "summary": "3.3V 1:4 PECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005608A.pdf"
   },
   {
     "model": "SY89833L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89833l",
-    "summary": "Microchip SY89833L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89833L",
+    "summary": "3.3V 1:4 PECL Fanout Buffer",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89833L-3-3V-Ultra-Precision-1-to-4-LVDS-Fanout-Butter-Translator-with-Internal-Termination-DS20006846.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89833L-3-3V-Ultra-Precision-1-to-4-LVDS-Fanout-Butter-Translator-with-Internal-Termination-DS20006846.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89833l.pdf",
+        "title": "SY89833L Data Sheet"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89833L-3-3V-Ultra-Precision-1-to-4-LVDS-Fanout-Butter-Translator-with-Internal-Termination-DS20006846.pdf",
+        "title": "SY89833L - 3.3V Ultra-Precision 1:4 LVDS Fanout Butter/Translator with Internal Termination"
+      }
+    ]
   },
   {
     "model": "SY89834U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89834u",
-    "summary": "Microchip SY89834U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89834U",
+    "summary": "2.5V/3.3V 1:4 LVTTL-to-PECL Fanout Buffer/Translator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89834u.pdf"
   },
   {
     "model": "SY89835U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89835u",
-    "summary": "Microchip SY89835U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89835U",
+    "summary": "2.5V, 2GHz (3.2 Gbps) Ultra-Precision, Differential 1:2 LVDS Fanout Buffer with",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89835u.pdf"
   },
   {
     "model": "SY89837U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89837u",
-    "summary": "Microchip SY89837U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89837U",
+    "summary": "Ultra-Low jitter 1:8 LVPECL fanout w/ 2:1 RPE MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89837u.pdf"
   },
   {
     "model": "SY89838U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89838u",
-    "summary": "Microchip SY89838U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89838U",
+    "summary": "Ultra-Low Jitter 1:8 Any-In to LVDS Fanout with 2:1 RPE/FSI Input MUX with Inter",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89838U-Precision-1-to-8-LVDS-Clock-Fanout-Buffer-with-2-to-1-Runt-Pulse-Eliminator-Input-MUX-Precision-Edge-DS20006869.pdf"
   },
@@ -6164,8 +6047,8 @@ export const officialProducts = [
     "model": "SY89840U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89840u",
-    "summary": "Microchip SY89840U",
+    "url": "https://www.microchip.com/en-us/product/SY89840U",
+    "summary": "Precision 2:1 LVPECL MUX w/ RPE & FSI",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89840u.pdf"
   },
@@ -6173,8 +6056,8 @@ export const officialProducts = [
     "model": "SY89841U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89841u",
-    "summary": "Microchip SY89841U",
+    "url": "https://www.microchip.com/en-us/product/SY89841U",
+    "summary": "Precision 2:1 LVDS MUX w/ RPE & FSI",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89841u.pdf"
   },
@@ -6182,8 +6065,8 @@ export const officialProducts = [
     "model": "SY89842U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89842u",
-    "summary": "Microchip SY89842U",
+    "url": "https://www.microchip.com/en-us/product/SY89842U",
+    "summary": "Precision 2:1 CML MUX w/ RPE & FSI",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89842u.pdf"
   },
@@ -6191,8 +6074,8 @@ export const officialProducts = [
     "model": "SY89843U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89843u",
-    "summary": "Microchip SY89843U",
+    "url": "https://www.microchip.com/en-us/product/SY89843U",
+    "summary": "Precision 2:1 LVPECL RPE & FSI MUX w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89843u.pdf"
   },
@@ -6200,8 +6083,8 @@ export const officialProducts = [
     "model": "SY89844U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89844u",
-    "summary": "Microchip SY89844U",
+    "url": "https://www.microchip.com/en-us/product/SY89844U",
+    "summary": "2.5V 2:1 RPE/FSI LVDS MUX w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89844u.pdf"
   },
@@ -6209,26 +6092,26 @@ export const officialProducts = [
     "model": "SY89845U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89845u",
-    "summary": "Microchip SY89845U",
+    "url": "https://www.microchip.com/en-us/product/SY89845U",
+    "summary": "2.5/3.3V 2:1 RPE/FSI CML MUX w/ 1:2 Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89845u.pdf"
   },
   {
     "model": "SY89846U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89846u",
-    "summary": "Microchip SY89846U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89846U",
+    "summary": "1:5 LVPECL Fanout Buffer w/ 2:1 FSI Input MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89846u.pdf"
   },
   {
     "model": "SY89847U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89847u",
-    "summary": "Microchip SY89847U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89847U",
+    "summary": "1:5 LVDS Fanout Buffer w/ 2:1 FSI Input MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY89847U-1point5GHz-Precision-LVDS-Fanout-with-2-1-MUX-DS20006101A.pdf"
   },
@@ -6236,17 +6119,17 @@ export const officialProducts = [
     "model": "SY89850U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89850u",
-    "summary": "Microchip SY89850U",
+    "url": "https://www.microchip.com/en-us/product/SY89850U",
+    "summary": "Low Power LVPECL Driver with Internal Termination",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89850u.pdf"
   },
   {
     "model": "SY89851U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89851u",
-    "summary": "Microchip SY89851U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89851U",
+    "summary": "2.5/3.3V Low Power 1:2 LVPECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89851u.pdf"
   },
@@ -6254,26 +6137,26 @@ export const officialProducts = [
     "model": "SY89852U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89852u",
-    "summary": "Microchip SY89852U",
+    "url": "https://www.microchip.com/en-us/product/SY89852U",
+    "summary": "2.5V/3.3V Low Power 2:1 LVPECL MUX with Internal Input Termination",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89852u.pdf"
   },
   {
     "model": "SY898530U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy898530u",
-    "summary": "Microchip SY898530U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY898530U",
+    "summary": "1:16 Fanout Buffer (ICS8530 2nd Source)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY898530U-500MHz-1-16-3.3V-to-2.5V-3.3V-LVPECL-Fanout-Buffer-DS20006818.pdf"
   },
   {
     "model": "SY898531L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy898531l",
-    "summary": "Microchip SY898531L",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY898531L",
+    "summary": "1:9 Fanout Buffer (2nd source ICS8531)",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy898531l.pdf"
   },
@@ -6289,34 +6172,36 @@ export const officialProducts = [
   {
     "model": "SY898535L",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy898535l",
-    "summary": "Microchip SY898535L",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY898535L",
+    "summary": "1:4 LVPECL Fanout Buffer, 2 LVCMOS Input",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/SY898535LKY.pdf"
   },
   {
     "model": "SY898535XL",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy898535xl",
-    "summary": "Microchip SY898535XL",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY898535XL",
+    "summary": "1:4 LVPECL Fanout Buffer, XTAL & LVCMOS Input",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/SY898535XLKY.pdf"
   },
   {
     "model": "SY89853U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89853u",
-    "summary": "Microchip SY89853U",
+    "url": "https://www.microchip.com/en-us/product/SY89853U",
+    "summary": "Low Power, Precision Dual 2:1 LVPECL MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89853u.pdf"
   },
   {
     "model": "SY89854U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89854u",
-    "summary": "Microchip SY89854U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89854U",
+    "summary": "Low Power, Precision 1:4 LVPECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89854U-Precision-Low-Power-1-to-4-LVPECL-Fanout-Buffer-Translator-with-Internal-Termination-DS20006867.pdf"
   },
@@ -6324,26 +6209,26 @@ export const officialProducts = [
     "model": "SY89855U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89855u",
-    "summary": "Microchip SY89855U",
+    "url": "https://www.microchip.com/en-us/product/SY89855U",
+    "summary": "Low Power, Precision 4:1 LVPECL MUX",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89855u.pdf"
   },
   {
     "model": "SY89856U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89856u",
-    "summary": "Microchip SY89856U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89856U",
+    "summary": "2.5V/3.3V Low Power 1:6 LVPECL Fanout with 2:1 MUX Input and Internal Input Term",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89856u.pdf"
   },
   {
     "model": "SY89858U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89858u",
-    "summary": "Microchip SY89858U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89858U",
+    "summary": "2.5V/3.3V Low Power 1:8 LVPECL Fanout Buffer with Internal Input Termination",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89858u.pdf"
   },
@@ -6359,9 +6244,9 @@ export const officialProducts = [
   {
     "model": "SY89871U",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89871u",
-    "summary": "Microchip SY89871U",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89871U",
+    "summary": "2.5GHz Any Diff. IN-to-LVPECL Programmable Clock Divider/Fanout Buffer with Internal Termination",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89871u.pdf"
   },
@@ -6369,8 +6254,8 @@ export const officialProducts = [
     "model": "SY89872U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89872u",
-    "summary": "Microchip SY89872U",
+    "url": "https://www.microchip.com/en-us/product/SY89872U",
+    "summary": "2.5V LVDS Output Clock Divider/Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89872U-2.5V-2-GHz-Any-Differential-In-to-LVDS-Programmable-Clock-Divider-Fanout-Buffer-with-Internal-Termination-DS20006871.pdf"
   },
@@ -6378,17 +6263,17 @@ export const officialProducts = [
     "model": "SY89873L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89873l",
-    "summary": "Microchip SY89873L",
+    "url": "https://www.microchip.com/en-us/product/SY89873L",
+    "summary": "3.3V LVDS Output Clock Divider/Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89873l.pdf"
   },
   {
     "model": "SY89874AU",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89874au",
-    "summary": "Microchip SY89874AU",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/SY89874AU",
+    "summary": "2.5GHz Programmable Clock Divider/Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY89874AU-2-5GHz-Any-In-to-LVPECL-Prog-Clock-Div-Fanout-Buffer-DS20006200A.pdf"
   },
@@ -6396,8 +6281,8 @@ export const officialProducts = [
     "model": "SY89874U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89874u",
-    "summary": "Microchip SY89874U",
+    "url": "https://www.microchip.com/en-us/product/SY89874U",
+    "summary": "2.5V/3.3V PECL Output Clock Divider/Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY89874U-2-5-GHz-Any-Diff-In-to-LVPECL-Prog-Clock-Divider-Fanout-Buffer-DS20006108B.pdf"
   },
@@ -6405,8 +6290,8 @@ export const officialProducts = [
     "model": "SY89875U",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89875u",
-    "summary": "Microchip SY89875U",
+    "url": "https://www.microchip.com/en-us/product/SY89875U",
+    "summary": "2.5V LVDS Output Clock Divider/Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SY89875U-2.5V-2.0-GHz-Any-Differential-IN-to-LVDS-Programmable-Clock-Divider-DS20006884.pdf"
   },
@@ -6414,8 +6299,8 @@ export const officialProducts = [
     "model": "SY89876L",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/sy89876l",
-    "summary": "Microchip SY89876L",
+    "url": "https://www.microchip.com/en-us/product/SY89876L",
+    "summary": "3.3V LVDS Output Clock Divider/Fanout",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/sy89876l.pdf"
   },
@@ -6423,219 +6308,236 @@ export const officialProducts = [
     "model": "VMK3",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vmk3",
-    "summary": "Microchip VMK3",
+    "url": "https://www.microchip.com/en-us/product/VMK3",
+    "summary": "Tuning Fork Crystal",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VMK3-VMK4-32.768kHz-Tuning-Fork-DS20006440A.pdf"
-  },
-  {
-    "model": "Tuning Fork Crystal",
-    "brand": "Microchip",
-    "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vmk4",
-    "summary": "Microchip Tuning Fork Crystal",
-    "level": "型号页"
   },
   {
     "model": "VXM1",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxm1",
-    "summary": "Microchip VXM1",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/VXM1",
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM1-April-2020.pdf"
   },
   {
     "model": "VXM2",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxm2",
-    "summary": "Microchip VXM2",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/VXM2",
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM2-April-2020.pdf"
   },
   {
     "model": "VXM4",
     "brand": "Microchip",
     "type": "石英晶体",
     "url": "https://www.microchip.com/en-us/product/vxm4",
-    "summary": "Microchip VXM4",
-    "level": "型号页"
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM4-April-2020.pdf"
   },
   {
     "model": "VXM5",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxm5",
-    "summary": "Microchip VXM5",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/VXM5",
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM5-April-2020.pdf"
   },
   {
     "model": "VXM7",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxm7",
-    "summary": "Microchip VXM7",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/VXM7",
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM7-Website-April-2020.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM7-Website-April-2020.pdf",
+        "title": "VXM7 Data Sheet"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM7-9043-24M0000000_June17_2020.pdf",
+        "title": "VXM7-9043-24M0000000"
+      }
+    ]
   },
   {
     "model": "VXM8",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxm8",
-    "summary": "Microchip VXM8",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/VXM8",
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM8_April_2020.pdf"
   },
   {
     "model": "VXM9",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxm9",
-    "summary": "Microchip VXM9",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/VXM9",
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM9-April-2020.pdf"
   },
   {
     "model": "VXN1",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxn1",
-    "summary": "Microchip VXN1",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/VXN1",
+    "summary": "Standard Crystal",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXN1-April-2020.pdf"
   },
   {
     "model": "VXN2",
     "brand": "Microchip",
     "type": "石英晶体",
-    "url": "https://www.microchip.com/en-us/product/vxn2",
-    "summary": "Microchip VXN2",
+    "url": "https://www.microchip.com/en-us/product/VXN2",
+    "summary": "Standard Crystal",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VXN2-1.2mm-x-1.0mm-Crystal-DS20006441A.pdf"
   },
   {
-    "model": "ZL20450",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl20450",
-    "summary": "Microchip ZL20450",
-    "level": "型号页"
-  },
-  {
     "model": "ZL30100",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30100",
-    "summary": "Microchip ZL30100",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30100",
+    "summary": "T1/E1 System Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30100_DataSheet_Apr10.pdf"
   },
   {
     "model": "ZL30101",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30101",
-    "summary": "Microchip ZL30101",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30101",
+    "summary": "T1/E1 Stratum 3 System Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30101_DataSheet_apr10.pdf"
   },
   {
     "model": "ZL30102",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30102",
-    "summary": "Microchip ZL30102",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30102",
+    "summary": "Stratum 4/4E Redundant System Clock Synchronizer for T1/E1 and H.110",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30102_DataSheet_Apr10.pdf"
   },
   {
     "model": "ZL30105",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30105",
-    "summary": "Microchip ZL30105",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30105",
+    "summary": "Stratum 3 Redundant System Clock Synchronizer for T1/E1/SDH, Advanced TCA and H.110",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30105_DataSheet_Apr10.pdf"
   },
   {
     "model": "ZL30106",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30106",
-    "summary": "Microchip ZL30106",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30106",
+    "summary": "SONET/SDH/PDH Network Interface DPLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30106_DataSheet_Apr10.pdf"
   },
   {
     "model": "ZL30107",
     "brand": "Microchip",
-    "type": "时钟器件",
+    "type": "抖动衰减器",
     "url": "https://www.microchip.com/en-us/product/zl30107",
     "summary": "Microchip ZL30107",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30107-datasheet-feb2007.pdf"
   },
   {
     "model": "ZL30108",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30108",
-    "summary": "Microchip ZL30108",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30108",
+    "summary": "SONET/SDH Network Interface DPLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30108-datasheet-may09.pdf"
   },
   {
     "model": "ZL30109",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30109",
-    "summary": "Microchip ZL30109",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30109",
+    "summary": "DS1/E1 System Synchronizer with 19.44 MHz Output",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30109_DataSheet_Apr10.pdf"
   },
   {
     "model": "ZL30110",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30110",
-    "summary": "Microchip ZL30110",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30110",
+    "summary": "Telecom Rate Conversion DPLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30110-datasheet-May09.pdf"
   },
   {
     "model": "ZL30111",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30111",
-    "summary": "Microchip ZL30111",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30111",
+    "summary": "POTS Line Card PLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30111-datasheet-jan2007.pdf"
   },
   {
     "model": "ZL30112",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30112",
-    "summary": "Microchip ZL30112",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30112",
+    "summary": "SLIC/CODEC PLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30112-datasheet-nov09.pdf"
   },
   {
     "model": "ZL30117",
     "brand": "Microchip",
-    "type": "时钟器件",
+    "type": "抖动衰减器",
     "url": "https://www.microchip.com/en-us/product/zl30117",
     "summary": "Microchip ZL30117",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30117_datasheet_jun06.pdf"
   },
   {
     "model": "ZL30119",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30119",
-    "summary": "Microchip ZL30119",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30119",
+    "summary": "SONET/SDH Low Jitter Line Card Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30119-datasheet-jun06.pdf"
   },
   {
     "model": "ZL30120",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30120",
-    "summary": "Microchip ZL30120",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30120",
+    "summary": "SONET/SDH/Ethernet Multi-Rate Line Card Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30120-datasheet-apr2006.pdf"
   },
   {
     "model": "ZL30121",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30121",
-    "summary": "Microchip ZL30121",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30121",
+    "summary": "SONET/SDH Low Jitter System Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30121-datasheet-jun08.pdf"
   },
   {
     "model": "ZL30122",
@@ -6643,79 +6545,89 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30122",
     "summary": "Microchip ZL30122",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30122_datasheet-may06.pdf"
   },
   {
     "model": "ZL30123",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30123",
-    "summary": "Microchip ZL30123",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30123",
+    "summary": "SONET/SDH Low Jitter Line Card Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30123_datasheet-may06.pdf"
   },
   {
     "model": "ZL30130",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30130",
-    "summary": "Microchip ZL30130",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30130",
+    "summary": "OC-12/STM-4 SONET/SDH/GbE Stratum 2/3/3E System Synchronizer/SETS",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30130_Full_Datasheet_March2013.pdf"
   },
   {
     "model": "ZL30131",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30131",
-    "summary": "Microchip ZL30131",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30131",
+    "summary": "OC-192/STM-64 SONET/SDH/10GbE Network Interface Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30131-datasheet-jul09.pdf"
   },
   {
     "model": "ZL30132",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30132",
-    "summary": "Microchip ZL30132",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30132",
+    "summary": "OC-192/STM-64 SONET/SDH/10GbE Network Interface Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30132-full-datasheet-jul09.pdf"
   },
   {
     "model": "ZL30136",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30136",
-    "summary": "Microchip ZL30136",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30136",
+    "summary": "GbE and Telecom Rate Network Interface Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30136_datasheet_oct2015.pdf"
   },
   {
     "model": "ZL30138",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30138",
-    "summary": "Microchip ZL30138",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30138",
+    "summary": "OC-192/STM-64 SONET/SDH/10GbE Stratum 2/3/3E System Synchronizer/SETS",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30138-FullDatasheet_March13.pdf"
   },
   {
     "model": "ZL30142",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30142",
-    "summary": "Microchip ZL30142",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30142",
+    "summary": "SyncE SONET/SDH G.8262/Stratum 3 System Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30142_Full_Datasheet_March13.pdf"
   },
   {
     "model": "ZL30143",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30143",
-    "summary": "Microchip ZL30143",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30143",
+    "summary": "SyncE SONET/SDH G.8262/Stratum3 System Synchronizer/SETS",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30143_Full_Datasheet_March13.pdf"
   },
   {
     "model": "ZL30145",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30145",
-    "summary": "Microchip ZL30145",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30145",
+    "summary": "SyncE (10 GbE) SONET/SDH Rate Conversion and Jitter Attenuator PLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30145-full-datasheet-march2013.pdf"
   },
   {
     "model": "ZL30146",
@@ -6723,151 +6635,169 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30146",
     "summary": "Microchip ZL30146",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30146_Full_Datasheet_March13.pdf"
   },
   {
     "model": "ZL30150",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30150",
-    "summary": "Microchip ZL30150",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30150",
+    "summary": "Two Channel Clock Translator/NCO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30150-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30151",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30151",
-    "summary": "Microchip ZL30151",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30151",
+    "summary": "3-Input, 3-Output Any-to-Any Line Card PLL with Ultra-Low Jitter",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30151_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30152",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30152",
-    "summary": "Microchip ZL30152",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30152",
+    "summary": "Universal Rate Adapting Synchronous Clock Generator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30152-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30153",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30153",
-    "summary": "Microchip ZL30153",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30153",
+    "summary": "Synchronous Ethernet Network Synchronization DPLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30153-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30154",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30154",
-    "summary": "Microchip ZL30154",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30154",
+    "summary": "Dual Synchronous Ethernet Network Synchronization DPLL",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30154-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30155",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30155",
-    "summary": "Microchip ZL30155",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30155",
+    "summary": "Dual Channel Universal Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30155-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30157",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30157",
-    "summary": "Microchip ZL30157",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30157",
+    "summary": "Two Channel Universal Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30157-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30159",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30159",
-    "summary": "Microchip ZL30159",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30159",
+    "summary": "General Purpose Single PLL Clock Rate Converter",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30159-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30160",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30160",
-    "summary": "Microchip ZL30160",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30160",
+    "summary": "Four Channel Universal Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30160-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30161",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30161",
-    "summary": "Microchip ZL30161",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30161",
+    "summary": "Single Channel Network Synchronization Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30161_Short_Form_Data_Sheet.pdf"
   },
   {
     "model": "ZL30162",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30162",
-    "summary": "Microchip ZL30162",
+    "url": "https://www.microchip.com/en-us/product/ZL30162",
+    "summary": "Quad Channel Network Synchronization Clock Translator",
     "level": "型号页"
   },
   {
     "model": "ZL30163",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30163",
-    "summary": "Microchip ZL30163",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30163",
+    "summary": "Dual Channel Network Synchronization Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30163_Short_Form_Data_Sheet.pdf"
   },
   {
     "model": "ZL30164",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30164",
-    "summary": "Microchip ZL30164",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30164",
+    "summary": "Triple Channel Network Synchronization Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30164_Short_Form_Datasheet.pdf"
   },
   {
     "model": "ZL30165",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30165",
-    "summary": "Microchip ZL30165",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30165",
+    "summary": "Quad Channel Precision Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30165_datasheet_march2015.pdf"
   },
   {
     "model": "ZL30166",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30166",
-    "summary": "Microchip ZL30166",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30166",
+    "summary": "Triple Channel Precision Clock Translator with Frame Sync Capability",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30166-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30167",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30167",
-    "summary": "Microchip ZL30167",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30167",
+    "summary": "Dual Channel Precision Clock Translator with Frame Sync Capability",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30167-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30168",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30168",
-    "summary": "Microchip ZL30168",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30168",
+    "summary": "Quad Channel Enhanced Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30168-Full-Datasheet.pdf"
   },
   {
     "model": "ZL30169",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30169",
-    "summary": "Microchip ZL30169",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30169",
+    "summary": "3-Input, 3-Output Any-Rate Clock Translator and Jitter Attenuator for OTN",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30169_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30174",
@@ -6881,242 +6811,270 @@ export const officialProducts = [
   {
     "model": "ZL30182",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30182",
-    "summary": "Microchip ZL30182",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30182",
+    "summary": "Dual Channel Any-to-Any Clock Rate Translator and Jitter Attenuator for OTN",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30182_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30244",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30244",
-    "summary": "Microchip ZL30244",
-    "level": "型号页"
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30244",
+    "summary": "Dual-Channel Any-to-Any CML/CMOS Clock Generator IC",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30244-ZL30245-Data-Sheet.pdf"
   },
   {
     "model": "ZL30245",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30245",
-    "summary": "Microchip ZL30245",
-    "level": "型号页"
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30245",
+    "summary": "Dual-Channel Any-to-Any CML/CMOS Clock Generator IC",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30244-ZL30245-Data-Sheet.pdf"
   },
   {
     "model": "ZL30250",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30250",
-    "summary": "Microchip ZL30250",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30250",
+    "summary": "4-Input, 3-Output Any-to-Any CML/CMOS Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30250-1-4-Input-3-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-IC-DS20006780.pdf"
   },
   {
     "model": "ZL30251",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30251",
-    "summary": "Microchip ZL30251",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30251",
+    "summary": "4-Input, 3-Output Any-to-Any CML/CMOS Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30250-1-4-Input-3-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-IC-DS20006780.pdf"
   },
   {
     "model": "ZL30252",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30252",
-    "summary": "Microchip ZL30252",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30252",
+    "summary": "-Input, 3-Output Any-to-Any Clock Multiplier and Jitter Attenuator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30252,_ZL30253_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30253",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30253",
-    "summary": "Microchip ZL30253",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30253",
+    "summary": "-Input, 3-Output Any-to-Any Clock Multiplier and Jitter Attenuator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30252,_ZL30253_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30254",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30254",
-    "summary": "Microchip ZL30254",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30254",
+    "summary": "2-Input, 2-Output 8kHz/25MHz Clock Multiplier and Jitter Attenuator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30254_data_sheet_041916.pdf"
   },
   {
     "model": "ZL30255",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30255",
-    "summary": "Microchip ZL30255",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30255",
+    "summary": "Dual-Channel Any-to-Any Clock Multiplier and Jitter Attenuator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30255_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30256",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30256",
-    "summary": "Microchip ZL30256",
-    "level": "型号页"
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30256",
+    "summary": "3-Channel, 10-Input, 18-Output General Purpose Jitter Attenuator and Frequency Multiplier",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30256-data-sheet-100920.pdf"
   },
   {
     "model": "ZL30260",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30260",
-    "summary": "Microchip ZL30260",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30260",
+    "summary": "6-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30260-1-2-3-1-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006554.pdf"
   },
   {
     "model": "ZL30261",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30261",
-    "summary": "Microchip ZL30261",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30261",
+    "summary": "6-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30260-1-2-3-1-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006554.pdf"
   },
   {
     "model": "ZL30262",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30262",
-    "summary": "Microchip ZL30262",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30262",
+    "summary": "10-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30260-1-2-3-1-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006554.pdf"
   },
   {
     "model": "ZL30263",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30263",
-    "summary": "Microchip ZL30263",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30263",
+    "summary": "10-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30260-1-2-3-1-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006554.pdf"
   },
   {
     "model": "ZL30264",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30264",
-    "summary": "Microchip ZL30264",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30264",
+    "summary": "6-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30264-5-6-7-2-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006555.pdf"
   },
   {
     "model": "ZL30265",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30265",
-    "summary": "Microchip ZL30265",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30265",
+    "summary": "6-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30264-5-6-7-2-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006555.pdf"
   },
   {
     "model": "ZL30266",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30266",
-    "summary": "Microchip ZL30266",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30266",
+    "summary": "10-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30264-5-6-7-2-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006555.pdf"
   },
   {
     "model": "ZL30267",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30267",
-    "summary": "Microchip ZL30267",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30267",
+    "summary": "10-Output Any-to-Any Configurable PCIe Gen7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30264-5-6-7-2-APLL-6-or-10-Output-Any-to-Any-Clock-Multiplier-and-Frequency-Synthesizer-DS20006555.pdf"
   },
   {
     "model": "ZL30270",
     "brand": "Microchip",
-    "type": "时钟器件",
+    "type": "时钟发生器",
     "url": "https://www.microchip.com/en-us/product/zl30270",
-    "summary": "Microchip ZL30270",
+    "summary": "6-Output, 5-Synthesizer, 100fs Clock Generator, 7x7mm Package",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30270-71-6-or-10-Output-5-Synthesizer-Clock-Generator-DS20006639.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30270-71-6-or-10-Output-5-Synthesizer-Clock-Generator-DS20006639.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30270-71-6-or-10-Output-5-Synthesizer-Clock-Generator-DS20006639.pdf",
+        "title": "ZL30270/1 - 6- or 10-Output, 5-Synthesizer Clock Generators"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30270-71-6-or-10-Output-5-Synthesizer-Clock-Generators-DS20006639.pdf",
+        "title": "ZL30270/1 - 6- or 10-Output, 5-Synthesizer Clock Generators"
+      }
+    ]
   },
   {
     "model": "ZL30271",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30271",
-    "summary": "Microchip ZL30271",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30271",
+    "summary": "10-Output, 5-Synthesizer, 100fs Clock Generator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/secure/aemDocuments/documents/TIM/ProductDocuments/DataSheets/ZL30271-10-Output-5-Synthesizer-Clock-Generator-DS20006639A.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30270-71-6-or-10-Output-5-Synthesizer-Clock-Generator-DS20006639.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30270-71-6-or-10-Output-5-Synthesizer-Clock-Generator-DS20006639.pdf",
+        "title": "ZL30270/1 - 6- or 10-Output, 5-Synthesizer Clock Generators"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30270-71-6-or-10-Output-5-Synthesizer-Clock-Generators-DS20006639.pdf",
+        "title": "ZL30270/1 - 6- or 10-Output, 5-Synthesizer Clock Generators"
+      }
+    ]
   },
   {
     "model": "ZL30272",
     "brand": "Microchip",
-    "type": "时钟器件",
+    "type": "抖动衰减器",
     "url": "https://www.microchip.com/en-us/product/zl30272",
-    "summary": "Microchip ZL30272",
+    "summary": "6-Output, 5-Synthesizer, 100fs Jitter Attenuator, 7x7mm Package",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30272-3-4-1-and-2-Channel-Jitter-Attenuators-with-up-to-20-Outputs-DS20006568.pdf"
   },
   {
     "model": "ZL30273",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30273",
-    "summary": "Microchip ZL30273",
+    "type": "抖动衰减器",
+    "url": "https://www.microchip.com/en-us/product/ZL30273",
+    "summary": "1-Channel Jitter Attenuator with up to 20 Outputs",
     "level": "型号页"
   },
   {
     "model": "ZL30274",
     "brand": "Microchip",
-    "type": "时钟器件",
+    "type": "抖动衰减器",
     "url": "https://www.microchip.com/en-us/product/zl30274",
-    "summary": "Microchip ZL30274",
+    "summary": "2-Channel Jitter Attenuator with up to 20 Outputs",
     "level": "型号页"
   },
   {
     "model": "ZL30281",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30281",
-    "summary": "Microchip ZL30281",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30281",
+    "summary": "3-Output PCIe Gen 7 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30281-Three-Output-PCIe-Clock-Generator-DS20006736.pdf"
   },
   {
     "model": "ZL30282",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30282",
-    "summary": "Microchip ZL30282",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30282",
+    "summary": "6-Output PCIe Gen 7.0 Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30282-6-Output-PCIe-Clock-Generator-DS20006397.pdf"
   },
   {
     "model": "ZL30291",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30291",
-    "summary": "Microchip ZL30291",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30291",
+    "summary": "CK440Q Compliant PCIe Gen7 and Platform Timing Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30291-CK440Q-Compliant-Gen-6-PCIe-and-Platform-Timing-Clock-Generator-DS20006463.pdf"
   },
   {
     "model": "ZL30291B",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30291b",
-    "summary": "Microchip ZL30291B",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30291B",
+    "summary": "CK440Q Compliant PCIe Gen7 and Platform Timing Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30291B-CK440Q-Compliant-PCI-Express-and-Platform-Timing-Clock-Generator-DS20006990.pdf"
   },
   {
     "model": "ZL30292",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30292",
-    "summary": "Microchip ZL30292",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/ZL30292",
+    "summary": "19-Output PCIe Gen7 and Platform Timing Clock Generator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL30292-PCIe-Gen1-6-Clock-and-Platform-Timing-Generator-DS20006502.pdf"
   },
@@ -7126,7 +7084,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30310",
     "summary": "Microchip ZL30310",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30310_DS.pdf"
   },
   {
     "model": "ZL30312",
@@ -7134,7 +7093,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30312",
     "summary": "Microchip ZL30312",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30312_DS.pdf"
   },
   {
     "model": "ZL30314",
@@ -7142,7 +7102,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30314",
     "summary": "Microchip ZL30314",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30314_DS.pdf"
   },
   {
     "model": "ZL30316",
@@ -7150,7 +7111,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30316",
     "summary": "Microchip ZL30316",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30316_DS.pdf"
   },
   {
     "model": "ZL30320",
@@ -7158,7 +7120,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30320",
     "summary": "Microchip ZL30320",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30320_DS.pdf"
   },
   {
     "model": "ZL30321",
@@ -7166,7 +7129,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30321",
     "summary": "Microchip ZL30321",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30321-full-datasheet-jul09.pdf"
   },
   {
     "model": "ZL30342",
@@ -7174,15 +7138,17 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30342",
     "summary": "Microchip ZL30342",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30342-datasheet-jun12.pdf"
   },
   {
     "model": "ZL30343",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30343",
-    "summary": "Microchip ZL30343",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30343",
+    "summary": "IEEE1588 SONET/SDH G.8262/Stratum3 System Synchronizer/SETS",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/zl30343-datasheet-jun12.pdf"
   },
   {
     "model": "ZL30347",
@@ -7190,55 +7156,59 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30347",
     "summary": "Microchip ZL30347",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30347-Short-Form-Datasheet.pdf"
   },
   {
     "model": "ZL30361",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30361",
-    "summary": "Microchip ZL30361",
+    "url": "https://www.microchip.com/en-us/product/ZL30361",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Single Channel Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30362",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30362",
-    "summary": "Microchip ZL30362",
+    "url": "https://www.microchip.com/en-us/product/ZL30362",
+    "summary": "IEEE 1588 and Synchronous Ethernet Quad Channels Packet Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30363",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30363",
-    "summary": "Microchip ZL30363",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30363",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Dual Channel Clock Network Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30363_Short_Form_Data_Sheet.pdf"
   },
   {
     "model": "ZL30364",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30364",
-    "summary": "Microchip ZL30364",
+    "url": "https://www.microchip.com/en-us/product/ZL30364",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Triple Channel Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30365",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30365",
-    "summary": "Microchip ZL30365",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30365",
+    "summary": "IEEE 1588 & Synchronous Ethernet Packet Quad Line Card Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30365_Short_Form_Data_Sheet.pdf"
   },
   {
     "model": "ZL30367",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30367",
-    "summary": "Microchip ZL30367",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30367",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Dual Line Card Clock Translator",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30367_Short_Form_Datasheet.pdf"
   },
   {
     "model": "ZL30601",
@@ -7300,288 +7270,291 @@ export const officialProducts = [
     "model": "ZL30621",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30621",
-    "summary": "Microchip ZL30621",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30621",
+    "summary": "Single Channel Ultra Low Jitter Network Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30621_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30622",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30622",
-    "summary": "Microchip ZL30622",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30622",
+    "summary": "Single Channel Ultra Low Jitter Network Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30622_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30623",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30623",
-    "summary": "Microchip ZL30623",
-    "level": "型号页"
+    "url": "https://www.microchip.com/en-us/product/ZL30623",
+    "summary": "Dual Channel Ultra Low Jitter Network Synchronizer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL30623_data_sheet_012318.pdf"
   },
   {
     "model": "ZL30631",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30631",
-    "summary": "Microchip ZL30631",
+    "url": "https://www.microchip.com/en-us/product/ZL30631",
+    "summary": "SyncE Network Synchronizer with 1 Independent Channel",
     "level": "型号页"
   },
   {
     "model": "ZL30631BS",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30631bs",
-    "summary": "Microchip ZL30631BS",
+    "url": "https://www.microchip.com/en-us/product/ZL30631BS",
+    "summary": "Single Channel Enhanced SyncE Network Synchronizer(7x7mm)",
     "level": "型号页"
   },
   {
     "model": "ZL30632",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30632",
-    "summary": "Microchip ZL30632",
+    "url": "https://www.microchip.com/en-us/product/ZL30632",
+    "summary": "SyncE Network Synchronizer with 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30632B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30632b",
-    "summary": "Microchip ZL30632B",
+    "url": "https://www.microchip.com/en-us/product/ZL30632B",
+    "summary": "Enhanced SyncE Network Synchronizer with up to 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30633",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30633",
-    "summary": "Microchip ZL30633",
+    "url": "https://www.microchip.com/en-us/product/ZL30633",
+    "summary": "SyncE Network Synchronizer with 3 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30633AS",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30633as",
-    "summary": "Microchip ZL30633AS",
+    "url": "https://www.microchip.com/en-us/product/ZL30633AS",
+    "summary": "3-Channel SyncE Network Synchronizer with eToD interface(7x7mm)",
     "level": "型号页"
   },
   {
     "model": "ZL30633B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30633b",
-    "summary": "Microchip ZL30633B",
+    "url": "https://www.microchip.com/en-us/product/ZL30633B",
+    "summary": "Enhanced SyncE Network Synchronizer with up to 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30634",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30634",
-    "summary": "Microchip ZL30634",
+    "url": "https://www.microchip.com/en-us/product/ZL30634",
+    "summary": "SyncE Network Synchronizer with 4 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30634A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30634a",
-    "summary": "Microchip ZL30634A",
+    "url": "https://www.microchip.com/en-us/product/ZL30634A",
+    "summary": "SyncE Network Synchronizer with 4 Independent Channels with eToD interface",
     "level": "型号页"
   },
   {
     "model": "ZL30635",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30635",
-    "summary": "Microchip ZL30635",
+    "url": "https://www.microchip.com/en-us/product/ZL30635",
+    "summary": "SyncE Network Synchronizer with 5 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30640",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30640",
-    "summary": "Microchip ZL30640",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL30640",
+    "summary": "TimeBuffer with up to 10 Inputs and 20 Outputs",
     "level": "型号页"
   },
   {
     "model": "ZL30640A",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30640a",
-    "summary": "Microchip ZL30640A",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL30640A",
+    "summary": "TimeBuffer with up to 10 Inputs and 20 Outputs with eToD interface",
     "level": "型号页"
   },
   {
     "model": "ZL30641",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30641",
-    "summary": "Microchip ZL30641",
+    "url": "https://www.microchip.com/en-us/product/ZL30641",
+    "summary": "Line Card Timing IC with 1 Channel",
     "level": "型号页"
   },
   {
     "model": "ZL30642",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30642",
-    "summary": "Microchip ZL30642",
+    "url": "https://www.microchip.com/en-us/product/ZL30642",
+    "summary": "2-Channel Line Card Timing IC",
     "level": "型号页"
   },
   {
     "model": "ZL30642A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30642a",
-    "summary": "Microchip ZL30642A",
+    "url": "https://www.microchip.com/en-us/product/ZL30642A",
+    "summary": "2-Channel Line Card Timing IC with eToD Interface",
     "level": "型号页"
   },
   {
     "model": "ZL30642AS",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30642as",
-    "summary": "Microchip ZL30642AS",
+    "url": "https://www.microchip.com/en-us/product/ZL30642AS",
+    "summary": "2-Channel Line Card Timing IC with eToD Interface(7x7mm)",
     "level": "型号页"
   },
   {
     "model": "ZL30642B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30642b",
-    "summary": "Microchip ZL30642B",
+    "url": "https://www.microchip.com/en-us/product/ZL30642B",
+    "summary": "2-Channel Enhanced Line Card Timing IC",
     "level": "型号页"
   },
   {
     "model": "ZL30643",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30643",
-    "summary": "Microchip ZL30643",
+    "url": "https://www.microchip.com/en-us/product/ZL30643",
+    "summary": "Line Card Timing IC with up to 3 Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30644",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30644",
-    "summary": "Microchip ZL30644",
+    "url": "https://www.microchip.com/en-us/product/ZL30644",
+    "summary": "Line Card Timing IC with up to 4 Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30644A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30644a",
-    "summary": "Microchip ZL30644A",
+    "url": "https://www.microchip.com/en-us/product/ZL30644A",
+    "summary": "4-Channel Line Card Timing IC with eToD Interface",
     "level": "型号页"
   },
   {
     "model": "ZL30645",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30645",
-    "summary": "Microchip ZL30645",
+    "url": "https://www.microchip.com/en-us/product/ZL30645",
+    "summary": "Line Card Timing IC with up to 5 Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30661",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30661",
-    "summary": "Microchip ZL30661",
+    "url": "https://www.microchip.com/en-us/product/ZL30661",
+    "summary": "Single Channel Clock Translator",
     "level": "型号页"
   },
   {
     "model": "ZL30662",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30662",
-    "summary": "Microchip ZL30662",
+    "url": "https://www.microchip.com/en-us/product/ZL30662",
+    "summary": "Dual Channels Clock Translator",
     "level": "型号页"
   },
   {
     "model": "ZL30663",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30663",
-    "summary": "Microchip ZL30663",
+    "url": "https://www.microchip.com/en-us/product/ZL30663",
+    "summary": "Triple Channels Clock Translator",
     "level": "型号页"
   },
   {
     "model": "ZL30671",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30671",
-    "summary": "Microchip ZL30671",
+    "url": "https://www.microchip.com/en-us/product/ZL30671",
+    "summary": "Synchronous Ethernet Single Channel Packet Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30672",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30672",
-    "summary": "Microchip ZL30672",
+    "url": "https://www.microchip.com/en-us/product/ZL30672",
+    "summary": "Synchronous Ethernet Dual Channel Packet Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30673",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30673",
-    "summary": "Microchip ZL30673",
+    "url": "https://www.microchip.com/en-us/product/ZL30673",
+    "summary": "Synchronous Ethernet Triple Channel Packet Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30681",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30681",
-    "summary": "Microchip ZL30681",
+    "url": "https://www.microchip.com/en-us/product/ZL30681",
+    "summary": "One Channel Clock Translator",
     "level": "型号页"
   },
   {
     "model": "ZL30682",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30682",
-    "summary": "Microchip ZL30682",
+    "url": "https://www.microchip.com/en-us/product/ZL30682",
+    "summary": "Two Channel Clock Translator",
     "level": "型号页"
   },
   {
     "model": "ZL30683",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30683",
-    "summary": "Microchip ZL30683",
+    "url": "https://www.microchip.com/en-us/product/ZL30683",
+    "summary": "Three Channel Clock Translator",
     "level": "型号页"
   },
   {
     "model": "ZL30691",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30691",
-    "summary": "Microchip ZL30691",
+    "url": "https://www.microchip.com/en-us/product/ZL30691",
+    "summary": "Synchronous Ethernet Packet Single Channel Clock Network Synchronizers",
     "level": "型号页"
   },
   {
     "model": "ZL30692",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30692",
-    "summary": "Microchip ZL30692",
+    "url": "https://www.microchip.com/en-us/product/ZL30692",
+    "summary": "Synchronous Ethernet Packet Dual Channel Clock Network Synchronizers",
     "level": "型号页"
   },
   {
     "model": "ZL30693",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30693",
-    "summary": "Microchip ZL30693",
+    "url": "https://www.microchip.com/en-us/product/ZL30693",
+    "summary": "Synchronous Ethernet Packet Triple Channel Clock Network Synchronizers",
     "level": "型号页"
   },
   {
@@ -7620,56 +7593,56 @@ export const officialProducts = [
     "model": "ZL30721",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30721",
-    "summary": "Microchip ZL30721",
+    "url": "https://www.microchip.com/en-us/product/ZL30721",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Single Channel Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30722",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30722",
-    "summary": "Microchip ZL30722",
+    "url": "https://www.microchip.com/en-us/product/ZL30722",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Single Channel Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30723",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30723",
-    "summary": "Microchip ZL30723",
+    "url": "https://www.microchip.com/en-us/product/ZL30723",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Dual Channel Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30731",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30731",
-    "summary": "Microchip ZL30731",
+    "url": "https://www.microchip.com/en-us/product/ZL30731",
+    "summary": "PTP and SyncE Network Synchronizer with 1 Independent Channel",
     "level": "型号页"
   },
   {
     "model": "ZL30732",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30732",
-    "summary": "Microchip ZL30732",
+    "url": "https://www.microchip.com/en-us/product/ZL30732",
+    "summary": "PTP and SyncE Network Synchronizer with up to 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30732A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30732a",
-    "summary": "Microchip ZL30732A",
+    "url": "https://www.microchip.com/en-us/product/ZL30732A",
+    "summary": "2-Channel PTP and SyncE Network Synchronizer with eToD interface",
     "level": "型号页"
   },
   {
     "model": "ZL30732B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30732b",
-    "summary": "Microchip ZL30732B",
+    "url": "https://www.microchip.com/en-us/product/ZL30732B",
+    "summary": "PTP and SyncE Network Synchronizer with up to 2 Independent Channels",
     "level": "型号页"
   },
   {
@@ -7677,429 +7650,394 @@ export const officialProducts = [
     "brand": "Microchip",
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl30733",
-    "summary": "Microchip ZL30733",
+    "summary": "PTP and SyncE Network Synchronizer with up to 3 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30733A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30733a",
-    "summary": "Microchip ZL30733A",
+    "url": "https://www.microchip.com/en-us/product/ZL30733A",
+    "summary": "3-Channel PTP and SyncE Network Synchronizer with eToD interface",
     "level": "型号页"
   },
   {
     "model": "ZL30733AS",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30733as",
-    "summary": "Microchip ZL30733AS",
+    "url": "https://www.microchip.com/en-us/product/ZL30733AS",
+    "summary": "3-Channel PTP and SyncE Network Synchronizer with eToD interface(7x7mm))",
     "level": "型号页"
   },
   {
     "model": "ZL30733B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30733b",
-    "summary": "Microchip ZL30733B",
+    "url": "https://www.microchip.com/en-us/product/ZL30733B",
+    "summary": "PTP and SyncE Network Synchronizer with up to 3 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30734",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30734",
-    "summary": "Microchip ZL30734",
+    "url": "https://www.microchip.com/en-us/product/ZL30734",
+    "summary": "PTP and SyncE Network Synchronizer with up to 4 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30734B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30734b",
-    "summary": "Microchip ZL30734B",
+    "url": "https://www.microchip.com/en-us/product/ZL30734B",
+    "summary": "PTP and SyncE Network Synchronizer with up to 4 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30735",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30735",
-    "summary": "Microchip ZL30735",
+    "url": "https://www.microchip.com/en-us/product/ZL30735",
+    "summary": "PTP and SyncE Network Synchronizer with up to 5 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30735A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30735a",
-    "summary": "Microchip ZL30735A",
+    "url": "https://www.microchip.com/en-us/product/ZL30735A",
+    "summary": "PTP and SyncE Network Synchronizer with up to 5 Independent Channels with eToD interface",
     "level": "型号页"
   },
   {
     "model": "ZL30735B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30735b",
-    "summary": "Microchip ZL30735B",
+    "url": "https://www.microchip.com/en-us/product/ZL30735B",
+    "summary": "PTP and SyncE Network Synchronizer with up to 5 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30771",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30771",
-    "summary": "Microchip ZL30771",
+    "url": "https://www.microchip.com/en-us/product/ZL30771",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Single Channel Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30772",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30772",
-    "summary": "Microchip ZL30772",
+    "url": "https://www.microchip.com/en-us/product/ZL30772",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Dual Channel Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30773",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30773",
-    "summary": "Microchip ZL30773",
+    "url": "https://www.microchip.com/en-us/product/ZL30773",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Triple Channel Clock Network Synchronizer",
     "level": "型号页"
   },
   {
     "model": "ZL30791",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30791",
-    "summary": "Microchip ZL30791",
+    "url": "https://www.microchip.com/en-us/product/ZL30791",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Single Channel Clock Network Synchronizers",
     "level": "型号页"
   },
   {
     "model": "ZL30792",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30792",
-    "summary": "Microchip ZL30792",
+    "url": "https://www.microchip.com/en-us/product/ZL30792",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Dual Channel Clock Network Synchronizers",
     "level": "型号页"
   },
   {
     "model": "ZL30793",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30793",
-    "summary": "Microchip ZL30793",
+    "url": "https://www.microchip.com/en-us/product/ZL30793",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Triple Channel Clock Network Synchronizers",
     "level": "型号页"
   },
   {
     "model": "ZL30795",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30795",
-    "summary": "Microchip ZL30795",
+    "url": "https://www.microchip.com/en-us/product/ZL30795",
+    "summary": "IEEE 1588 and Synchronous Ethernet Packet Dual Channel Clock Network Synchronizers",
     "level": "型号页"
   },
   {
     "model": "ZL30833A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30833a",
-    "summary": "Microchip ZL30833A",
+    "url": "https://www.microchip.com/en-us/product/ZL30833A",
+    "summary": "SyncE Network Synchronizer with 3 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL30934A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl30934a",
-    "summary": "Microchip ZL30934A",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL38050",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl38050",
-    "summary": "Microchip ZL38050",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL38051",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl38051",
-    "summary": "Microchip ZL38051",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL38052",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl38052",
-    "summary": "Microchip ZL38052",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL38063",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl38063",
-    "summary": "Microchip ZL38063",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL38064",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl38064",
-    "summary": "Microchip ZL38064",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL38066",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl38066",
-    "summary": "Microchip ZL38066",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL38AMB",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl38amb",
-    "summary": "Microchip ZL38AMB",
+    "url": "https://www.microchip.com/en-us/product/ZL30934A",
+    "summary": "PTP and SyncE Network Synchronizer with up to 4 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL40200",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40200",
-    "summary": "Microchip ZL40200",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40200",
+    "summary": "2.5/3.3V Low Jitter 1:2 LVPECL Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40200-Data-Sheet.pdf"
   },
   {
     "model": "ZL40201",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40201",
-    "summary": "Microchip ZL40201",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40201",
+    "summary": "2.5/3.3V Low Jitter 1:2 LVPECL Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40201-Data-Sheet.pdf"
   },
   {
     "model": "ZL40202",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40202",
-    "summary": "Microchip ZL40202",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40202",
+    "summary": "2.5/3.3V Low Jitter 1:4 LVPECL Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40202-Data-Sheet.pdf"
   },
   {
     "model": "ZL40203",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40203",
-    "summary": "Microchip ZL40203",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40203",
+    "summary": "2.5/3.3V Low Jitter 1:4 LVPECL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40203-Data-Sheet.pdf"
   },
   {
     "model": "ZL40204",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40204",
-    "summary": "Microchip ZL40204",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40204",
+    "summary": "2.5/3.3V Low Jitter 1:6 LVPECL Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40204-Data-Sheet.pdf"
   },
   {
     "model": "ZL40205",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40205",
-    "summary": "Microchip ZL40205",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40205",
+    "summary": "2.5/3.3V Low Jitter 1:6 LVPECL Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40205-Data-Sheet.pdf"
   },
   {
     "model": "ZL40206",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40206",
-    "summary": "Microchip ZL40206",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40206",
+    "summary": "2.5/3.3V Low Jitter 1:8 LVPECL Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40206-Data-Sheet.pdf"
   },
   {
     "model": "ZL40207",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40207",
-    "summary": "Microchip ZL40207",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40207",
+    "summary": "2.5/3.3V Low Jitter 1:8 LVPECL Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40207-Data-Sheet.pdf"
   },
   {
     "model": "ZL40210",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40210",
-    "summary": "Microchip ZL40210",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40210",
+    "summary": "Precision 2:8 LVPECL Fanout Buffer with Glitch-free Input Reference Switching",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40210-Data-Sheet.pdf"
   },
   {
     "model": "ZL40212",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40212",
-    "summary": "Microchip ZL40212",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40212",
+    "summary": "2.5/3.3V 1:2 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40212-Data-Sheet.pdf"
   },
   {
     "model": "ZL40213",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40213",
-    "summary": "Microchip ZL40213",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40213",
+    "summary": "2.5/3.3V 1:2 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40213-Data-Sheet.pdf"
   },
   {
     "model": "ZL40214",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40214",
-    "summary": "Microchip ZL40214",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40214",
+    "summary": "2.5/3.3V 1:2 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40214-Data-Sheet.pdf"
   },
   {
     "model": "ZL40215",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40215",
-    "summary": "Microchip ZL40215",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40215",
+    "summary": "2.5/3.3V 1:4 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40215-Data-Sheet.pdf"
   },
   {
     "model": "ZL40216",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40216",
-    "summary": "Microchip ZL40216",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40216",
+    "summary": "2.5/3.3V 1:6 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40216-Data-Sheet.pdf"
   },
   {
     "model": "ZL40217",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40217",
-    "summary": "Microchip ZL40217",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40217",
+    "summary": "2.5/3.3V 1:6 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40217-Data-Sheet.pdf"
   },
   {
     "model": "ZL40218",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40218",
-    "summary": "Microchip ZL40218",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40218",
+    "summary": "Precision 1:8 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40218-Data-Sheet.pdf"
   },
   {
     "model": "ZL40219",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40219",
-    "summary": "Microchip ZL40219",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40219",
+    "summary": "1:8 LVDS Fanout Buffer w/ Internal Termination",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40219-Data-Sheet.pdf"
   },
   {
     "model": "ZL40220",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40220",
-    "summary": "Microchip ZL40220",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40220",
+    "summary": "Precision 1:6 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40220-Data-Sheet.pdf"
   },
   {
     "model": "ZL40221",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40221",
-    "summary": "Microchip ZL40221",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40221",
+    "summary": "Precision 1:6 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40221-Data-Sheet.pdf"
   },
   {
     "model": "ZL40223",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40223",
-    "summary": "Microchip ZL40223",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40223",
+    "summary": "Precision 1:8 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40223-Data-Sheet.pdf"
   },
   {
     "model": "ZL40226",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40226",
-    "summary": "Microchip ZL40226",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40226",
+    "summary": "Precision 1:8 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40226-Data-Sheet.pdf"
   },
   {
     "model": "ZL40227",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40227",
-    "summary": "Microchip ZL40227",
-    "level": "型号页"
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40227",
+    "summary": "Precision 2:8 LVDS Fanout Buffer",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/ZL40227-Data-Sheet.pdf"
   },
   {
     "model": "ZL40230",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40230",
-    "summary": "Microchip ZL40230",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40230",
+    "summary": "Precision 1:10 Low Skew/Low Jitter Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40230-Low-Skew-Low-Additive-Jitter-10-Output-LVPECL-LVDS-HCSL-Fanout-Buffer-with-One-LVCMOS-Output-DS20006803.pdf"
   },
   {
     "model": "ZL40231",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40231",
-    "summary": "Microchip ZL40231",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40231",
+    "summary": "Precision 1:10 Low Skew/Low Jitter Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40231-Low-Skew-Low-Additive-Jitter-10-Output-LVPECL-LVDS-HCSL-Fanout-Buffer-with-One-LVCMOS-Output-DS20006799.pdf"
   },
   {
     "model": "ZL40234",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40234",
-    "summary": "Microchip ZL40234",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40234",
+    "summary": "Precision 1:4 Low Skew/Low Jitter Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40234-Low-Skew-Low-Additive-Jitter-4-Output-LVPECL-LVDS-HCSL-Fanout-Buffer-with-One-LVCMOS-Output-DS20006824.pdf"
   },
   {
     "model": "ZL40235",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40235",
-    "summary": "Microchip ZL40235",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40235",
+    "summary": "Precision 1:5 Low Skew/Low Jitter Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40235-Low-Skew-Low-Additive-Jitter-3x5-LVPECL-LVDS-HCSL-Fanout-Buffer-with-One-LVCMOS-Output-DS20006807.pdf"
   },
   {
     "model": "ZL40240",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40240",
-    "summary": "Microchip ZL40240",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40240",
+    "summary": "Ten LVCMOS Output Low Additive Jitter Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40240-Ten-LVCMOS-Output-Low-Additive-Jitter-Fanout-Buffer-DS20006782.pdf"
   },
   {
     "model": "ZL40241",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40241",
-    "summary": "Microchip ZL40241",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40241",
+    "summary": "Ten LVCMOS Output Low Additive Jitter ePPS Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40241-Ten-LVCMOS-Output-Low-Additive-Jitter-Fanout-Buffer-DS20006783.pdf"
   },
@@ -8115,36 +8053,36 @@ export const officialProducts = [
   {
     "model": "ZL40251",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40251",
-    "summary": "Microchip ZL40251",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40251",
+    "summary": "Programmable 1:6 Multi-format Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40250-ZL40253-data-sheet-092920.pdf"
   },
   {
     "model": "ZL40252",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40252",
-    "summary": "Microchip ZL40252",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40252",
+    "summary": "Programmable 1:10 Multi-format Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40250-ZL40253-data-sheet-092920.pdf"
   },
   {
     "model": "ZL40253",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40253",
-    "summary": "Microchip ZL40253",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40253",
+    "summary": "Programmable 1:10 Multi-format Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40250-ZL40253-data-sheet-092920.pdf"
   },
   {
     "model": "ZL40255",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40255",
-    "summary": "Microchip ZL40255",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40255",
+    "summary": "Programmable 1:3 Multi-format Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40255-3-Output-Programmable-Fanout-Buffer-with-Multi-Format-IO-and-Dividers-DS20007025.pdf"
   },
@@ -8152,89 +8090,89 @@ export const officialProducts = [
     "model": "ZL40255A",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40255a",
-    "summary": "Microchip ZL40255A",
+    "url": "https://www.microchip.com/en-us/product/ZL40255A",
+    "summary": "6-Output LVCMOS ePPS Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40255A-6-Output-SPI-I2C-ePPS-Capable-CMOS-Fanout-Buffer-DS20007046.pdf"
   },
   {
     "model": "ZL40262",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40262",
-    "summary": "Microchip ZL40262",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40262",
+    "summary": "Ultra-Low Jitter and Individual Output Enabled PCIe Buffers",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40262-Two-Output-Ultra-Low-Additive-Phase-Noise-PCIe-Gen-1-to-5-and-UPI-QPI-Fanout-Buffer-DS20006843.pdf"
   },
   {
     "model": "ZL40264",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40264",
-    "summary": "Microchip ZL40264",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40264",
+    "summary": "Ultra-Low Jitter and Individual Output Enabled PCIe Buffers",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40264-Four-Output-Ultra-Low-Additive-Phase-Noise-PCIe-Gen-1-to-6-and-UPI-QPI-Fanout-Buffer-DS20006788.pdf"
   },
   {
     "model": "ZL40268",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40268",
-    "summary": "Microchip ZL40268",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40268",
+    "summary": "Low Skew, Low Additive Jitter, 8 output HCSL/LVDS/LVPECL ePPS PCIe Gen7 Fanout Buffer with per output enable control",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40268-Low-Skew-Low-Additive-Jitter-8-Output-HCSL-LVDS-LVPECL-Fanout-Buffer-with-Per-Enable-Control-DS20006412.pdf"
   },
   {
     "model": "ZL40272",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40272",
-    "summary": "Microchip ZL40272",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40272",
+    "summary": "12 Outputs Ultra-Low Additive Jitter PCIe Gen7 HCSL Fanout Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40272-Low-Skew-Low-Additive-Jitter-12-Output-HCSL-LVDS-LVPECL-Fanout-Buffer-with-Per-Output-Enable-Control-DS20006408.pdf"
   },
   {
     "model": "ZL40292",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40292",
-    "summary": "Microchip ZL40292",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40292",
+    "summary": "DB2000Q Low Jitter, Low Power 20-Output PCIe Gen6 Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40292-20-Output-DB2000Q-Buffer-with-Ultra-Low-Additive-Jitter-DS20006911.pdf"
   },
   {
     "model": "ZL40293",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40293",
-    "summary": "Microchip ZL40293",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40293",
+    "summary": "Low Jitter, Low Power, 20-Output, Gen6  PCIe Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40293-20-Output-PCIe-Gen1-2-3-4-5-6-Buffer-with-Ultra-Low-Additive-Jitter-DS20006919.pdf"
   },
   {
     "model": "ZL40294",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40294",
-    "summary": "Microchip ZL40294",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40294",
+    "summary": "DB2000QL Low Jitter, Low Power 20-Output PCIe Gen6 Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40294-20-Output-DB2000QL-Buffer-with-Ultra-Low-Additive-Jitter-DS20006768.pdf"
   },
   {
     "model": "ZL40294B",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40294b",
-    "summary": "Microchip ZL40294B",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40294B",
+    "summary": "DB2000QL Low Jitter, Low Power 20-Output PCIe Gen 7 Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40294B-20-Output-DB2000QL-Buffer-with-Ultra-Low-Additive-Jitter-DS20006962.pdf"
   },
   {
     "model": "ZL40295",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40295",
-    "summary": "Microchip ZL40295",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL40295",
+    "summary": "Low Jitter, Low Power, 20-Output, Gen7  PCIe Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40295-20-Output-PCIe-Gen-1-2-3-4-5-and-6-Buffer-with-Ultra-Low-Additive-Jitter-DS20006922.pdf"
   },
@@ -8242,8 +8180,8 @@ export const officialProducts = [
     "model": "ZL40295B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40295b",
-    "summary": "Microchip ZL40295B",
+    "url": "https://www.microchip.com/en-us/product/ZL40295B",
+    "summary": "Low Jitter, Low Power, 20-Output, Gen7  PCIe Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40295B-20-Output-PCIe-Buffer-with-Ultra-Low-Additive-Jitter-DS20007195.pdf"
   },
@@ -8251,50 +8189,18 @@ export const officialProducts = [
     "model": "ZL40296",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40296",
-    "summary": "Microchip ZL40296",
+    "url": "https://www.microchip.com/en-us/product/ZL40296",
+    "summary": "12-Outputs Ultra-Low Jitter, PCIe Gen7 LP-HCSL Buffer",
     "level": "型号页"
   },
   {
     "model": "ZL40308",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl40308",
-    "summary": "Microchip ZL40308",
+    "url": "https://www.microchip.com/en-us/product/ZL40308",
+    "summary": "8-Outputs Ultra-Low Jitter, PCIe Gen7 LP-HCSL Buffer",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/ZL40308-8-Output-Ultra-Low-Additive-Jitter-PCIe-Gen-5-6-7-Fanout-Buffer-DS20007106.pdf"
-  },
-  {
-    "model": "ZL50058",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl50058",
-    "summary": "Microchip ZL50058",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL70103",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl70103",
-    "summary": "Microchip ZL70103",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL70123",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl70123",
-    "summary": "Microchip ZL70123",
-    "level": "型号页"
-  },
-  {
-    "model": "ZL70323",
-    "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl70323",
-    "summary": "Microchip ZL70323",
-    "level": "型号页"
   },
   {
     "model": "ZL79124",
@@ -8324,48 +8230,48 @@ export const officialProducts = [
     "model": "ZL80032",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl80032",
-    "summary": "Microchip ZL80032",
+    "url": "https://www.microchip.com/en-us/product/ZL80032",
+    "summary": "SyncE Network Synchronizer with 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL80132B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl80132b",
-    "summary": "Microchip ZL80132B",
+    "url": "https://www.microchip.com/en-us/product/ZL80132B",
+    "summary": "SyncE Network Synchronizer with 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL80640B",
     "brand": "Microchip",
-    "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl80640b",
-    "summary": "Microchip ZL80640B",
+    "type": "时钟缓冲器",
+    "url": "https://www.microchip.com/en-us/product/ZL80640B",
+    "summary": "ePPS TimeBuffer with up to 4 Inputs and 12 Outputs",
     "level": "型号页"
   },
   {
     "model": "ZL80732",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl80732",
-    "summary": "Microchip ZL80732",
+    "url": "https://www.microchip.com/en-us/product/ZL80732",
+    "summary": "PTP and SyncE Network Synchronizer with up to 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL80932B",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl80932b",
-    "summary": "Microchip ZL80932B",
+    "url": "https://www.microchip.com/en-us/product/ZL80932B",
+    "summary": "PTP and SyncE Network Synchronizer with up to 2 Independent Channels",
     "level": "型号页"
   },
   {
     "model": "ZL81000",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl81000",
-    "summary": "Microchip ZL81000",
+    "url": "https://www.microchip.com/en-us/product/ZL81000",
+    "summary": "Dual Channel T1/E1/J1 Transceiver",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TIM/ProductDocuments/DataSheets/ZL81000_data_sheet_082818.pdf"
   },
@@ -8373,8 +8279,8 @@ export const officialProducts = [
     "model": "ZL81001",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/zl81001",
-    "summary": "Microchip ZL81001",
+    "url": "https://www.microchip.com/en-us/product/ZL81001",
+    "summary": "Single Channel T1/E1/J1 Transceiver",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TIM/ProductDocuments/DataSheets/ZL81001+data+sheet+112221.pdf"
   },
@@ -8384,7 +8290,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl88601",
     "summary": "Microchip ZL88601",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/Secure/en/DeviceDoc/Microsemi_Voice_Line_Circuits_ZL88601_602_Data_Sheet_v7_141956(web).pdf"
   },
   {
     "model": "ZL88602",
@@ -8392,7 +8299,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl88602",
     "summary": "Microchip ZL88602",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/Secure/en/DeviceDoc/Microsemi_Voice_Line_Circuits_ZL88601_602_Data_Sheet_v7_141956(web).pdf"
   },
   {
     "model": "ZL88701",
@@ -8400,7 +8308,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl88701",
     "summary": "Microchip ZL88701",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/Secure/en/DeviceDoc/Microsemi_Voice_Line_Circuits_ZL88701_702_Data_Sheet_v8_141606(web).pdf"
   },
   {
     "model": "ZL88702",
@@ -8408,7 +8317,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl88702",
     "summary": "Microchip ZL88702",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/Secure/en/DeviceDoc/Microsemi_Voice_Line_Circuits_ZL88701_702_Data_Sheet_v8_141606(web).pdf"
   },
   {
     "model": "ZL88801",
@@ -8416,14 +8326,15 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl88801",
     "summary": "Microchip ZL88801",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/Secure/en/DeviceDoc/Microsemi_Voice_Line_Circuits_ZL88801_Data_Sheet_v6_146161(web).pdf"
   },
   {
     "model": "PLA133-97",
     "brand": "Microchip",
     "type": "时钟缓冲器",
-    "url": "https://www.microchip.com/en-us/product/pla133-97",
-    "summary": "PLA133 97 Low Power DC to 160MHz 1 9 Fanout Buffer IC for Automotive DS20006359C",
+    "url": "https://www.microchip.com/en-us/product/PLA133-97",
+    "summary": "9-Output CMOS Buffer Automotive Grade 1",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PLA133-97-Low-Power-DC-to-160MHz-1-9-Fanout-Buffer-IC-for-Automotive-DS20006359C.pdf"
   },
@@ -8431,8 +8342,8 @@ export const officialProducts = [
     "model": "VT-860B",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-860b",
-    "summary": "VT 860B Temperature Compensated Crystal Oscillator DS20006988",
+    "url": "https://www.microchip.com/en-us/product/VT-860B",
+    "summary": "Standard TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-860B-Temperature-Compensated-Crystal-Oscillator-DS20006988.pdf"
   },
@@ -8448,18 +8359,18 @@ export const officialProducts = [
   {
     "model": "VC-827",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-827",
-    "summary": "VC 827 Differential LVPECL LVDS Crystal Oscillator DS20007003",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-827",
+    "summary": "Vectron's VC-827 Crystal Oscillator is a quartz stabilized, very low jitter differential output oscillator, operating off a 2.5 or 3.3 volt power supply in a hermetically sealed 3.2 x 2.5 ceramic package. Vectron continues to develop solutions that deliver high performance in cost effective solutions. The VC-827 is specifically designed for applications that require low phase jitter, increased operating temperature up to 105&#176;C and a small footprint all at a price point that remains in-line with current less capable solutions.",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-827-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007003.pdf"
   },
   {
     "model": "VCC1A",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vcc1a",
-    "summary": "VCC1A CMOS Crystal Oscillator DS20006675",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VCC1A",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VCC1A-CMOS-Crystal-Oscillator-DS20006675.pdf"
   },
@@ -8475,9 +8386,9 @@ export const officialProducts = [
   {
     "model": "VC-714",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-714",
-    "summary": "VC 714 LVPECL LVDS and HCSL Crystal Oscillator DS20006509",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-714",
+    "summary": "Low Jitter Differential Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-714-LVPECL-LVDS-and-HCSL-Crystal-Oscillator-DS20006509.pdf"
   },
@@ -8485,8 +8396,8 @@ export const officialProducts = [
     "model": "VT-860A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-860a",
-    "summary": "VT 860A Temperature Compensated Crystal Oscillator DS20006648",
+    "url": "https://www.microchip.com/en-us/product/VT-860A",
+    "summary": "Standard TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-860A-Temperature-Compensated-Crystal-Oscillator-DS20006648.pdf"
   },
@@ -8494,8 +8405,8 @@ export const officialProducts = [
     "model": "VT-820B",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-820b",
-    "summary": "VT 820B Temperature Compensated Crystal Oscillator DS20006945",
+    "url": "https://www.microchip.com/en-us/product/VT-820B",
+    "summary": "Standard TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-820B-Temperature-Compensated-Crystal-Oscillator-DS20006945.pdf"
   },
@@ -8503,26 +8414,26 @@ export const officialProducts = [
     "model": "VT-701A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-701a",
-    "summary": "VT 701A Temperature Compensated Crystal Oscillator DS20006786",
+    "url": "https://www.microchip.com/en-us/product/VT-701A",
+    "summary": "Stratum 3 TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-701A-Temperature-Compensated-Crystal-Oscillator-DS20006786.pdf"
   },
   {
     "model": "VC-889",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-889",
-    "summary": "VC 889 32.768kHz CMOS Crystal Oscillator DS20006498B",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-889",
+    "summary": "Standard Oscillator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-889-32.768kHz-CMOS-Crystal-Oscillator-DS20006498B.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-889-32.768kHz-CMOS-Crystal-Oscillator-DS20006498A.pdf"
   },
   {
     "model": "VT-702A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-702a",
-    "summary": "VT 702A Temperature Compensated Crystal Oscillator DS20006696",
+    "url": "https://www.microchip.com/en-us/product/VT-702A",
+    "summary": "Standard",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-702A-Temperature-Compensated-Crystal-Oscillator-DS20006696.pdf"
   },
@@ -8530,8 +8441,8 @@ export const officialProducts = [
     "model": "PLA133-47",
     "brand": "Microchip",
     "type": "时钟缓冲器",
-    "url": "https://www.microchip.com/en-us/product/pla133-47",
-    "summary": "PLA133 47 Low Power DC to 160MHz 1 4 Fanout Buffer IC for Automotive DS20006357D",
+    "url": "https://www.microchip.com/en-us/product/PLA133-47",
+    "summary": "4 Output CMOS Buffer Automotive Grade 1",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PLA133-47-Low-Power-DC-to-160MHz-1-4-Fanout-Buffer-IC-for-Automotive-DS20006357D.pdf"
   },
@@ -8539,8 +8450,8 @@ export const officialProducts = [
     "model": "VT-704A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-704a",
-    "summary": "VT 704A Temperature Compensated Crystal Oscillator DS20006697",
+    "url": "https://www.microchip.com/en-us/product/VT-704A",
+    "summary": "Standard TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-704A-Temperature-Compensated-Crystal-Oscillator-DS20006697.pdf"
   },
@@ -8548,8 +8459,8 @@ export const officialProducts = [
     "model": "VT-841A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-841a",
-    "summary": "VT 841A Temperature Compensated Crystal Oscillator DS20006647A",
+    "url": "https://www.microchip.com/en-us/product/VT-841A",
+    "summary": "Standard TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-841A-Temperature-Compensated-Crystal-Oscillator-DS20006647A.pdf"
   },
@@ -8565,18 +8476,18 @@ export const officialProducts = [
   {
     "model": "VC-820A",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-820a",
-    "summary": "VC 820A CMOS Crystal Oscillator DS20006739",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-820A",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-820A-CMOS-Crystal-Oscillator-DS20006739.pdf"
   },
   {
     "model": "VC-806A",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-806a",
-    "summary": "VC 806A Crystal Oscillator DS20007002",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-806A",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-806A-Crystal-Oscillator-DS20007002.pdf"
   },
@@ -8584,26 +8495,26 @@ export const officialProducts = [
     "model": "VT-820A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-820a",
-    "summary": "VT 820A Temperature Compensated Crystal Oscillator DS20006646",
+    "url": "https://www.microchip.com/en-us/product/VT-820A",
+    "summary": "Standard TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-820A-Temperature-Compensated-Crystal-Oscillator-DS20006646.pdf"
   },
   {
     "model": "MIC1551",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/mic1551",
-    "summary": "MIC1551 53 IttyBitty RC Type 555 Timer Oscillator DS20006985",
+    "type": "时钟发生器",
+    "url": "https://www.microchip.com/en-us/product/MIC1551",
+    "summary": "555 RC Timer with Trigger Input, 500 kHz, 2.7V to 18V",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/MIC1551-53-IttyBitty-RC-Type-555-Timer-Oscillator-DS20006985.pdf"
   },
   {
     "model": "VCC4A",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vcc4a",
-    "summary": "VCC4A CMOS Crystal Oscillator DS20006749",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VCC4A",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VCC4A-CMOS-Crystal-Oscillator-DS20006749.pdf"
   },
@@ -8611,17 +8522,17 @@ export const officialProducts = [
     "model": "VT-825",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-825",
-    "summary": "VT 825 Temperature Compensated Crystal Oscillator DS20006901",
+    "url": "https://www.microchip.com/en-us/product/VT-825",
+    "summary": "High Frequency TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-825-Temperature-Compensated-Crystal-Oscillator-DS20006901.pdf"
   },
   {
     "model": "VC-711",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-711",
-    "summary": "VC 711 Differential LVPECL LVDS Crystal Oscillator DS20007011",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-711",
+    "summary": "Low Jitter Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-711-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007011.pdf"
   },
@@ -8629,17 +8540,17 @@ export const officialProducts = [
     "model": "VT-804A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-804a",
-    "summary": "VT 804A Voltage Controlled Temperature Compensated Crystal Oscillator DS20006645A",
+    "url": "https://www.microchip.com/en-us/product/VT-804A",
+    "summary": "Stratum 3 TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-804A-Voltage-Controlled-Temperature-Compensated-Crystal-Oscillator-DS20006645A.pdf"
   },
   {
     "model": "VC-830",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-830",
-    "summary": "VC 830 LVPECL LVDS HCSL Crystal Oscillator DS20006510",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-830",
+    "summary": "Low Jitter Differential Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-830-LVPECL-LVDS-HCSL-Crystal-Oscillator-DS20006510.pdf"
   },
@@ -8647,8 +8558,8 @@ export const officialProducts = [
     "model": "VT-822A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-822a",
-    "summary": "VT 822A Voltage Controlled Temperature Compensated Crystal Oscillator DS20006689",
+    "url": "https://www.microchip.com/en-us/product/VT-822A",
+    "summary": "Standard TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-822A-Voltage-Controlled-Temperature-Compensated-Crystal-Oscillator-DS20006689.pdf"
   },
@@ -8656,8 +8567,8 @@ export const officialProducts = [
     "model": "VT-706A",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-706a",
-    "summary": "VT 706A Temperature Compensated Crystal Oscillator DS20006764",
+    "url": "https://www.microchip.com/en-us/product/VT-706A",
+    "summary": "Stratum 3 TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-706A-Temperature-Compensated-Crystal-Oscillator-DS20006764.pdf"
   },
@@ -8665,26 +8576,26 @@ export const officialProducts = [
     "model": "SYA75608",
     "brand": "Microchip",
     "type": "时钟缓冲器",
-    "url": "https://www.microchip.com/en-us/product/sya75608",
-    "summary": "SYA75608 612 8 or 12 Output Ultra Low Additive Jitter PCIe 1 2 3 4 5 6 Clock Buffer for Automotive DS20006687",
+    "url": "https://www.microchip.com/en-us/product/SYA75608",
+    "summary": "Ultra-Low Additive Jitter PCIe 8 Outputs LP-HCSL with per output enable control, automotive-grade 2 qualified",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SYA75608-612-8-or-12-Output-Ultra-Low-Additive-Jitter-PCIe-1-2-3-4-5-6-Clock-Buffer-for-Automotive-DS20006687.pdf"
   },
   {
     "model": "VC-801A",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-801a",
-    "summary": "VC 801A CMOS Crystal Oscillator DS20006740",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-801A",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-801A-CMOS-Crystal-Oscillator-DS20006740.pdf"
   },
   {
     "model": "VC-840A",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-840a",
-    "summary": "VC 840A CMOS Crystal Oscillator DS20006760",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-840A",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-840A-CMOS-Crystal-Oscillator-DS20006760.pdf"
   },
@@ -8692,8 +8603,8 @@ export const officialProducts = [
     "model": "PLA133-67",
     "brand": "Microchip",
     "type": "时钟缓冲器",
-    "url": "https://www.microchip.com/en-us/product/pla133-67",
-    "summary": "PLA133 67 Low Power DC to 160MHz 1 6 Fanout Buffer IC for Automotive DS20006358C",
+    "url": "https://www.microchip.com/en-us/product/PLA133-67",
+    "summary": "6 Output CMOS Buffer Automotive Grade 1",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/PLA133-67-Low-Power-DC-to-160MHz-1-6-Fanout-Buffer-IC-for-Automotive-DS20006358C.pdf"
   },
@@ -8701,8 +8612,8 @@ export const officialProducts = [
     "model": "MAX24288",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/max24288",
-    "summary": "MAX24288 data sheet 2019 04",
+    "url": "https://www.microchip.com/en-us/product/MAX24288",
+    "summary": "IEEE 1588 Clock and Packet Timestamper and 1Gbps Parallel-to-Serial MII Converter",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TIM/ProductDocuments/DataSheets/MAX24288-data-sheet-2019-04.pdf"
   },
@@ -8710,17 +8621,17 @@ export const officialProducts = [
     "model": "MAX24287",
     "brand": "Microchip",
     "type": "时钟器件",
-    "url": "https://www.microchip.com/en-us/product/max24287",
-    "summary": "MAX24287 data sheet 2019 04",
+    "url": "https://www.microchip.com/en-us/product/MAX24287",
+    "summary": "1Gbps Parallel-to-Serial MII Converter",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TIM/ProductDocuments/DataSheets/MAX24287-data-sheet-2019-04.pdf"
   },
   {
     "model": "VX-815",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vx-815",
-    "summary": "VX 815 Voltage Controlled Crystal Oscillator DS20007062",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/VX-815",
+    "summary": "CMOS VCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VX-815-Voltage-Controlled-Crystal-Oscillator-DS20007062.pdf"
   },
@@ -8728,87 +8639,87 @@ export const officialProducts = [
     "model": "VT-804B",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-804b",
-    "summary": "VT 804B Temperature Compensated Crystal Oscillator DS20006963",
+    "url": "https://www.microchip.com/en-us/product/VT-804B",
+    "summary": "Stratum 3 TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-804B-Temperature-Compensated-Crystal-Oscillator-DS20006963.pdf"
   },
   {
     "model": "VX-816",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vx-816",
-    "summary": "VX 816 Voltage Controlled Crystal Oscillator DS20007110",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/VX-816",
+    "summary": "LVPECL VCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VX-816-Voltage-Controlled-Crystal-Oscillator-DS20007110.pdf"
   },
   {
     "model": "VX-715",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vx-715",
-    "summary": "VX 715 Voltage Controlled Crystal Oscillator DS20007061",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/VX-715",
+    "summary": "CMOS VCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VX-715-Voltage-Controlled-Crystal-Oscillator-DS20007061.pdf"
   },
   {
     "model": "VX-716",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vx-716",
-    "summary": "VX 716 Voltage Controlled Crystal Oscillator DS20007109",
+    "type": "VCXO",
+    "url": "https://www.microchip.com/en-us/product/VX-716",
+    "summary": "LVPECL VCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VX-716-Voltage-Controlled-Crystal-Oscillator-DS20007109.pdf"
   },
   {
     "model": "VCC1",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vcc1",
-    "summary": "VCC1 CMOS Crystal Oscillator DS20007124",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VCC1",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VCC1-CMOS-Crystal-Oscillator-DS20007124.pdf"
   },
   {
     "model": "VC-840",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-840",
-    "summary": "VC 840 CMOS Crystal Oscillator DS20007133",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-840",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-840-CMOS-Crystal-Oscillator-DS20007133.pdf"
   },
   {
     "model": "VC-844",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-844",
-    "summary": "VC 844 LVPECL LVDS Crystal Oscillator DS20006581",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-844",
+    "summary": "Low Jitter Differential Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-844-LVPECL-LVDS-Crystal-Oscillator-DS20006581.pdf"
   },
   {
     "model": "VC-826",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-826",
-    "summary": "VC 826 HCSL LVPECL LVDS Crystal Oscillator DS20007138",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-826",
+    "summary": "Low Power Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-826-HCSL-LVPECL-LVDS-Crystal-Oscillator-DS20007138.pdf"
   },
   {
     "model": "VC-820",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-820",
-    "summary": "VC 820 CMOS Crystal Oscillator DS20006895",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-820",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-820-CMOS-Crystal-Oscillator-DS20006895.pdf"
   },
   {
     "model": "VC-708",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
+    "type": "石英振荡器",
     "url": "https://www.microchip.com/en-us/product/vc-708",
     "summary": "VC 708 LVPECL LVDS Crystal Oscillator with Ultra low Phase Noise DS20007140",
     "level": "型号页",
@@ -8817,45 +8728,45 @@ export const officialProducts = [
   {
     "model": "VC-709",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-709",
-    "summary": "VC 709 HCSL LVDS LVPECL Crystal Oscillator DS20007142",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-709",
+    "summary": "Low Power Differential Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-709-HCSL-LVDS-LVPECL-Crystal-Oscillator-DS20007142.pdf"
   },
   {
     "model": "VCC4",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vcc4",
-    "summary": "VCC4 1.8V 2.5V 3.3V or 5V CMOS Oscillator DS20007155",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VCC4",
+    "summary": "Vectron’s VCC4 Crystal Oscillator (XO) is a quartz stabilized square wave generator with a CMOS output. The VCC4 uses fundamental or 3rd overtone crystals resulting in very low jitter performance, and a monolithic IC which improves reliability and reduces cost.",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VCC4-1.8V-2.5V-3.3V-or-5V-CMOS-Oscillator-DS20007155.pdf"
   },
   {
     "model": "VC-801",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-801",
-    "summary": "VC 801 CMOS Crystal Oscillator DS20007163",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-801",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-801-CMOS-Crystal-Oscillator-DS20007163.pdf"
   },
   {
     "model": "VC-9B",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-9b",
-    "summary": "VC 9B 1.2V CMOS Crystal Oscillator DS20007023",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-9B",
+    "summary": "1.2V Oscillator, CMOS, single ended",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-9B-1.2V-CMOS-Crystal-Oscillator-DS20007023.pdf"
   },
   {
     "model": "VC-864",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-864",
-    "summary": "VC 864 LVPECL LVDS or HCSL Crystal Oscillator DS20007028",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-864",
+    "summary": "Low Jitter Differential Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-864-LVPECL-LVDS-or-HCSL-Crystal-Oscillator-DS20007028.pdf"
   },
@@ -8863,17 +8774,17 @@ export const officialProducts = [
     "model": "VT-824B",
     "brand": "Microchip",
     "type": "TCXO",
-    "url": "https://www.microchip.com/en-us/product/vt-824b",
-    "summary": "VT 824B Temperature Compensated Crystal Oscillator TCXO DS20007081",
+    "url": "https://www.microchip.com/en-us/product/VT-824B",
+    "summary": "Stratum 3 TCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-824B-Temperature-Compensated-Crystal-Oscillator-TCXO-DS20007081.pdf"
   },
   {
     "model": "VC-870",
     "brand": "Microchip",
-    "type": "MEMS 振荡器",
-    "url": "https://www.microchip.com/en-us/product/vc-870",
-    "summary": "VC 870 CMOS Crystal Oscillator DS20007188",
+    "type": "石英振荡器",
+    "url": "https://www.microchip.com/en-us/product/VC-870",
+    "summary": "Standard Oscillator",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-870-CMOS-Crystal-Oscillator-DS20007188.pdf"
   },
@@ -10406,6 +10317,2942 @@ export const officialProducts = [
     "level": "型号页",
     "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2024/02/Taitien-Low-Power-Atomic-Oscillator-DTA-450.pdf",
     "datasheetVerified": true
+  },
+  {
+    "model": "MCP79520",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79520",
+    "summary": "SPI GP RTCC, 2Kb EE, 64B SRAM,ID",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+  },
+  {
+    "model": "MCP79510",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79510",
+    "summary": "SPI GPP RTCC w/1k EEPROM, 64B SRAM and Unique ID.",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+  },
+  {
+    "model": "MCP79511",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79511",
+    "summary": "SPI GPP RTCC w/1k EEPROM, 64B SRAM and EUI-48",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+  },
+  {
+    "model": "MCP79512",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79512",
+    "summary": "SPI GPP RTCC w/1k EEPROM, 64B SRAM and EUI-64",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+  },
+  {
+    "model": "MCP79522",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79522",
+    "summary": "SPI GP RTCC, 2Kb EE, 64B SRAM, EUI-64",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+  },
+  {
+    "model": "MCP79521",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79521",
+    "summary": "SPI GP RTCC, 2Kb EE, 64B SRAM, EUI-48",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+  },
+  {
+    "model": "MCP795W12",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP795W12",
+    "summary": "SPI GPP RTCC, 1Kb EE, 64B SRAM, WDT, Event Detect, EUI-64",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP795W1X-MCP795W2X-Battery-Backed-SPI-RTCC-with-Enhanced-Features-DS20002280.pdf"
+  },
+  {
+    "model": "MCP795W10",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP795W10",
+    "summary": "SPI GPP RTCC, 1Kb EE, 64B SRAM, WDT, Event Detect, ID",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP795W1X-MCP795W2X-Battery-Backed-SPI-RTCC-with-Enhanced-Features-DS20002280.pdf"
+  },
+  {
+    "model": "MCP795W11",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP795W11",
+    "summary": "SPI GPP RTCC, 1Kb EE, 64B SRAM, WDT, Event Detect, EUI-48",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP795W1X-MCP795W2X-Battery-Backed-SPI-RTCC-with-Enhanced-Features-DS20002280.pdf"
+  },
+  {
+    "model": "MCP795W20",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP795W20",
+    "summary": "SPI GPP RTCC, 2Kb EE, 64B SRAM, WD Timer, Event Detect, ID",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP795W1X-MCP795W2X-Battery-Backed-SPI-RTCC-with-Enhanced-Features-DS20002280.pdf"
+  },
+  {
+    "model": "MCP795W22",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP795W22",
+    "summary": "SPI GPP RTCC, 2Kb EE, 64B SRAM, WDT, Event Detect, EUI-64",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP795W1X-MCP795W2X-Battery-Backed-SPI-RTCC-with-Enhanced-Features-DS20002280.pdf"
+  },
+  {
+    "model": "MCP795W21",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP795W21",
+    "summary": "SPI GPP RTCC, 2Kb EE, 64B SRAM, WDT, Event Detect, EUI-48",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP795W1X-MCP795W2X-Battery-Backed-SPI-RTCC-with-Enhanced-Features-DS20002280.pdf"
+  },
+  {
+    "model": "SM803",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/SM803",
+    "summary": "12-Output Low Jitter Clock Generator PCIe Gen 6.0",
+    "type": "时钟发生器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SM803xxx-Flexible-Ultra-Low-Jitter-Clock-Synthesizer-DS20005667.pdf"
+  },
+  {
+    "model": "MCP7940M",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP7940M",
+    "summary": "RTCC with SRAM (no battery backing)",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/MCP7940M-Low-CostI2C-RTCC-with-SRAM-20002292C.pdf"
+  },
+  {
+    "model": "MCP79400",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79400",
+    "summary": "I2C GP RTCC,64B SRAM,ID",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP79400-MCP79401-MCP79402-Battery-Backed-I2C_RTCC-DS20005009.pdf"
+  },
+  {
+    "model": "MCP7940N",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP7940N",
+    "summary": "Battery Backed RTCC",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7940N-Battery-Backed-I2C-RTCC-with-SRAM-20005010J.pdf"
+  },
+  {
+    "model": "MCP79410",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79410",
+    "summary": "I2C RTCC, 1Kb EE, 64B SRAM",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP79410-MCP79411-MCP79412-Battery-Backed-I2C-RTCC-DS20002266.pdf"
+  },
+  {
+    "model": "MCP79401",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79401",
+    "summary": "I2C GP RTCC, 64B SRAM, EUI-48",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP79400-MCP79401-MCP79402-Battery-Backed-I2C_RTCC-DS20005009.pdf"
+  },
+  {
+    "model": "MCP79402",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79402",
+    "summary": "I2C GP RTCC, 64B SRAM, EUI-64",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP79400-MCP79401-MCP79402-Battery-Backed-I2C_RTCC-DS20005009.pdf"
+  },
+  {
+    "model": "MCP79411",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79411",
+    "summary": "I2C RTCC, 1Kb EE, 64B SRAM, EUI-48",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP79410-MCP79411-MCP79412-Battery-Backed-I2C-RTCC-DS20002266.pdf"
+  },
+  {
+    "model": "MCP79412",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MCP79412",
+    "summary": "I2C RTCC, 1Kb EE, 64B SRAM, EUI-64",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP79410-MCP79411-MCP79412-Battery-Backed-I2C-RTCC-DS20002266.pdf"
+  },
+  {
+    "model": "MIC1557",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MIC1557",
+    "summary": "555 RC Timer/Oscillator, 5MHz, 2.7V to 18V with Shutdown",
+    "type": "时钟发生器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/MIC1555-57-IttyBitty-RC-Timer-Oscillator-DS20005730B.pdf"
+  },
+  {
+    "model": "MIC1553",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MIC1553",
+    "summary": "555 RC Timer with Trigger Input, 500 kHz, 2.7V to 18V",
+    "type": "时钟发生器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/MIC1551-53-IttyBitty-RC-Type-555-Timer-Oscillator-DS20006985.pdf"
+  },
+  {
+    "model": "MIC1555",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MIC1555",
+    "summary": "555 RC Timer/Oscillator, 5MHz, 2.7V to 18V with Trigger Input",
+    "type": "时钟发生器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/MIC1555-57-IttyBitty-RC-Timer-Oscillator-DS20005730B.pdf"
+  },
+  {
+    "model": "PL500-15",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PL500-15",
+    "summary": "1 to 18MHz LVCMOS Output VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL500-15-16.pdf"
+  },
+  {
+    "model": "PL610-03",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PL610-03",
+    "summary": "1.8V-3.3V Single IC XO with Frequency Tuning Up to 130MHz)",
+    "type": "时钟发生器",
+    "level": "型号页"
+  },
+  {
+    "model": "PL663-28",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PL663-28",
+    "summary": "140-160 MHz in,280-320 MHz out, LVPECL output, 2x AFM",
+    "type": "时钟发生器",
+    "level": "型号页"
+  },
+  {
+    "model": "EX-423",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-423",
+    "summary": "Low Power, High Stability EMXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/EX-423.pdf"
+  },
+  {
+    "model": "LT-709",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LT-709",
+    "summary": "Low Earth Orbit TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LT-709.pdf"
+  },
+  {
+    "model": "TX-803",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-803",
+    "summary": "High Shock / Low g-Sensitivity TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-803-DS00006220.pdf"
+  },
+  {
+    "model": "MD-990-0011",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-990-0011",
+    "summary": "Microchip Timing Module for Data Center Servers",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "OX-176",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-176",
+    "summary": "Ultra Low Phase Noise / Low ADEV",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-176.pdf"
+  },
+  {
+    "model": "OX-210",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-210",
+    "summary": "Ultra Low Phase Noise / Low ADEV",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-210.pdf"
+  },
+  {
+    "model": "MD-013-ULTRA-CLEAN-100",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-013-ULTRA-CLEAN-100",
+    "summary": "60x114mm Low Phase Noise / Low ADEV GNSS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-013-ULTRA-CLEAN-100.pdf"
+  },
+  {
+    "model": "MX-208",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX-208",
+    "summary": "High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-208.pdf"
+  },
+  {
+    "model": "OX-010",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-010",
+    "summary": "Harsh Environment/Ultra Low Phase Noise/Low g-sens",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-010.pdf"
+  },
+  {
+    "model": "OX-011",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-011",
+    "summary": "Harsh Environment/Ultra Low Phase Noise/Low g-sens",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-011.pdf"
+  },
+  {
+    "model": "DOC221340-2126",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC221340-2126",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2126 Space TCXO DOC221340-2126",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC221340-300-krad%28Si%29-Tolerant-LVDS-Hybrid-TCXO-DS00006051.pdf"
+  },
+  {
+    "model": "DOC221340-2136",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC221340-2136",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2136 Space TCXO DOC221340-2136",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC221340-300-krad%28Si%29-Tolerant-LVDS-Hybrid-TCXO-DS00006051.pdf"
+  },
+  {
+    "model": "DOC221340-2226",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC221340-2226",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2226 Space TCXO DOC221340-2226",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC221340-300-krad%28Si%29-Tolerant-LVDS-Hybrid-TCXO-DS00006051.pdf"
+  },
+  {
+    "model": "DOC221340-2236",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC221340-2236",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2236 Space TCXO DOC221340-2236",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC221340-300-krad%28Si%29-Tolerant-LVDS-Hybrid-TCXO-DS00006051.pdf"
+  },
+  {
+    "model": "DOC221340",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC221340",
+    "summary": "Hi-Rel Standard for 300krad LVDS TCXOs",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC221340-300-krad%28Si%29-Tolerant-LVDS-Hybrid-TCXO-DS00006051.pdf"
+  },
+  {
+    "model": "DOC203679-1206",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1206",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1206 Space Clock DOC203679-1206",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "DOC203679-1238",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1238",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1238 Space Clock DOC203679-1238",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "DOC206903-1606",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1606",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1603 Space Clock DOC206903-1603",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "DOC206903-1638",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1638",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1619 Space Clock DOC206903-1619",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "LX-820",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LX-820",
+    "summary": "New Space XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LX-820-New-Space-LEO-Crystal-Oscillator-DS20007199.pdf"
+  },
+  {
+    "model": "DOC203810-1321",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203810-1321",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1321 Space Clock DOC203810-1321",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203810-LVPECL-Hybrid-Clock-Oscillator-DS00005957.pdf"
+  },
+  {
+    "model": "DOC206218-5116",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206218-5116",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5116 Space VCXO DOC206218-5116",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206218-ACMOS-Hybrid-VCXO-DS00005895.pdf"
+  },
+  {
+    "model": "OS-68338-1109",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1109",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1109 Space Clock OS-68338-1109",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OH-170",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-170",
+    "summary": "Harsh Environment/High Stability",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-170.pdf"
+  },
+  {
+    "model": "LT-400",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LT-400",
+    "summary": "Low Earth Orbit TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LT-400_%287-26-2023%29.pdf"
+  },
+  {
+    "model": "DOC200103-2105",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2105",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2105 Space TCXO DOC200103-2105",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "DOC207139-2233",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207139-2233",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2233 Space TCXO DOC207139-2233",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207139-LVDS-Hybrid-TCXO-DS00005903.pdf"
+  },
+  {
+    "model": "OX-208",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-208",
+    "summary": "High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-208.pdf"
+  },
+  {
+    "model": "VX-500",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-500",
+    "summary": "Precision VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-500.pdf"
+  },
+  {
+    "model": "OX-401",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-401",
+    "summary": "Standard OCXO",
+    "type": "OCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "VX-706",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-706",
+    "summary": "Low Noise Discrete VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-706.pdf"
+  },
+  {
+    "model": "PX-420",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/px-420",
+    "summary": "Hi-Temp XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/px-420.pdf"
+  },
+  {
+    "model": "DOC204900-1404",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204900-1404",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1404 Space Clock DOC204900-1404",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204900-High-Frequency-CMOS-Hybrid-Clock-Oscillator-DS00005732.pdf"
+  },
+  {
+    "model": "DOC204898-5319",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204898-5319",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5319 Space VCXO DOC204898-5319",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204898-LVPECL-Hybrid-VCXO-DS00005979.pdf"
+  },
+  {
+    "model": "EX-219",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-219",
+    "summary": "EX-219",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/EX-219-Data-Sheet.pdf"
+  },
+  {
+    "model": "DOC200103-2112",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2112",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2112 Space TCXO DOC200103-2112",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "CSAC-SA65",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/CSAC-SA65",
+    "summary": "SA65 Chip Scale Atomic Clock",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/Brochures/CSAC-SA65-Sell-Sheet-00003478.pdf"
+  },
+  {
+    "model": "DOC206903-1603",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1603",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1603 Space Clock DOC206903-1603",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "OS-68338-1116",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1116",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1116 Space Clock OS-68338-1116",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338-1104",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1104",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1104 Space Clock OS-68338-1104",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338-1108",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1108",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1108 Space Clock OS-68338-1108",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338-1167",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1167",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1167 Space Clock OS-68338-1167",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OX-249",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-249",
+    "summary": "OX-249",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-249.pdf"
+  },
+  {
+    "model": "DOC200103-2202",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2202",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2202 Space TCXO DOC200103-2202",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "OX-048",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-048",
+    "summary": "Ultra Low Phase Noise / Low g-Sensitivity",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-048.pdf"
+  },
+  {
+    "model": "OS-68338-1177",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1177",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1177 Space Clock OS-68338-1177",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "M55310-30B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-30B",
+    "summary": "M55310 QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss30.pdf"
+  },
+  {
+    "model": "DOC207139-2133",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207139-2133",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2133 Space TCXO DOC207139-2133",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207139-LVDS-Hybrid-TCXO-DS00005903.pdf"
+  },
+  {
+    "model": "DOC200103-2102",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2102",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2102 Space TCXO DOC200103-2102",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "OX-221",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-221",
+    "summary": "High Stability OCXO for 5G",
+    "type": "OCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "MD-012",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-012",
+    "summary": "PPS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "OX-400",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-400",
+    "summary": "Standard OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-400.pdf"
+  },
+  {
+    "model": "VX-990",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-990",
+    "summary": "Ruggedized VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/vx-990.pdf"
+  },
+  {
+    "model": "OX-175",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-175",
+    "summary": "Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-175.pdf"
+  },
+  {
+    "model": "OX-174",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-174",
+    "summary": "Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-174.pdf"
+  },
+  {
+    "model": "DOC206903-1680",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1680",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1680 Space Clock DOC206903-1680",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "DOC203679",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679",
+    "summary": "Hi-Rel Standard for LVDS Clocks",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "DOC200103-2111",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2111",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2111 Space TCXO DOC200103-2111",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "VX-504",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-504",
+    "summary": "Low g-sensitivity",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-504.pdf"
+  },
+  {
+    "model": "DOC200103-2103",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2103",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2103 Space TCXO DOC200103-2103",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "PX-571",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/px-571",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-571.pdf"
+  },
+  {
+    "model": "OX-171",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-171",
+    "summary": "High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-171.pdf"
+  },
+  {
+    "model": "MD-176",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-176",
+    "summary": "High Stability PPS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC200103-2205",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2205",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2205 Space TCXO DOC200103-2205",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "DOC203810-1304",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203810-1304",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1304 Space Clock DOC203810-1304",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203810-LVPECL-Hybrid-Clock-Oscillator-DS00005957.pdf"
+  },
+  {
+    "model": "M55310-19B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-19B ",
+    "summary": "M55310/19B QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss19.pdf"
+  },
+  {
+    "model": "LO-202",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LO-202",
+    "summary": "Low Earth Orbit OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LO-202_%287-26-2023%29.pdf"
+  },
+  {
+    "model": "DOC200103-2215",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2215",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2215 Space TCXO DOC200103-2215",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "PX-360",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-360",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-360.pdf"
+  },
+  {
+    "model": "DOC207753-5115",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207753-5115",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5115 Space VCXO DOC207753-5115",
+    "type": "VCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "OS-68338-1101",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1101",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1101 Space Clock OS-68338-1101",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "PX-570",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-570",
+    "summary": "Hi-Temp XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-570.pdf"
+  },
+  {
+    "model": "OX-205",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-205",
+    "summary": "Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-205.pdf"
+  },
+  {
+    "model": "DOC204900-1420",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204900-1420",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1420 Space Clock DOC204900-1420",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204900-High-Frequency-CMOS-Hybrid-Clock-Oscillator-DS00005732.pdf"
+  },
+  {
+    "model": "PX-500",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-500",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-500.pdf"
+  },
+  {
+    "model": "M55310-26B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-26B",
+    "summary": "M55310 QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss26.pdf"
+  },
+  {
+    "model": "PX-702",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/px-702",
+    "summary": "Hi-Temp XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-702.pdf"
+  },
+  {
+    "model": "OS-68338-1122",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1122",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1122 Space Clock OS-68338-1122",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "VX-501",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-501",
+    "summary": "Low Noise Discrete VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-501.pdf"
+  },
+  {
+    "model": "DOC203679-1204",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1204",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1204 Space Clock DOC203679-1204",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "M55310-16B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-16B",
+    "summary": "M55310 QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss16.pdf"
+  },
+  {
+    "model": "PX-422",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-422",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-422.pdf"
+  },
+  {
+    "model": "DOC203679-1220",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1220",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1220 Space Clock DOC203679-1220",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "OX-224",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-224",
+    "summary": "Low Phase Noise & High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-224v2.pdf"
+  },
+  {
+    "model": "DOC203810-1319",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203810-1319",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1319 Space Clock DOC203810-1319",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203810-LVPECL-Hybrid-Clock-Oscillator-DS00005957.pdf"
+  },
+  {
+    "model": "DOC200103",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103",
+    "summary": "Hi-Rel Standard for CMOS & Sinewave TCXOs",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "MAC-SA55",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/mac-sa55",
+    "summary": "Miniature Atomic Clock",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/Brochures/MAC-SA5X-00003348.pdf"
+  },
+  {
+    "model": "MD-261",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-261",
+    "summary": "GNSS PPS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-261.pdf"
+  },
+  {
+    "model": "DOC206903",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903",
+    "summary": "Hi-Rel Standard for 300krad LVDS Clocks",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "MD-178",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-178",
+    "summary": "Low Phase Noise GNSS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC207975-1720",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207975-1720",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1720 Space Clock DOC207975-1720",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207975-SINE-Hybrid-Clock-Oscillator-DS00006070.pdf"
+  },
+  {
+    "model": "TX-506",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-506",
+    "summary": "Very Low Phase Noise",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-506.pdf"
+  },
+  {
+    "model": "MX-171",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX-171",
+    "summary": "High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-171_%289-25-2023%29.pdf"
+  },
+  {
+    "model": "OS-68338-1105",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1105",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1105 Space Clock OS-68338-1105",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "DOC204898",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204898",
+    "summary": "Hi-Rel Standard for LVPECL VCXOs",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204898-LVPECL-Hybrid-VCXO-DS00005979.pdf"
+  },
+  {
+    "model": "DOC204898-5321",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204898-5321",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5321 Space VCXO DOC204898-5321",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204898-LVPECL-Hybrid-VCXO-DS00005979.pdf"
+  },
+  {
+    "model": "OS-68338-1179",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1179",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1179 Space Clock OS-68338-1179",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "DOC206903-1604",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1604",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1604 Space Clock DOC206903-1604",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "OS-68338-1157",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1157",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1157 Space Clock OS-68338-1157",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338-1107",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1107",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1107 Space Clock OS-68338-1107",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338-1187",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1187",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1187 Space Clock OS-68338-1187",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "DOC200103-2212",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2212",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2212 Space TCXO DOC200103-2212",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "OS-68338-1102",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1102",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1102 Space Clock OS-68338-1102",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OX-405",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-405",
+    "summary": "Low Phase Noise / Low g-Sensitivity",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-405.pdf"
+  },
+  {
+    "model": "OH-171",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-171",
+    "summary": "Harsh Environment/Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-171.pdf"
+  },
+  {
+    "model": "DOC200103-2115",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2115",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2115 Space TCXO DOC200103-2115",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "OS-68338-1199",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1199",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1199 Space Clock OS-68338-1199",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OX-601",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-601",
+    "summary": "small factor OCXO",
+    "type": "OCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "HM-4201-RTCM",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/HM-4201-RTCM",
+    "summary": "High-Temp Real Time Clock Module",
+    "type": "实时时钟",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/HM-4201-RTCM1.pdf"
+  },
+  {
+    "model": "DOC204900",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204900",
+    "summary": "Hi-Rel Standard for High Frequency ACMOS Clocks",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204900-High-Frequency-CMOS-Hybrid-Clock-Oscillator-DS00005732.pdf"
+  },
+  {
+    "model": "DOC203810-1320",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203810-1320",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1320 Space Clock DOC203810-1320",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203810-LVPECL-Hybrid-Clock-Oscillator-DS00005957.pdf"
+  },
+  {
+    "model": "PX-507",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/px-507",
+    "summary": "Hi Shock & Vibe XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-507.pdf"
+  },
+  {
+    "model": "DOC206379-1504",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206379-1504",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1504 Space Clock DOC206379-1504",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206379-300-krad%28Si%29-Tolerant-CMOS-Hybrid-Clock-Oscillator-DS00005882.pdf"
+  },
+  {
+    "model": "PX-700",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-700",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-700.pdf"
+  },
+  {
+    "model": "TX-507",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-507",
+    "summary": "High Frequency TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-507A.pdf"
+  },
+  {
+    "model": "OS-68338-1117",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1117",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1117 Space Clock OS-68338-1117",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "DOC200103-2113",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2113",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2113 Space TCXO DOC200103-2113",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "VX-507",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-507",
+    "summary": "Hi Shock & Vibe VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-507.pdf"
+  },
+  {
+    "model": "LO-200",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LO-200",
+    "summary": "Low Earth Orbit OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LO-200.pdf"
+  },
+  {
+    "model": "DOC200103-2104",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2104",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2104 Space TCXO DOC200103-2104",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "OS-68338-1189",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1189",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1189 Space Clock OS-68338-1189",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "M55310-21B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-21B",
+    "summary": "M55310 QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss21.pdf"
+  },
+  {
+    "model": "MD-013",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-013",
+    "summary": "GNSS PPS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "OS-68338-1111",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1111",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1111 Space Clock OS-68338-1111",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338-1120",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1120",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1120 Space Clock OS-68338-1120",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OX-204",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-204",
+    "summary": "Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/ox-204.pdf"
+  },
+  {
+    "model": "OX-305",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-305",
+    "summary": "Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-305.pdf"
+  },
+  {
+    "model": "DOC207139",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207139",
+    "summary": "Hi-Rel Standard for LVDS TCXOs",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207139-LVDS-Hybrid-TCXO-DS00005903.pdf"
+  },
+  {
+    "model": "DOC200103-2101",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2101",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2101 Space TCXO DOC200103-2101",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "OS-68338-1119",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1119",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1119 Space Clock OS-68338-1119",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338-1121",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1121",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1121 Space Clock OS-68338-1121",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "DOC207139-2123",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207139-2123",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2123 Space TCXO DOC207139-2123",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207139-LVDS-Hybrid-TCXO-DS00005903.pdf"
+  },
+  {
+    "model": "MD-173",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-173",
+    "summary": "12C High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-173.pdf"
+  },
+  {
+    "model": "PX-421",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/px-421",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-421.pdf"
+  },
+  {
+    "model": "DOC204899",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204899",
+    "summary": "Hi-Rel Standard for LVDS VCXOs",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204899-LVDS-Hybrid-VCXO-DS00006011.pdf"
+  },
+  {
+    "model": "DOC203679-1203",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1203",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1203 Space Clock DOC203679-1203",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "DOC203679-1240",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1240",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1240 Space Clock DOC203679-1240",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "MAC-SA53",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/mac-sa53",
+    "summary": "Miniature Atomic Clock",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/Brochures/MAC-SA5X-00003348.pdf"
+  },
+  {
+    "model": "MD-175",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-175",
+    "summary": "High Stability GNSS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC203679-1216",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1216",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1216 Space Clock DOC203679-1216",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "M55310-09B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-09B",
+    "summary": "M55310 QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss9.pdf"
+  },
+  {
+    "model": "DOC207753",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207753",
+    "summary": "Hi-Rel Standard for Sinewave VCXOs",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753-CMOS-SINE-Hybrid-VCXO-DS00006027.pdf"
+  },
+  {
+    "model": "DOC200103-2214",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2214",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2214 Space TCXO DOC200103-2214",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "VX-708",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-708",
+    "summary": "Hi-Temp VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-708.pdf"
+  },
+  {
+    "model": "VX-505",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-505",
+    "summary": "Extended Temp Range",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-505.pdf"
+  },
+  {
+    "model": "DOC206218",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206218",
+    "summary": "Hi-Rel Standard for ACMOS VCXOs",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206218-ACMOS-Hybrid-VCXO-DS00005895.pdf"
+  },
+  {
+    "model": "DOC204900-1419",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204900-1419",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1419 Space Clock DOC204900-1419",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204900-High-Frequency-CMOS-Hybrid-Clock-Oscillator-DS00005732.pdf"
+  },
+  {
+    "model": "OS-68338-1115",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1115",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1115 Space Clock OS-68338-1115",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OS-68338",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338",
+    "summary": "Hi-Rel Standard for ACMOS & TTL Clocks",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "OX-990",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-990",
+    "summary": "Low g-sensitivity",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-990.pdf"
+  },
+  {
+    "model": "DOC204899-5221",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204899-5221",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5221 Space VCXO DOC204899-5221",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204899-LVDS-Hybrid-VCXO-DS00006011.pdf"
+  },
+  {
+    "model": "TX-802",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-802",
+    "summary": "High Stability TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-802A.pdf"
+  },
+  {
+    "model": "DOC203679-1219",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1219",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1219 Space Clock DOC203679-1219",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "DOC206903-1616",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1616",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1616 Space Clock DOC206903-1616",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "DOC203679-1208",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1208",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1208 Space Clock DOC203679-1208",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "DOC204899-5219",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204899-5219",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5219 Space VCXO DOC204899-5219",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204899-LVDS-Hybrid-VCXO-DS00006011.pdf"
+  },
+  {
+    "model": "MD-015",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-015",
+    "summary": "GNSS Disciplined Atomic Oscillator Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "M55310-28B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-28B",
+    "summary": "M55310 QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss28.pdf"
+  },
+  {
+    "model": "TX-504",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-504",
+    "summary": "Low g-Sensitivity",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-504.pdf"
+  },
+  {
+    "model": "HTM6100",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/HTM6100",
+    "summary": "Military Temperature MEMS Oscillator",
+    "type": "MEMS 振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/HTM61xx-Military-Temperature-MEMS-Oscillator-DS20006766.pdf"
+  },
+  {
+    "model": "DOC203810-1308",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203810-1308",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1308 Space Clock DOC203810-1308",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203810-LVPECL-Hybrid-Clock-Oscillator-DS00005957.pdf"
+  },
+  {
+    "model": "DOC206903-1620",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1620",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1620 Space Clock DOC206903-1620",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "M55310-27B",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M55310-27B",
+    "summary": "M55310 QPL XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/prf55310ss27.pdf"
+  },
+  {
+    "model": "OS-68338-1103",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1103",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1103 Space Clock OS-68338-1103",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "VX-506",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-506",
+    "summary": "Ultra Low Phase Noise VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VX-506_A.pdf"
+  },
+  {
+    "model": "DOC207139-2223",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207139-2223",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2223 Space TCXO DOC207139-2223",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207139-LVDS-Hybrid-TCXO-DS00005903.pdf"
+  },
+  {
+    "model": "MX-503",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX-503",
+    "summary": "Ultra High Stability TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-503.pdf"
+  },
+  {
+    "model": "DOC204900-1403",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC204900-1403",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1403 Space Clock DOC204900-1403",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC204900-High-Frequency-CMOS-Hybrid-Clock-Oscillator-DS00005732.pdf"
+  },
+  {
+    "model": "LO-201",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LO-201",
+    "summary": "Low Earth Orbit OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LO-201.pdf"
+  },
+  {
+    "model": "MX-060",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX-060",
+    "summary": "High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-060.pdf"
+  },
+  {
+    "model": "MX-701",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX-701",
+    "summary": "5 x 7 mm TCXO, Ultra High Stability TCXO, OCXO replacement",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-701A.pdf"
+  },
+  {
+    "model": "OX-047",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-047",
+    "summary": "Ultra Low Phase Noise / Low g-Sensitivity",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-047.pdf"
+  },
+  {
+    "model": "OS-68338-1110",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OS-68338-1110",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1110 Space Clock OS-68338-1110",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OS-68338-ACMOS-TTL-Hybrid-Clock-Oscillator-DS00005706.pdf"
+  },
+  {
+    "model": "DOC203679-1280",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203679-1280",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1280 Space Clock DOC203679-1280",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203679-LVDS-Hybrid-Clock-Oscillator-DS00005874.pdf"
+  },
+  {
+    "model": "TX-709",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-709",
+    "summary": "High Shock / Low g-Sensitivity",
+    "type": "TCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "OX-502",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-502",
+    "summary": "Small Form Factor OCXO",
+    "type": "OCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "PX-340",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-340",
+    "summary": "XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-340.pdf"
+  },
+  {
+    "model": "LX-703",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LX-703",
+    "summary": "New Space XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LX-703-New-Space-LEO-Crystal-Oscillator-DS20007197.pdf"
+  },
+  {
+    "model": "OH-201",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-201",
+    "summary": "Harsh Environment/Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-201.pdf"
+  },
+  {
+    "model": "LT-802",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LT-802",
+    "summary": "Low Earth Orbit TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LT-802_2025_11_19.pdf"
+  },
+  {
+    "model": "OH-173",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-173",
+    "summary": "Harsh Environment/Ultra Low Phase Noise/Low g-sens",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-173.pdf"
+  },
+  {
+    "model": "OH-202",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-202",
+    "summary": "Harsh Environment/Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-202.pdf"
+  },
+  {
+    "model": "LN-CSAC-SA65",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LN-CSAC-SA65",
+    "summary": "Low Noise Chip Scale Atomic Clock (LN-CSAC)",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/Brochures/LN-CSAC-Sell-Sheet-DS00004687.pdf"
+  },
+  {
+    "model": "PX-820",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-820",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "LM-010",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/LM-010",
+    "summary": "Radiation Tolerant Low Earth Orbit Disciplined Oscillator Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "OH-172",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-172",
+    "summary": "Harsh Environment/Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-172.pdf"
+  },
+  {
+    "model": "OX-049",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-049",
+    "summary": "Ultra Low Phase Noise / Low ADEV",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-049.pdf"
+  },
+  {
+    "model": "MD-300",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-300",
+    "summary": "MEMS-Based TCXO/OCXO Dual Band GNSS Disciplined Module",
+    "type": "OCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "OH-174",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-174",
+    "summary": "Harsh Environment/Ultra Low Phase Noise/Low g-sens",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-174.pdf"
+  },
+  {
+    "model": "MD-013-ULTRA-CLEAN",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-013-ULTRA-CLEAN",
+    "summary": "60x114mm Low Phase Noise / Low ADEV GNSS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-013-ULTRA-CLEAN.pdf"
+  },
+  {
+    "model": "VV-701",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VV-701",
+    "summary": "Standard VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VV-701-April-2020.pdf"
+  },
+  {
+    "model": "M906100",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M906100",
+    "summary": "Low Power Military MEMS Oscillator",
+    "type": "MEMS 振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/M9061XX-Low-Power-MEMS-Oscillator-DS20006771.pdf"
+  },
+  {
+    "model": "M911201",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M911201",
+    "summary": "M911201/M911221",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/M9112x1-2.5-170-MHz-High-Performance-MEMS-Oscillator-DS20006776.pdf"
+  },
+  {
+    "model": "M921200",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/M921200",
+    "summary": "2.5-450 MHz High Performance Differential Military MEMS Oscillator",
+    "type": "MEMS 振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/M9212x2-3-2.5-450-MHz-High-Performance-Differential-MEMS-Oscillator-DS20006777.pdf"
+  },
+  {
+    "model": "VX-400",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VX-400",
+    "summary": "High Temperature VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/vx-400.pdf"
+  },
+  {
+    "model": "VS-800",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VS-800",
+    "summary": "Oscillator, Clock, SAW-Oscillator, High performance, High frequency, Low-Jitter",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemdocuments/documents/RFSP/ProductDocuments/DataSheets/VS-800.pdf"
+  },
+  {
+    "model": "DOC206903-1608",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1608",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1608 Space Clock DOC206903-1608",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "XPRO-Base-Perf-AT",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/XPRO-Base-Perf-AT",
+    "summary": "XPRO Rubidium Oscillator",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "XPRO-High-Perf",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/XPRO-High-Perf",
+    "summary": "XPRO Rubidium Oscillator",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC200103-2204",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2204",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2204 Space TCXO DOC200103-2204",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "MX-041",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX-041",
+    "summary": "High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-041.pdf"
+  },
+  {
+    "model": "OH-200",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OH-200",
+    "summary": "Harsh Environment/High Stability",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OH-200.pdf"
+  },
+  {
+    "model": "OX-407",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-407",
+    "summary": "Low g-sensitivity",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-407.pdf"
+  },
+  {
+    "model": "PX-400",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/px-400",
+    "summary": "Precision XO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-400.pdf"
+  },
+  {
+    "model": "DOC206379",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206379",
+    "summary": "Hi-Rel Standard for 300krad ACMOS Clocks",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206379-300-krad%28Si%29-Tolerant-CMOS-Hybrid-Clock-Oscillator-DS00005882.pdf"
+  },
+  {
+    "model": "OX-228",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-228",
+    "summary": "High Stability OCXO",
+    "type": "OCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "PL565-68",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PL565-68",
+    "summary": "PL565-68 VCXO Family",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL565-68.pdf"
+  },
+  {
+    "model": "MD-177",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-177",
+    "summary": "Low Phase Noise PPS Disciplined Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "MD-014",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MD-014",
+    "summary": "Disciplined Atomic Oscillator Module",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC207975-1721",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207975-1721",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1721 Space Clock DOC207975-1721",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207975-SINE-Hybrid-Clock-Oscillator-DS00006070.pdf"
+  },
+  {
+    "model": "DOC200103-2213",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2213",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2213 Space TCXO DOC200103-2213",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "XPRO-Base-Perf",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/XPRO-Base-Perf",
+    "summary": "XPRO Rubidium Oscillator",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "TX-322",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-322",
+    "summary": "Low Phase Noise / Low g-Sensitivity",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-322.pdf"
+  },
+  {
+    "model": "EX-381",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-381",
+    "summary": "Low Power EMXO",
+    "type": "石英振荡器",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC207975-1704",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207975-1704",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1704 Space Clock DOC207975-1704",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207975-SINE-Hybrid-Clock-Oscillator-DS00006070.pdf"
+  },
+  {
+    "model": "DOC200103-2203",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2203",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2203 Space TCXO DOC200103-2203",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "EX-385",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-385",
+    "summary": "Low Power EMXO",
+    "type": "石英振荡器",
+    "level": "型号页"
+  },
+  {
+    "model": "CSAC-SA45S",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/CSAC-SA45S",
+    "summary": "Chip Scale Atomic Clock",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "EX-421",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-421",
+    "summary": "Low Power EMXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/EX-421.pdf"
+  },
+  {
+    "model": "DOC203810",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203810",
+    "summary": "Hi-Rel Standard for LVPECL Clocks",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203810-LVPECL-Hybrid-Clock-Oscillator-DS00005957.pdf"
+  },
+  {
+    "model": "EX-380",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-380",
+    "summary": "Low Power EMXO",
+    "type": "石英振荡器",
+    "level": "型号页"
+  },
+  {
+    "model": "VS-507",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VS-507",
+    "summary": "Very High Frequency VCSO",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VS-507.pdf"
+  },
+  {
+    "model": "EX-400",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-400",
+    "summary": "Low Power EMXO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/EX-400.pdf"
+  },
+  {
+    "model": "DOC206379-1520",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206379-1520",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1520 Space Clock DOC206379-1520",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206379-300-krad%28Si%29-Tolerant-CMOS-Hybrid-Clock-Oscillator-DS00005882.pdf"
+  },
+  {
+    "model": "XPRO-High-Perf-AT",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/XPRO-High-Perf-AT",
+    "summary": "XPRO Rubidium Oscillator",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "OX-209",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-209",
+    "summary": "Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-209.pdf"
+  },
+  {
+    "model": "DOC206903-1640",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1640",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1640 Space Clock DOC206903-1640",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "DOC203810-1340",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC203810-1340",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1340 Space Clock DOC203810-1340",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC203810-LVPECL-Hybrid-Clock-Oscillator-DS00005957.pdf"
+  },
+  {
+    "model": "PX-706",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PX-706",
+    "summary": "Surface Mount",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "TX-552",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-552",
+    "summary": "Low Phase Noise / Low g-Sensitivity",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-552.pdf"
+  },
+  {
+    "model": "PX-990",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/px-990",
+    "summary": "Ruggedized XO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-990.pdf"
+  },
+  {
+    "model": "OX-304",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-304",
+    "summary": "Ultra Low Phase Noise",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-304.pdf"
+  },
+  {
+    "model": "PL565-08",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PL565-08",
+    "summary": "4x AFM for 600MHz to 800MHz LVPECL VCXO Low Phase Noise Requirements",
+    "type": "VCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC207975",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207975",
+    "summary": "Hi-Rel Standard for Sinewave Clocks",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207975-SINE-Hybrid-Clock-Oscillator-DS00006070.pdf"
+  },
+  {
+    "model": "OX-220",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-220",
+    "summary": "standard OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-220.pdf"
+  },
+  {
+    "model": "1000C-OCXO",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/1000C-OCXO",
+    "summary": "1000C Ultra High Performance Crystal Oscillator OCXO",
+    "type": "石英振荡器",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC200103-2114",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC200103-2114",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 2114 Space TCXO DOC200103-2114",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC200103-CMOS-SINE-Hybrid-TCXO-DS00005937.pdf"
+  },
+  {
+    "model": "CSAC-Developers-KIT",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/CSAC-Developers-KIT",
+    "summary": "CSAC Developers Kit",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "TX-551",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/TX-551",
+    "summary": "Low Phase Noise / Low g-Sensitivity",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-551.pdf"
+  },
+  {
+    "model": "DOC206903-1619",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC206903-1619",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1619 Space Clock DOC206903-1619",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC206903-300-krad%28Si%29-Tolerant-LVDS-Hybrid-Clock-Oscillator-DS00005968.pdf"
+  },
+  {
+    "model": "EX-401",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/EX-401",
+    "summary": "Low Power EMXO",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/EX-401.pdf"
+  },
+  {
+    "model": "DOC207975-1719",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207975-1719",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 1719 Space Clock DOC207975-1719",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207975-SINE-Hybrid-Clock-Oscillator-DS00006070.pdf"
+  },
+  {
+    "model": "PL610-32",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PL610-32",
+    "summary": "1.8V to 3.3V, 32.768KHz XO IC – With 515 Dividers",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/PL610-32%28packaged%29.pdf"
+  },
+  {
+    "model": "OX-225",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-225",
+    "summary": "Low Phase Noise & High Stability & High frequency OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-225.pdf"
+  },
+  {
+    "model": "DOC207753-5111",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207753-5111",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5111 Space VCXO DOC207753-5111",
+    "type": "VCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "DOC207753-5215",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DOC207753-5215",
+    "summary": "Hi-Rel Crystal Oscillator Vectron 5215 Space VCXO DOC207753-5115",
+    "type": "VCXO",
+    "level": "型号页"
+  },
+  {
+    "model": "101765-320-A-N-S-SAW-Oscillators",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/101765-320-A-N-S-SAW-Oscillators",
+    "summary": "Oven Controlled Voltage Controlled SAW Oscillator",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/RFSP/ProductDocuments/DataSheets/101765-320-A.pdf"
+  },
+  {
+    "model": "101765-400-B-N-S-SAW-Oscillators",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/101765-400-B-N-S-SAW-Oscillators",
+    "summary": "Voltage Controlled SAW Oscillator",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/RFDS/ProductDocuments/DataSheets/101765-400-B-400-MHz-Ultra-Low-Phase-Noise-VCSO-Datasheet.pdf"
+  },
+  {
+    "model": "VC-806",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VC-806",
+    "summary": "Standard Oscillator",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VC-806-April-2020.pdf"
+  },
+  {
+    "model": "MX575ABA",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX575ABA",
+    "summary": "Ultra Low Jitter Crystal Oscillator",
+    "type": "石英振荡器",
+    "level": "型号页"
+  },
+  {
+    "model": "VV-800",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VV-800",
+    "summary": "Standard VCXO",
+    "type": "VCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VV-800-April-2020.pdf"
+  },
+  {
+    "model": "VT-841",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-841",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-841-April-2020.pdf"
+  },
+  {
+    "model": "MX55/57",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX55/57",
+    "summary": "Ultra-Low Jitter Crystal Oscillators",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/MX55-57-Low-Jitter-Crystal-Oscillator-DS20005972.pdf"
+  },
+  {
+    "model": "VSC8115",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VSC8115",
+    "summary": "The VSC8115 functions as a Clock and Data Recovery (CDR) unit for SONET/SDH-based equipment to derive highspeed timing signals. The VSC8115 recovers the clock from the scrambled NRZ data operating at 622.08Mb/s (STS-12/OC- 12/STM-4) or 155.52Mb/s (STS-3/OC-3/STM-1). After the clock is recovered, the data is retimed using an output flipflop. In the absence of a invalid signal, the PLL will lock to the reference clock, providing the downstream device a constant clock signal, and reducing the relocking time.",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "MAX24605",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MAX24605",
+    "summary": "5 Output Clock Multiplier / Jitter Attenuator",
+    "type": "抖动衰减器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/MAX24605-610%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "VXA4",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXA4",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXA4.pdf"
+  },
+  {
+    "model": "VXB1",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXB1",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXB1VXB2-April-2020.pdf"
+  },
+  {
+    "model": "VXB2",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXB2",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXB1VXB2-April-2020.pdf"
+  },
+  {
+    "model": "VMK4",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VMK4",
+    "summary": "Tuning fork, 32.768KHz, 2.1x1.2mm tuning fork, 2012tuning fork. 2012 32.768KHz, 2.0x1.2mm 32.768KHz",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VMK3-VMK4-32.768kHz-Tuning-Fork-DS20006440A.pdf"
+  },
+  {
+    "model": "VXA1",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXA1",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXA1.pdf"
+  },
+  {
+    "model": "SYA75603",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/SYA75603",
+    "summary": "Ultra-Low Additive Jitter PCIe 2 Outputs LP-HCSL with per output enable control, automotive-grade 2 qualified",
+    "type": "时钟缓冲器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SYA75603AB-604AB-2-4-Outputs-Ultra-Low-Additive-Jitter-PCIe-1-2-3-4-5-6-Clock-Buffer-for-Automotive-DS20006438.pdf"
+  },
+  {
+    "model": "SYA75604",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/SYA75604",
+    "summary": "Ultra-Low Additive Jitter PCIe 4 Outputs LP-HCSL with per output enable control, automotive-grade 2 qualified",
+    "type": "时钟缓冲器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SYA75603AB-604AB-2-4-Outputs-Ultra-Low-Additive-Jitter-PCIe-1-2-3-4-5-6-Clock-Buffer-for-Automotive-DS20006438.pdf"
+  },
+  {
+    "model": "SYA75612",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/SYA75612",
+    "summary": "Ultra-Low Additive Jitter PCIe 12 Outputs LP-HCSL with per output enable control, automotive-grade 2 qualified",
+    "type": "时钟缓冲器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/SYA75608-612-8-or-12-Output-Ultra-Low-Additive-Jitter-PCIe-1-2-3-4-5-6-Clock-Buffer-for-Automotive-DS20006687.pdf"
+  },
+  {
+    "model": "VXA7",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXA7",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXA7.pdf"
+  },
+  {
+    "model": "DS3100",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS3100",
+    "summary": "Stratum 2/3E/3 Timing Card IC",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS3100datasheet2019-04.pdf"
+  },
+  {
+    "model": "MAX24210",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MAX24210",
+    "summary": "10-Output Any-to-Any Timing ICs",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/MAX24205-210%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "DS31400",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS31400",
+    "summary": "8-Input, 14-Output, Dual DPLL Timing IC with Sub-ps Output Jitter",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS31400datasheet2019-04.pdf"
+  },
+  {
+    "model": "MAX24310",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MAX24310",
+    "summary": "10-Output Any-to-Any Timing ICs with Internal EEPROM",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/MAX24305-310%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "MAX24205",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MAX24205",
+    "summary": "5-Output Any-to-Any Timing ICs",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/MAX24205-210%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "DS31404",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS31404",
+    "summary": "4-Input, 8-Output, Dual DPLL Timing IC with Sub-ps Output Jitter",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS31404%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "MAX24305",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MAX24305",
+    "summary": "5-Output Any-to-Any Timing ICs with Internal EEPROM",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/MAX24305-310%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "MAX24610",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MAX24610",
+    "summary": "10 Output Clock Multiplier / Jitter Attenuator",
+    "type": "抖动衰减器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/MAX24605-610%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "ZLS30390",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/ZLS30390",
+    "summary": "ZLS30390",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "DS3105",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS3105",
+    "summary": "Line Card Timing IC with Synchronous Ethernet Support",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS3105_data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "DS31406",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS31406",
+    "summary": "2-Input, 14-Output, Single DPLL Timing IC with Sub-ps Output Jitter",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS31406%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "DS3104",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS3104",
+    "summary": "Line Card Timing IC with Synchronous Ethernet Support",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS3104%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "ZLS30380",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/ZLS30380",
+    "summary": "ZLS30380",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "DS31407",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS31407",
+    "summary": "3-Input, 4-Output, Single DPLL Timing IC with Sub-ps Output Jitter",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS31407%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "DS31408",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS31408",
+    "summary": "8-Input, 14-Output, Dual DPLL Timing IC with Sub-ps Output Jitter and 1588 Clock",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS31408%20datasheet%202019-04.pdf"
+  },
+  {
+    "model": "DS3102",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS3102",
+    "summary": "Stratum 2/3E/3 Timing Card IC with Synchronous Ethernet Support",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS3102%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "DS31415",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS31415",
+    "summary": "3-Input, 4-Output, Single DPLL Timing IC with Sub-ps Output Jitter and 1588 Clock",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS31415%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "DS3106",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/DS3106",
+    "summary": "Low-Cost Line Card Timing IC",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/DS3106%20data%20sheet%202019-04.pdf"
+  },
+  {
+    "model": "VT-490",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-490",
+    "summary": "High Speed Communication - Transceivers",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "ZLS30395",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/ZLS30395",
+    "summary": "ZLS30395",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "VXE4",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXE4",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXE4-April-2020.pdf"
+  },
+  {
+    "model": "VXC4",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXC4",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXC4-April-2020.pdf"
+  },
+  {
+    "model": "VXC1",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXC1",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXC1-April-2020.pdf"
+  },
+  {
+    "model": "MX575ABC",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/MX575ABC",
+    "summary": "High Speed Communication - Transceivers",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "VPC1",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VPC1",
+    "summary": "Vectron’s VPC1 Crystal Oscillator (XO) is a quartz stabilized square wave generator with a CMOS output. The VPC1 utilizes a high performance, low frequency quartz resonator followed by a custom ASIC to synthesize the output frequency.",
+    "type": "石英振荡器",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VPC1R7.pdf"
+  },
+  {
+    "model": "VXD1",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VXD1",
+    "summary": "Standard Crystal",
+    "type": "石英晶体",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXD1.pdf"
+  },
+  {
+    "model": "SO-720",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/SO-720",
+    "summary": "High Speed Communication - Transceivers",
+    "type": "时钟器件",
+    "level": "型号页"
+  },
+  {
+    "model": "VT-706",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-706",
+    "summary": "Stratum 3 TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-706.pdf"
+  },
+  {
+    "model": "VT-803",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-803",
+    "summary": "Stratum 3 TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-803-April-2020.pdf"
+  },
+  {
+    "model": "VT-702",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-702",
+    "summary": "Stratum 3 TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-702.pdf"
+  },
+  {
+    "model": "VT-701",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-701",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-701.pdf"
+  },
+  {
+    "model": "VT-800",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-800",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-800-April-2020.pdf"
+  },
+  {
+    "model": "VT-860",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-860",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-860-April-2020.pdf"
+  },
+  {
+    "model": "VT-820",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-820",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-820-April-2020.pdf"
+  },
+  {
+    "model": "VT-840",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-840",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-840.pdf"
+  },
+  {
+    "model": "VT-802",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-802",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-802-April-2020.pdf"
+  },
+  {
+    "model": "VT-822",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-822",
+    "summary": "Standard TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-822-April-2020.pdf"
+  },
+  {
+    "model": "VT-704",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VT-704",
+    "summary": "TCXO",
+    "type": "TCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VT-704.pdf"
+  },
+  {
+    "model": "PS-702",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/PS-702",
+    "summary": "Standard SAW Oscillator",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/PS-702.pdf"
+  },
+  {
+    "model": "VS-702",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/VS-702",
+    "summary": "Voltage Controlled SAW Oscillator",
+    "type": "时钟器件",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VS-702.pdf"
   }
 ];
 export const indexedPartCount = 213348;
