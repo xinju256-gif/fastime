@@ -1,9 +1,10 @@
 import { products } from "./catalog.js";
+import { loadOrderingCodes } from "./ordering.js";
 
 import { icon } from "./site.js";
 
 const get = id => document.getElementById(id);
-const byModel = new Map(products.map(product => [product.model, product]));
+const byModel = new Map(products.flatMap(product => [product.model,...(product.aliases || [])].map(name => [name,product])));
 const byFamily = new Map(products.filter(product => product.orderableCount).map(product => [product.model.toLowerCase(), product]));
 const pageSize = 5;
 const cartStorageKey = "fastime-procurement-v1";
@@ -13,7 +14,6 @@ let toastTimeout;
 let orderableResults = [];
 let orderableStatus = "";
 let searchVersion = 0;
-const partIndexes = new Map();
 
 function escapeHtml(value) {
   const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
@@ -53,13 +53,8 @@ async function searchOrderable() {
   orderableStatus = "正在查找原厂订购料号…";
   renderCatalog();
   try {
-    if (!partIndexes.has(index)) {
-      const response = await fetch("data/sitime-parts/" + index + ".txt");
-      if (!response.ok) throw new Error("ordering index unavailable");
-      partIndexes.set(index, (await response.text()).trim().split("\n"));
-    }
+    const codes = await loadOrderingCodes(index);
     if (version !== searchVersion) return;
-    const codes = partIndexes.get(index);
     const matches = codes.includes(input) ? [input] : codes.filter(slug => slug.startsWith(input));
     orderableResults = matches.map(orderingCode).filter(Boolean);
     orderableStatus = "";
@@ -125,7 +120,7 @@ function renderCatalog() {
   const types = selectedFilters("category-filters");
   const brands = selectedFilters("brand-filters");
   const filtered = [...products, ...orderableResults].filter(product => {
-    const haystack = [product.model, product.brand, product.type, frequency(product), product.summary].join(" ").toLowerCase();
+    const haystack = [product.model, ...(product.aliases || []), product.brand, product.type, frequency(product), product.summary].join(" ").toLowerCase();
     const matchesSearch = search.every(word => product.orderable ? haystack.includes(word.replaceAll(".", "")) : haystack.includes(word));
     return matchesSearch &&
       (!types.size || types.has(product.type)) &&

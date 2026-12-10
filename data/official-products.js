@@ -28,7 +28,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/32-khz-mpower-oscillators/1-hz-4625-khz-oscillators/sit1534",
     "summary": "SiT1534: 32.768 MHz Programmable Low-frequency oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 149,
+    "orderableCount": 150,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT1534",
     "datasheetVerified": true
   },
@@ -94,7 +94,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/32-khz-mpower-oscillators/1-hz-25-mhz-oscillators-tcxo/sit1576",
     "summary": "SiT1576: Ultra-Small µPower, Low-Jitter, 1 Hz to 2.5 MHz MEMS TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 288,
+    "orderableCount": 289,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT1576",
     "datasheetVerified": true
   },
@@ -116,7 +116,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-mhz-oscillators/sit1602",
     "summary": "SiT1602: LVCMOS standard fixed-frequency MEMS oscillator (XO) | SiTime",
     "level": "型号页",
-    "orderableCount": 32162,
+    "orderableCount": 32163,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT1602",
     "datasheetVerified": true
   },
@@ -149,7 +149,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-mhz-oscillators/sit2001",
     "summary": "SiT2001: 1 to 110 MHz, SOT23 MEMS Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 462,
+    "orderableCount": 463,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT2001",
     "datasheetVerified": true
   },
@@ -215,7 +215,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/high-temperature-oscillators/sit2024",
     "summary": "SiT2024A | SiTime",
     "level": "型号页",
-    "orderableCount": 532,
+    "orderableCount": 536,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT2024",
     "datasheetVerified": true
   },
@@ -248,7 +248,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/voltage-controlled-mhz-oscillators/sit3373",
     "summary": "SiT3373: 220 to 725 MHz MEMS Ultra-low Jitter Differential VCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 32611,
+    "orderableCount": 32616,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT3373",
     "datasheetVerified": true
   },
@@ -281,7 +281,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/voltage-controlled-mhz-oscillators/sit3808",
     "summary": "SiT3808: 1 to 80 MHz, ±10 to ±50 ppm MEMS VCXO",
     "level": "型号页",
-    "orderableCount": 785,
+    "orderableCount": 790,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT3808",
     "datasheetVerified": true
   },
@@ -292,7 +292,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/voltage-controlled-mhz-oscillators/sit3809",
     "summary": "SiT3809: 80 to 220 MHz, ±10 to ±50 ppm MEMS VCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 271,
+    "orderableCount": 277,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT3809",
     "datasheetVerified": true
   },
@@ -391,7 +391,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5156",
     "summary": "SiT5156: 1 to 60 MHz, ±0.5 to ±2.5 ppm MEMS Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 3804,
+    "orderableCount": 3818,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5156",
     "datasheetVerified": true
   },
@@ -402,7 +402,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5157",
     "summary": "SiT5157: 60 to 220 MHz, ±0.5 to ±2.5 ppm Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 551,
+    "orderableCount": 552,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5157",
     "datasheetVerified": true
   },
@@ -413,7 +413,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5356",
     "summary": "SiT5356: 1 to 60 MHz, MEMS Stratum 3 Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 3839,
+    "orderableCount": 3847,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5356",
     "datasheetVerified": true
   },
@@ -424,7 +424,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5357",
     "summary": "SiT5357: 60 to 220 MHz, MEMS Stratum 3 Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 510,
+    "orderableCount": 513,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5357",
     "datasheetVerified": true
   },
@@ -455,7 +455,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-mhz-oscillators/sit8008",
     "summary": "SiT8008: 1 to 110 MHz, MEMS Low Power Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 7594,
+    "orderableCount": 7611,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT8008",
     "datasheetVerified": true
   },
@@ -510,7 +510,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-mhz-oscillators/sit8208",
     "summary": "SiT8208: 1 to 80 MHz, ±10 to ±50 ppm MEMS Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 16205,
+    "orderableCount": 16206,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT8208",
     "datasheetVerified": true
   },
@@ -521,7 +521,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/lvcmos-mhz-oscillators/sit8209",
     "summary": "SiT8209: 80 to 220 MHz, ±10 to ±50 ppm MEMS Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 7543,
+    "orderableCount": 7552,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT8209",
     "datasheetVerified": true
   },
@@ -532,7 +532,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/high-temperature-oscillators/sit8918",
     "summary": "SiT8918A: 1-110 MHz, High-Temperature Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 1495,
+    "orderableCount": 1496,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT8918",
     "datasheetVerified": true
   },
@@ -543,7 +543,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/high-temperature-oscillators/sit8919",
     "summary": "SiT8919A | SiTime",
     "level": "型号页",
-    "orderableCount": 62,
+    "orderableCount": 63,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT8919",
     "datasheetVerified": true
   },
@@ -576,7 +576,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/auto-aec-q100-timing/mhz-oscillators/sit8924",
     "summary": "SiT8924: 119 to 137 MHz, Wide Temperature MEMS Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 2305,
+    "orderableCount": 2309,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT8924",
     "datasheetVerified": true
   },
@@ -716,7 +716,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9122",
     "summary": "SiT9122: 220 to 625 MHz, ±10 to ±50 ppm MEMS Differential XO | SiTime",
     "level": "型号页",
-    "orderableCount": 361,
+    "orderableCount": 363,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9122",
     "datasheetVerified": true
   },
@@ -749,7 +749,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9365",
     "summary": "SiT9365: Standard Frequency Ultra-low Jitter MEMS Differential XO | SiTime",
     "level": "型号页",
-    "orderableCount": 9639,
+    "orderableCount": 9640,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9365",
     "datasheetVerified": true
   },
@@ -771,7 +771,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9367",
     "summary": "SiT9367: 220 to 725 MHz, Ultra-low Jitter MEMS Differential XO | SiTime",
     "level": "型号页",
-    "orderableCount": 387,
+    "orderableCount": 392,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9367",
     "datasheetVerified": true
   },
@@ -885,7 +885,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/digitally-controlled-mhz-oscillators/sit3521",
     "summary": "SiT3521: 1 to 340 MHz MEMS I2C/SPI Programmable Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 595,
+    "orderableCount": 596,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT3521",
     "datasheetVerified": true
   },
@@ -918,7 +918,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5359",
     "summary": "SiT5359: 60 to 220 MHz, ±50 ppb MEMS Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 267,
+    "orderableCount": 268,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5359",
     "datasheetVerified": true
   },
@@ -929,7 +929,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5358",
     "summary": "SiT5358: 1 to 60 MHz, ±50 ppb MEMS Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 1324,
+    "orderableCount": 1327,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5358",
     "datasheetVerified": true
   },
@@ -940,7 +940,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/auto-aec-q100-timing/ultra-stable-mhz-super-tcxos/sit5186",
     "summary": "SiT5186: 1 to 60 MHz programmable MEMS Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 143,
+    "orderableCount": 144,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5186",
     "datasheetVerified": true
   },
@@ -1006,7 +1006,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/super-tcxos/sit5346",
     "summary": "SiT5346: 1 to 60 MHz, ±0.1 to ±0.25 ppm precision MEMS Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 585,
+    "orderableCount": 588,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5346",
     "datasheetVerified": true
   },
@@ -1028,7 +1028,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/super-tcxos/sit5349",
     "summary": "SiT5349: 60 to 220 MHz, ±50-ppb precision MEMS Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 134,
+    "orderableCount": 135,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5349",
     "datasheetVerified": true
   },
@@ -1039,7 +1039,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/voltage-controlled-oscillators/sit3343",
     "summary": "SiT3343: 220 to 725 MHz, Ultra-Low Jitter, ±15 to ±50 ppm MEMS VCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 56,
+    "orderableCount": 57,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT3343",
     "datasheetVerified": true
   },
@@ -1094,7 +1094,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/lvpecl-lvds-hcsl-oscillators/sit9346",
     "summary": "SiT9346: 1 to 220 MHz, Ultra-low Jitter, ±10 to ±50 ppm MEMS Differential Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 621,
+    "orderableCount": 622,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9346",
     "datasheetVerified": true
   },
@@ -1160,17 +1160,20 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/lvcmos-oscillators/sit8944",
     "summary": "SiT8944: 1 to 110 MHz, Extended Temperature (-55 °C to 125 °C) MEMS Oscillator | SiTime",
     "level": "型号页",
-    "orderableCount": 1730,
+    "orderableCount": 1736,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT8944",
     "datasheetVerified": true
   },
   {
-    "model": "SiT133",
+    "model": "CS00133",
     "brand": "SiTime",
     "type": "MEMS 振荡器",
     "url": "https://www.sitime.com/products/lvcmos-oscillators/sit133",
     "summary": "CS00133 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiT133"
+    ]
   },
   {
     "model": "SiT1580",
@@ -1212,7 +1215,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9501",
     "summary": "SiT9501: Ultra-low Jitter Differential XO for Standard Networking Frequencies | SiTime",
     "level": "型号页",
-    "orderableCount": 740,
+    "orderableCount": 741,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9501",
     "datasheetVerified": true
   },
@@ -1223,7 +1226,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9375",
     "summary": "SiT9375: Low Jitter Differential XO for Standard Networking Frequencies | SiTime",
     "level": "型号页",
-    "orderableCount": 839,
+    "orderableCount": 846,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9375",
     "datasheetVerified": true
   },
@@ -1268,172 +1271,235 @@ export const officialProducts = [
     "datasheetVerified": true
   },
   {
-    "model": "SiTCS00052",
+    "model": "CS00052",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00052",
     "summary": "CS00052 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00052"
+    ]
   },
   {
-    "model": "SiTCS00064",
+    "model": "CS00064",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00064",
     "summary": "CS00064 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00064"
+    ]
   },
   {
-    "model": "SiTCS00067",
+    "model": "CS00067",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00067",
     "summary": "CS00067 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00067"
+    ]
   },
   {
-    "model": "SiTCS00069",
+    "model": "CS00069",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00069",
     "summary": "CS00069 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00069"
+    ]
   },
   {
-    "model": "SiTCS00071",
+    "model": "CS00071",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00071",
     "summary": "CS00071 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00071"
+    ]
   },
   {
-    "model": "SiTCS00075",
+    "model": "CS00075",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00075",
     "summary": "CS00075 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00075"
+    ]
   },
   {
-    "model": "SiTCS00079",
+    "model": "CS00079",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00079",
     "summary": "CS00079 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00079"
+    ]
   },
   {
-    "model": "SiTCS00083",
+    "model": "CS00083",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00083",
     "summary": "CS00083 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00083"
+    ]
   },
   {
-    "model": "SiTCS00084",
+    "model": "CS00084",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00084",
     "summary": "CS00084 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00084"
+    ]
   },
   {
-    "model": "SiTCS00088",
+    "model": "CS00088",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00088",
     "summary": "CS00088 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00088"
+    ]
   },
   {
-    "model": "SiTCS00096",
+    "model": "CS00096",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00096",
     "summary": "CS00096 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00096"
+    ]
   },
   {
-    "model": "SiTCS00099",
+    "model": "CS00099",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00099",
     "summary": "CS00099 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00099"
+    ]
   },
   {
-    "model": "SiTCS00100",
+    "model": "CS00100",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00100",
     "summary": "CS00100 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00100"
+    ]
   },
   {
-    "model": "SiTCS00117",
+    "model": "CS00117",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00117",
     "summary": "CS00117 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00117"
+    ]
   },
   {
-    "model": "SiTCS00118",
+    "model": "CS00118",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00118",
     "summary": "CS00118 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00118"
+    ]
   },
   {
-    "model": "SiTCS00119",
+    "model": "CS00119",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00119",
     "summary": "CS00119 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00119"
+    ]
   },
   {
-    "model": "SiTCS0123",
+    "model": "CS00123",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs0123",
     "summary": "CS00123 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS0123"
+    ]
   },
   {
-    "model": "SiTCS00125",
+    "model": "CS00125",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00125",
     "summary": "CS00125 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00125"
+    ]
   },
   {
-    "model": "SiTCS00126",
+    "model": "CS00126",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00126",
     "summary": "CS00126 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00126"
+    ]
   },
   {
-    "model": "SiTCS00112",
+    "model": "CS00112",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00112",
     "summary": "CS00112 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00112"
+    ]
   },
   {
-    "model": "SiTCS00066",
+    "model": "CS00066",
     "brand": "SiTime",
     "type": "谐振器",
     "url": "https://www.sitime.com/products/resonators-embedded-khz-mems-resonators/cs/sitcs00066",
     "summary": "CS00066 | SiTime",
-    "level": "型号页"
+    "level": "型号页",
+    "aliases": [
+      "SiTCS00066"
+    ]
   },
   {
     "model": "SiT5008",
@@ -1464,7 +1530,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5501",
     "summary": "SiT5501 | SiTime",
     "level": "型号页",
-    "orderableCount": 584,
+    "orderableCount": 591,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5501",
     "datasheetVerified": true
   },
@@ -1475,7 +1541,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/auto-aec-q100-timing/mhz-oscillators/sit9396",
     "summary": "SiT9396: AEC-Q100 1 to 220 MHz low jitter differential XO | SiTime",
     "level": "型号页",
-    "orderableCount": 245,
+    "orderableCount": 246,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9396",
     "datasheetVerified": true
   },
@@ -1508,7 +1574,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5503",
     "summary": "SiT5503 | SiTime",
     "level": "型号页",
-    "orderableCount": 396,
+    "orderableCount": 402,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5503",
     "datasheetVerified": true
   },
@@ -1519,7 +1585,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ultrastable-mhz-super-tcxos/super-tcxos/sit5376",
     "summary": "SiT5376 | SiTime",
     "level": "型号页",
-    "orderableCount": 267,
+    "orderableCount": 269,
     "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=40969"
   },
   {
@@ -1539,7 +1605,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/lvpecl-lvds-hcsl-oscillators/sit9357",
     "summary": "SiT9357: 220 to 920 MHz Endura™ Ruggedized Ultra-Low Jitter Differential XO | SiTime",
     "level": "型号页",
-    "orderableCount": 100,
+    "orderableCount": 102,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9357",
     "datasheetVerified": true
   },
@@ -1561,7 +1627,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/lvpecl-lvds-hcsl-oscillators/sit9356",
     "summary": "SiT9356: 1 MHz to 220 MHz Endura™ Ruggedized Ultra-Low Jitter Differential XO | SiTime",
     "level": "型号页",
-    "orderableCount": 356,
+    "orderableCount": 359,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9356",
     "datasheetVerified": true
   },
@@ -1572,7 +1638,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/super-tcxos/sit5541",
     "summary": "SiT5541: 1 to 60 MHz, Endura Ruggedized Precision Super-TCXO | SiTime",
     "level": "型号页",
-    "orderableCount": 218,
+    "orderableCount": 219,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT5541",
     "datasheetVerified": true
   },
@@ -1594,7 +1660,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/auto-aec-q100-timing/mhz-oscillators/sit1625",
     "summary": "SiT1625 | SiTime",
     "level": "型号页",
-    "orderableCount": 232,
+    "orderableCount": 234,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT1625",
     "datasheetVerified": true
   },
@@ -1616,7 +1682,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/programmable-ocxos/holdover-ocxos/sit5801",
     "summary": "SiT5801 | SiTime",
     "level": "型号页",
-    "orderableCount": 217,
+    "orderableCount": 220,
     "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41190"
   },
   {
@@ -1636,7 +1702,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/programmable-ocxos/holdover-ocxos/sit5811",
     "summary": "SiT5811 | SiTime",
     "level": "型号页",
-    "orderableCount": 304,
+    "orderableCount": 306,
     "datasheetRequestUrl": "https://www.sitime.com/request-datasheet?product=41192"
   },
   {
@@ -1752,7 +1818,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/ocxos/sit7101",
     "summary": "SiT7101 | SiTime",
     "level": "型号页",
-    "orderableCount": 272,
+    "orderableCount": 280,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT7101",
     "datasheetVerified": true
   },
@@ -1983,7 +2049,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9376",
     "summary": "SiT9376 | SiTime",
     "level": "型号页",
-    "orderableCount": 114,
+    "orderableCount": 116,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9376",
     "datasheetVerified": true
   },
@@ -2015,7 +2081,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/mhz-oscillators/differential-oscillators/sit9505",
     "summary": "SiT9505: Ultra-low Jitter Differential XO for Standard Networking Frequencies | SiTime",
     "level": "型号页",
-    "orderableCount": 276,
+    "orderableCount": 277,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT9505",
     "datasheetVerified": true
   },
@@ -2103,7 +2169,7 @@ export const officialProducts = [
     "url": "https://www.sitime.com/products/ruggedized-timing/lvcmos-oscillators/sit7601",
     "summary": "SiT7601 | SiTime",
     "level": "型号页",
-    "orderableCount": 93,
+    "orderableCount": 98,
     "datasheetUrl": "https://www.sitime.com/datasheet/SiT7601",
     "datasheetVerified": true
   },
@@ -13253,6 +13319,15 @@ export const officialProducts = [
     "type": "时钟器件",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VS-702.pdf"
+  },
+  {
+    "model": "OX-050",
+    "brand": "Microchip",
+    "url": "https://www.microchip.com/en-us/product/OX-050",
+    "summary": "50 x 50 mm Ultra Low Phase Noise / Low ADEV OCXO",
+    "type": "OCXO",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-050-Oven-Controlled-Crystal-Oscillator-OCXO-DS20007219.pdf"
   }
 ];
-export const indexedPartCount = 213348;
+export const indexedPartCount = 213510;

@@ -108,6 +108,9 @@ def read_product(brand, key, url, html):
     model = key.upper()
     if brand == "sitime":
         model = "SiT" + key[3:].upper()
+        cs_model = re.match(r"^(CS\d+)\s*\|", title)
+        if cs_model:
+            model = cs_model[1]
     if brand == "microchip":
         heading = re.search(r'<h1\b[^>]*class="[^"]*\bdcf-product-title\b[^"]*"[^>]*>(.*?)</h1>', html, re.S)
         if not heading:

@@ -1,5 +1,6 @@
 import { sections } from "./guide-content.js";
 import { products } from "./catalog.js";
+import { loadOrderingCodes } from "./ordering.js";
 
 const params = new URLSearchParams(location.search);
 const sectionKey = Object.hasOwn(sections, params.get("section")) ? params.get("section") : "products";
@@ -29,7 +30,7 @@ function catalogUrl(types = [], model = "") {
   if (model) query.set("q",model);
   return "index.html?" + query + "#catalog";
 }
-const selectedProduct = sectionKey === "products" ? products.find(p => p.model === params.get("sku")) : null;
+const selectedProduct = sectionKey === "products" ? products.find(p => p.model === params.get("sku") || p.aliases?.includes(params.get("sku"))) : null;
 function productUrl(model) {
   return topicUrl("products") + "&sku=" + encodeURIComponent(model);
 }
@@ -54,7 +55,7 @@ for (const entry of siblings) {
   side.append(item);
 }
 
-const seriesByName = new Map(products.map(p => [p.model.toUpperCase(),p]));
+const seriesByName = new Map(products.flatMap(p => [p.model,...(p.aliases || [])].map(name => [name.toUpperCase(),p])));
 // Specialist categories can span multiple manufacturers and base device types.
 const categoryTerms = {
   differential: /differential.{0,35}oscillator|oscillator.{0,35}differential|differential-oscillators/i,
@@ -70,7 +71,7 @@ function categoryProducts(entry) {
   const childModels = section.topics.filter(t => t.parent === entry.id).flatMap(t => t.models || []);
   const models = new Set([...(entry.models || []), ...childModels]);
   const keywords = categoryTerms[entry.id];
-  return products.filter(p => entry.types?.includes(p.type) || models.has(p.model.toUpperCase()) ||
+  return products.filter(p => entry.types?.includes(p.type) || models.has(p.model.toUpperCase()) || p.aliases?.some(name => models.has(name.toUpperCase())) ||
     keywords?.test(p.summary + " " + p.url));
 }
 
@@ -107,6 +108,7 @@ function categoryList(entry) {
       const row = el("div","","doc-row");
       row.append(link(p.model,productUrl(p.model)),el("span",p.brand+" · "+p.type));
       row.append(link(p.datasheetUrl ? "原厂规格书 ↗" : p.datasheetRequestUrl ? "向原厂申请 ↗" : "原厂资料 ↗",p.datasheetUrl || p.datasheetRequestUrl || p.url,"doc"));
+      if (p.orderableCount) row.append(link("订购料号（" + p.orderableCount.toLocaleString("zh-CN") + "）",productUrl(p.model) + "#ordering-codes","doc"));
       rows.append(row);
     }
     more.hidden = found.length <= limit;
@@ -259,6 +261,73 @@ function article() {
   if (!topic.actions?.some(([,url]) => url === "contact.html")) actions.append(link("联系芯聚","contact.html","outline"));
   content.append(actions);
 }
+function orderingCatalog(p) {
+  const box = el("section","","article-box");
+  box.id = "ordering-codes";
+  box.append(el("h2",p.model + " 订购料号"));
+  const controls = el("div","","doc-controls");
+  const input = el("input");
+  input.type = "search";
+  input.placeholder = "输入完整料号或后缀";
+  input.setAttribute("aria-label","搜索订购料号");
+  const count = el("p","正在读取原厂公开料号…","doc-count");
+  count.setAttribute("aria-live","polite");
+  const list = el("div","","doc-list");
+  const pager = el("div","","guide-chips");
+  const previous = el("button","上一页","outline");
+  const next = el("button","下一页","outline");
+  previous.type = next.type = "button";
+  const pageNumber = el("span");
+  const retry = el("button","重新加载料号","outline");
+  retry.type = "button";
+  retry.hidden = true;
+  let codes = [];
+  let page = 1;
+  let ready = false;
+  const pageSize = 50;
+  function render() {
+    if (!ready) return;
+    const term = input.value.trim().toLowerCase().replaceAll(".","");
+    const hits = codes.filter(code => code.includes(term));
+    const pages = Math.max(1,Math.ceil(hits.length/pageSize));
+    page = Math.min(page,pages);
+    count.textContent = hits.length ? hits.length.toLocaleString("zh-CN") + " 条订购料号" : "没有匹配的订购料号，请调整关键词。";
+    list.replaceChildren();
+    for (const code of hits.slice((page-1)*pageSize,page*pageSize)) {
+      const row = el("div","","doc-row");
+      const a = link(code.toUpperCase(),"https://www.sitime.com/parts/" + code);
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      row.append(a,link("选型与采购",catalogUrl([],code),"doc"));
+      list.append(row);
+    }
+    previous.disabled = page <= 1;
+    next.disabled = page >= pages;
+    pageNumber.textContent = page + " / " + pages;
+  }
+  async function load() {
+    retry.hidden = true;
+    previous.disabled = next.disabled = true;
+    try {
+      codes = await loadOrderingCodes(p.model.toLowerCase());
+      ready = true;
+      render();
+    } catch {
+      count.textContent = "料号目录暂时无法读取，请重新加载。";
+      retry.hidden = false;
+    }
+  }
+  input.addEventListener("input",()=>{page = 1; render();});
+  previous.addEventListener("click",()=>{page--; render();});
+  next.addEventListener("click",()=>{page++; render();});
+  retry.addEventListener("click",load);
+  controls.append(input);
+  pager.append(previous,pageNumber,next);
+  box.append(controls,count,list,pager,retry);
+  content.append(box);
+  load();
+}
+
 function productPage(p) {
   const overview = el("section","","article-box");
   overview.append(el("h2","器件信息"));
@@ -290,6 +359,7 @@ function productPage(p) {
   if (p.orderableCount) actions.append(link("浏览订购后缀",catalogUrl([],p.model+"*"),"outline"));
   buying.append(actions);
   content.append(overview,resources,buying);
+  if (p.orderableCount) orderingCatalog(p);
 }
 function directory() {
   crumbs.replaceChildren(link("首页","index.html"), " / ", title);
