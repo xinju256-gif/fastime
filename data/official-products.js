@@ -6425,12 +6425,12 @@ export const officialProducts = [
     "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM7-Website-April-2020.pdf",
     "datasheets": [
       {
-        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM7-Website-April-2020.pdf",
-        "title": "VXM7 Data Sheet"
-      },
-      {
         "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM7-9043-24M0000000_June17_2020.pdf",
         "title": "VXM7-9043-24M0000000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VXM7-Website-April-2020.pdf",
+        "title": "VXM7 Data Sheet"
       }
     ]
   },
@@ -8429,7 +8429,17 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/VC-827",
     "summary": "Vectron's VC-827 Crystal Oscillator is a quartz stabilized, very low jitter differential output oscillator, operating off a 2.5 or 3.3 volt power supply in a hermetically sealed 3.2 x 2.5 ceramic package. Vectron continues to develop solutions that deliver high performance in cost effective solutions. The VC-827 is specifically designed for applications that require low phase jitter, increased operating temperature up to 105&#176;C and a small footprint all at a price point that remains in-line with current less capable solutions.",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-827-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007003.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-827-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007003.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-827-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007003.pdf",
+        "title": "VC-827-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007003.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VC-827-April-2020.pdf",
+        "title": "VC-827 Data Sheet"
+      }
+    ]
   },
   {
     "model": "VCC1A",
@@ -8528,7 +8538,17 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/VT-841A",
     "summary": "Standard TCXO",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-841A-Temperature-Compensated-Crystal-Oscillator-DS20006647A.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-841A-Temperature-Compensated-Crystal-Oscillator-DS20006647A.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-841A-Temperature-Compensated-Crystal-Oscillator-DS20006647.pdf",
+        "title": "Temperature Compensated Crystal Oscillator"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VT-841A-Temperature-Compensated-Crystal-Oscillator-DS20006647A.pdf",
+        "title": "VT-841A-Temperature-Compensated-Crystal-Oscillator-DS20006647A.pdf"
+      }
+    ]
   },
   {
     "model": "MX87",
@@ -8600,7 +8620,17 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/VC-711",
     "summary": "Low Jitter Oscillator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-711-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007011.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-711-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007011.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-711-Differential-LVPECL-LVDS-Crystal-Oscillator-DS20007011.pdf",
+        "title": "VC-711 - Differential (LVPECL, LVDS) Crystal Oscillator"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VC-711-April-2020.pdf",
+        "title": "VC-711 Data Sheet"
+      }
+    ]
   },
   {
     "model": "VT-804A",
@@ -8744,7 +8774,17 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/VCC1",
     "summary": "Standard Oscillator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VCC1-CMOS-Crystal-Oscillator-DS20007124.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VCC1-CMOS-Crystal-Oscillator-DS20007124.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VCC1-CMOS-Crystal-Oscillator-DS20007124.pdf",
+        "title": "VCC1-CMOS-Crystal-Oscillator-DS20007124.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VCC1-April-2020.pdf",
+        "title": "VCC1 Data Sheet"
+      }
+    ]
   },
   {
     "model": "VC-840",
@@ -8753,7 +8793,17 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/VC-840",
     "summary": "Standard Oscillator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-840-CMOS-Crystal-Oscillator-DS20007133.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-840-CMOS-Crystal-Oscillator-DS20007133.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-840-CMOS-Crystal-Oscillator-DS20007133.pdf",
+        "title": "VC-840-CMOS-Crystal-Oscillator-DS20007133.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VC-840-April-2020.pdf",
+        "title": "VC-840 Data Sheet"
+      }
+    ]
   },
   {
     "model": "VC-844",
@@ -8771,7 +8821,17 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/VC-826",
     "summary": "Low Power Oscillator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-826-HCSL-LVPECL-LVDS-Crystal-Oscillator-DS20007138.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-826-HCSL-LVPECL-LVDS-Crystal-Oscillator-DS20007138.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-826-HCSL-LVPECL-LVDS-Crystal-Oscillator-DS20007138.pdf",
+        "title": "VC-826-HCSL-LVPECL-LVDS-Crystal-Oscillator-DS20007138.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/VC-826-April-2020.pdf",
+        "title": "VC-826 Data Sheet"
+      }
+    ]
   },
   {
     "model": "VC-820",
@@ -8816,7 +8876,17 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/VC-801",
     "summary": "Standard Oscillator",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-801-CMOS-Crystal-Oscillator-DS20007163.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-801-CMOS-Crystal-Oscillator-DS20007163.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-801-CMOS-Crystal-Oscillator-DS20007163.pdf",
+        "title": "VC-801-CMOS-Crystal-Oscillator-DS20007163.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/VC-801.pdf",
+        "title": "VC-801 Data Sheet"
+      }
+    ]
   },
   {
     "model": "VC-9B",
@@ -9382,16 +9452,6 @@ export const officialProducts = [
     "summary": "MHz Range Crystal Oscillators – OY Type Ultra Low Power",
     "level": "型号页",
     "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2019/01/XO-0154-OY-TYPE-ULTRA-LOW-POWER.pdf",
-    "datasheetVerified": true
-  },
-  {
-    "model": "ULTRA-HIGH-PRECISION-DISCIPLINED-OSCILLATOR-DT-6565-SERIES",
-    "brand": "Taitien",
-    "type": "石英振荡器",
-    "url": "https://www.taitien.com/ti-products/ultra-high-precision-disciplined-oscillator-dt-6565-series",
-    "summary": "Ultra-High Precision Disciplined Oscillator DT-6565 series",
-    "level": "型号页",
-    "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2021/03/DT-6565.pdf",
     "datasheetVerified": true
   },
   {
@@ -10155,16 +10215,6 @@ export const officialProducts = [
     "datasheetVerified": true
   },
   {
-    "model": "NF-16.384M-7000",
-    "brand": "Taitien",
-    "type": "OCXO",
-    "url": "https://www.taitien.com/ti-products/ultra-low-power-vcocxo-nf-16-384m-7000",
-    "summary": "Ultra Low Power (VC)OCXO – NF-16.384M-7000",
-    "level": "型号页",
-    "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2024/10/NF-16-384-7000-Series.pdf",
-    "datasheetVerified": true
-  },
-  {
     "model": "OB-U-TYPE-312-5MHZ-ULTRA-LOW-PHASE-NOISE-CRYSTAL-OSCILLATOR",
     "brand": "Taitien",
     "type": "石英振荡器",
@@ -10302,16 +10352,6 @@ export const officialProducts = [
     "summary": "GPS Disciplined Oscillator (GPSDO) GT-11 series",
     "level": "型号页",
     "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2023/02/GPS-Disciplined-Oscillator-GPSDO-GT-11-series.pdf",
-    "datasheetVerified": true
-  },
-  {
-    "model": "ULTRA-HIGH-PRECISION-DISCIPLINED-OSCILLATOR-DT-5151-SERIES",
-    "brand": "Taitien",
-    "type": "石英振荡器",
-    "url": "https://www.taitien.com/ti-products/ultra-high-precision-disciplined-oscillator-dt-5151-series",
-    "summary": "Ultra-High Precision Disciplined Oscillator DT-5151 Series",
-    "level": "型号页",
-    "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2022/04/DT-5151.pdf",
     "datasheetVerified": true
   },
   {
@@ -12115,7 +12155,17 @@ export const officialProducts = [
     "summary": "Ultra High Stability TCXO",
     "type": "TCXO",
     "level": "型号页",
-    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-503.pdf"
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-503.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MX-503.pdf",
+        "title": "MX-503.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/ZLAN_1588_Eval_board.pdf",
+        "title": "ZLAN_1588_Eval_board.pdf"
+      }
+    ]
   },
   {
     "model": "DOC204900-1403",
@@ -12560,7 +12610,18 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/CSAC-SA45S",
     "summary": "Chip Scale Atomic Clock",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/Brochures/00002982.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/Brochures/00002982.pdf",
+        "title": "Space CSAC-SA45 Data Sheet"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/Brochures/SA.45s-CSAC-Options-001-and-003-00002985.pdf",
+        "title": "SA.45s CSAC Options 001 and 003 Data Sheet"
+      }
+    ]
   },
   {
     "model": "EX-421",
@@ -12656,7 +12717,8 @@ export const officialProducts = [
     "url": "https://www.microchip.com/en-us/product/PX-706",
     "summary": "Surface Mount",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/PX-706-9100-25M0.pdf"
   },
   {
     "model": "TX-552",
@@ -13328,6 +13390,513 @@ export const officialProducts = [
     "type": "OCXO",
     "level": "型号页",
     "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-050-Oven-Controlled-Crystal-Oscillator-OCXO-DS20007219.pdf"
+  },
+  {
+    "model": "ENDRTTT",
+    "brand": "SiTime",
+    "type": "TCXO",
+    "url": "https://www.sitime.com/products/ruggedized-timing/low-noise-super-tcxos/endrttt",
+    "summary": "ENDRTTT 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MAC-SA5X-KIT",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/mac-sa5x-kit",
+    "summary": "MAC-SA5X-KIT 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSA1004",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSA1004",
+    "summary": "DSA1004 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC1000",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC1000",
+    "summary": "DSC1000 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC1100",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC1100",
+    "summary": "DSC1100 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC2120",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC2120",
+    "summary": "DSC2120 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8003",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8003",
+    "summary": "DSC8003 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8004",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8004",
+    "summary": "DSC8004 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8101",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8101",
+    "summary": "DSC8101 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8102",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8102",
+    "summary": "DSC8102 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8103",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8103",
+    "summary": "DSC8103 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8121",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8121",
+    "summary": "DSC8121 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8122",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8122",
+    "summary": "DSC8122 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8123",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8123",
+    "summary": "DSC8123 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DSC8124",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/DSC8124",
+    "summary": "DSC8124 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX553BBB",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX553BBB",
+    "summary": "MX553BBB 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX553BBD",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX553BBD",
+    "summary": "MX553BBD 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX553BNR",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX553BNR",
+    "summary": "MX553BNR 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX553L",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX553L",
+    "summary": "MX553L 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX554BBD",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX554BBD",
+    "summary": "MX554BBD 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX555ABA",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX555ABA",
+    "summary": "MX555ABA 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX555ABB",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX555ABB",
+    "summary": "MX555ABB 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX555ABH",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX555ABH",
+    "summary": "MX555ABH 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX57",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX57",
+    "summary": "MX57 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX575ABD",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX575ABD",
+    "summary": "MX575ABD 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "MX575ABF",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/MX575ABF",
+    "summary": "MX575ABF 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "PL611",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/PL611",
+    "summary": "PL611 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "XO-VOP",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/XO-VOP",
+    "summary": "XO-VOP 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "SY58626L",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/SY58626L",
+    "summary": "SY58626L 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "SY89113",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/SY89113",
+    "summary": "SY89113 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VC-820-9010-98M3040000",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/VC-820-9010-98M3040000",
+    "summary": "VC-820-9010-98M3040000 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VC-820-9013-24M5760000",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/VC-820-9013-24M5760000",
+    "summary": "VC-820-9013-24M5760000 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VC-820-9014-125M000000",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/VC-820-9014-125M000000",
+    "summary": "VC-820-9014-125M000000 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VC-828",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VC-828",
+    "summary": "VC-828 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VCA1",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VCA1",
+    "summary": "VCA1 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VCC6",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/vcc6",
+    "summary": "VCC6 系列原厂资料及公开订购料号。",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VCC6-April-2020.pdf"
+  },
+  {
+    "model": "VCE1",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VCE1",
+    "summary": "VCE1 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VTYPE",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VTYPE",
+    "summary": "VTYPE 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VMK5",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/VMK5",
+    "summary": "VMK5 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VS-508",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VS-508",
+    "summary": "VS-508 系列原厂资料及公开订购料号。",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/VS-508.pdf"
+  },
+  {
+    "model": "VS-720",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/vs-720",
+    "summary": "VS-720 系列原厂资料及公开订购料号。",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VS-720.pdf"
+  },
+  {
+    "model": "VT-501",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/vt-501",
+    "summary": "VT-501 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VT-700",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VT-700",
+    "summary": "VT-700 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VT-804",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VT-804",
+    "summary": "VT-804 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VT-827",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/VT-827",
+    "summary": "VT-827 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VT-840A",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/VT-840A",
+    "summary": "VT-840A 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VTA1",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VTA1",
+    "summary": "VTA1 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VTA2",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VTA2",
+    "summary": "VTA2 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VTA7",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VTA7",
+    "summary": "VTA7 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VTB1",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VTB1",
+    "summary": "VTB1 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VTC1",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VTC1",
+    "summary": "VTC1 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VTC2",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VTC2",
+    "summary": "VTC2 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VVA1",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VVA1",
+    "summary": "VVA1 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VVC1",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VVC1",
+    "summary": "VVC1 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VVC2",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VVC2",
+    "summary": "VVC2 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VVC4",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VVC4",
+    "summary": "VVC4 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "VX-705",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/en-us/product/VX-705",
+    "summary": "VX-705 系列原厂资料及公开订购料号。",
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/VX-705-April-2020.pdf"
+  },
+  {
+    "model": "VXM7A",
+    "brand": "Microchip",
+    "type": "时钟器件",
+    "url": "https://www.microchip.com/wwwproducts/VXM7A",
+    "summary": "VXM7A 系列原厂资料及公开订购料号。",
+    "level": "型号页"
+  },
+  {
+    "model": "DT-6565",
+    "brand": "Taitien",
+    "type": "石英振荡器",
+    "url": "https://www.taitien.com/ti-products/ultra-high-precision-disciplined-oscillator-dt-6565-series",
+    "summary": "Ultra-High Precision Disciplined Oscillator DT-6565 series",
+    "level": "型号页",
+    "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2021/03/DT-6565.pdf",
+    "datasheetVerified": true,
+    "aliases": [
+      "ULTRA-HIGH-PRECISION-DISCIPLINED-OSCILLATOR-DT-6565-SERIES"
+    ]
+  },
+  {
+    "model": "NF-16M384-7000",
+    "brand": "Taitien",
+    "type": "OCXO",
+    "url": "https://www.taitien.com/ti-products/ultra-low-power-vcocxo-nf-16-384m-7000",
+    "summary": "Ultra Low Power (VC)OCXO – NF-16.384M-7000",
+    "level": "型号页",
+    "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2024/10/NF-16-384-7000-Series.pdf",
+    "datasheetVerified": true,
+    "aliases": [
+      "NF-16.384M-7000"
+    ]
+  },
+  {
+    "model": "DT-5151",
+    "brand": "Taitien",
+    "type": "石英振荡器",
+    "url": "https://www.taitien.com/ti-products/ultra-high-precision-disciplined-oscillator-dt-5151-series",
+    "summary": "Ultra-High Precision Disciplined Oscillator DT-5151 Series",
+    "level": "型号页",
+    "datasheetUrl": "https://www.taitien.com/wp-content/uploads/2022/04/DT-5151.pdf",
+    "datasheetVerified": true,
+    "aliases": [
+      "ULTRA-HIGH-PRECISION-DISCIPLINED-OSCILLATOR-DT-5151-SERIES"
+    ]
   }
 ];
 export const indexedPartCount = 213510;

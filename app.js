@@ -1,4 +1,4 @@
-import { products } from "./catalog.js";
+import { products, partFamilies, orderingSource } from "./catalog.js";
 import { loadOrderingCodes } from "./ordering.js";
 
 import { icon } from "./site.js";
@@ -20,6 +20,15 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, char => entities[char]);
 }
 
+function publishedPart(code, family) {
+  return {
+    model: code, brand: family.brand, type: family.type, orderable: true,
+    url: orderingSource(family,code), datasheetUrl: family.datasheetUrl,
+    datasheetRequestUrl: family.datasheetRequestUrl, level: "型号页",
+    summary: family.model + " 系列 · 原厂订购料号"
+  };
+}
+
 function orderingCode(slug) {
   if (!/^[a-z0-9-]{6,100}$/.test(slug)) return null;
   const family = byFamily.get(slug.match(/^sit[a-z]*\d+/)?.[0]);
@@ -37,17 +46,32 @@ function orderingCode(slug) {
 }
 
 function productByModel(model) {
-  return byModel.get(model) ?? orderingCode(model.toLowerCase());
+  if (byModel.has(model)) return byModel.get(model);
+  const part = partFamilies.get(model.toUpperCase());
+  return part ? publishedPart(part.code,part.family) : orderingCode(model.toLowerCase());
 }
 
 async function searchOrderable() {
   const version = ++searchVersion;
   orderableResults = [];
   orderableStatus = "";
-  const query = get("catalog-query").value.trim().toLowerCase().replaceAll(".", "");
+  const raw = get("catalog-query").value.trim().toUpperCase();
+  const family = byFamily.get(raw.slice(0,-1).toLowerCase());
+  const matches = [];
+  if (raw.endsWith("*") && family?.codes) {
+    for (const code of family.codes) matches.push(publishedPart(code,family));
+  } else if (raw.length >= 3 && !byFamily.has(raw.toLowerCase())) {
+    for (const [key, part] of partFamilies) {
+      if (key.startsWith(raw)) matches.push(publishedPart(part.code,part.family));
+    }
+  }
+  const exactMatches = matches.filter(part => part.model.toUpperCase() === raw);
+  orderableResults = (exactMatches.length ? exactMatches : matches).filter(part => !byModel.has(part.model));
+  const query = raw.toLowerCase().replaceAll(".", "");
   const input = query.replace(/\*$/, "");
   const series = (query.endsWith("*") ? input.match(/^(sit[a-z]*\d+)$/) : input.match(/^(sit[a-z]*\d+)[a-z0-9-]+$/))?.[1];
-  const index = byFamily.has(series) ? series : /^(?:cs\d|endr|sct\d)[a-z0-9-]*$/.test(input) ? "other" : null;
+  const indexedSeries = byFamily.get(series);
+  const index = indexedSeries && indexedSeries.orderableCount > (indexedSeries.codes?.length || 0) ? series : /^(?:cs\d|endr|sct\d)[a-z0-9-]*$/.test(input) ? "other" : null;
   if (!index) return;
 
   orderableStatus = "正在查找原厂订购料号…";
@@ -56,7 +80,8 @@ async function searchOrderable() {
     const codes = await loadOrderingCodes(index);
     if (version !== searchVersion) return;
     const matches = codes.includes(input) ? [input] : codes.filter(slug => slug.startsWith(input));
-    orderableResults = matches.map(orderingCode).filter(Boolean);
+    const known = new Set(orderableResults.map(p => p.model.toLowerCase().replaceAll(".","")));
+    orderableResults.push(...matches.filter(slug => !known.has(slug)).map(orderingCode).filter(Boolean));
     orderableStatus = "";
   } catch {
     if (version !== searchVersion) return;
@@ -121,7 +146,7 @@ function renderCatalog() {
   const brands = selectedFilters("brand-filters");
   const filtered = [...products, ...orderableResults].filter(product => {
     const haystack = [product.model, ...(product.aliases || []), product.brand, product.type, frequency(product), product.summary].join(" ").toLowerCase();
-    const matchesSearch = search.every(word => product.orderable ? haystack.includes(word.replaceAll(".", "")) : haystack.includes(word));
+    const matchesSearch = search.every(word => product.orderable && product.brand === "SiTime" ? haystack.replaceAll(".", "").includes(word.replaceAll(".", "")) : haystack.includes(word));
     return matchesSearch &&
       (!types.size || types.has(product.type)) &&
       (!brands.size || brands.has(product.brand)) &&
@@ -206,7 +231,7 @@ const closeButton = '<button class="close" data-close aria-label="关闭">×</bu
 function showDetail(product) {
   get("detail-content").innerHTML = `
     <div class="dialog-head"><div><h2 id="detail-title">${product.model}</h2><p>${product.brand} · ${product.type}</p></div>${closeButton}</div>
-    <div class="dialog-body"><p>${escapeHtml(product.summary)}</p><dl><dt>产品型号</dt><dd>${product.model}</dd><dt>频率</dt><dd>${frequency(product)}</dd><dt>规格资料</dt><dd>${datasheetLink(product)}</dd>${product.orderable && product.datasheetUrl ? `<dt>原厂订购页</dt><dd><a class="doc" href="${escapeHtml(product.url)}" target="_blank" rel="noopener noreferrer">查看订购规格 ↗</a></dd>` : ""}</dl><p>订购前请按具体后缀核对所需频率、封装、电压及原厂规格书版本。</p></div>
+    <div class="dialog-body"><p>${escapeHtml(product.summary)}</p><dl><dt>产品型号</dt><dd>${product.model}</dd><dt>频率</dt><dd>${frequency(product)}</dd><dt>规格资料</dt><dd>${datasheetLink(product)}</dd>${product.orderable && product.datasheetUrl ? `<dt>原厂订购页</dt><dd><a class="doc" href="${escapeHtml(product.url)}" target="_blank" rel="noopener noreferrer">查看原厂料号 ↗</a></dd>` : ""}</dl><p>订购前请按具体后缀核对所需频率、封装、电压及原厂规格书版本。</p></div>
     <div class="dialog-actions">${product.orderable ? "" : `<a class="outline" href="guide.html?section=products&amp;sku=${encodeURIComponent(product.model)}">型号详情页</a>`}<a class="outline" href="guide.html?section=service&amp;topic=sample&amp;model=${encodeURIComponent(product.model)}">申请样品</a><button class="primary" data-add="${product.model}">加入采购清单</button><a class="outline" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">${product.taobaoUrl ? "淘宝商品" : "淘宝搜索"} ↗</a>${product.orderableCount ? `<button class="outline" data-browse-parts="${product.model}">查看订购料号</button>` : ""}</div>`;
   get("detail-dialog").showModal();
 }

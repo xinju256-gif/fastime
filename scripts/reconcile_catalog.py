@@ -69,7 +69,7 @@ def main():
     for family in sorted(set(parts) | set(family_urls)):
         if family == "other":
             continue
-        key = next((p["model"].upper() for p in catalog.values() if family.upper() in p.get("aliases",[])),family.upper())
+        key = next((p["model"].upper() for p in catalog.values() if any(alias.lower() == family for alias in p.get("aliases", []))),family.upper())
         url = family_urls.get(family) or SI + "/parts/" + next(iter(sorted(parts[family])))
         if key not in catalog:
             model = "SiT" + family[3:].upper()
@@ -88,7 +88,7 @@ def main():
             report["newModels"].append(["Microchip",item["model"],item["url"]])
     report["sources"].append({"brand":"Microchip",
         "url":"https://www.microchip.com/chartAPIPreviewExternal/api/Chart/GetAllParametricDropdownView",
-        "series":len(current_micro), "orderingCodesStatus":"official store host requires network access"})
+        "series":len(current_micro), "orderingCodesStatus":"see Microchip Direct purchasing tables and merchant sitemaps"})
     tai_url = "https://www.taitien.com/ti-products-sitemap.xml"
     tai = [n.text.strip() for n in sitemap(tai_url).findall("./{*}url/{*}loc")
            if "/ti-products/" in n.text.strip().rstrip("/")]
@@ -105,7 +105,7 @@ def main():
         catalog[record["model"].upper()] = record
         report["newModels"].append(["Taitien",record["model"],url])
     report["sources"].append({"brand":"Taitien","url":tai_url,"series":len(tai),
-                              "orderingCodesStatus":"custom configurations require manufacturer confirmation"})
+                              "orderingCodesStatus":"see explicit ordering tables in manufacturer datasheets"})
     count = sum(map(len,parts.values()))
     tmp = path.with_suffix(".tmp")
     tmp.write_text("export const officialProducts = " + json.dumps(list(catalog.values()),ensure_ascii=False,indent=2)

@@ -1,5 +1,5 @@
 import { sections } from "./guide-content.js";
-import { products } from "./catalog.js";
+import { products, orderingSource, matchesCatalogTerm } from "./catalog.js";
 import { loadOrderingCodes } from "./ordering.js";
 
 const params = new URLSearchParams(location.search);
@@ -100,7 +100,7 @@ function categoryList(entry) {
   let limit = 25;
   function render() {
     const term = search.value.trim().toLowerCase();
-    const found = items.filter(p => (!maker.value || maker.value === p[filterKey]) && p.model.toLowerCase().includes(term));
+    const found = items.filter(p => (!maker.value || maker.value === p[filterKey]) && matchesCatalogTerm(p,term));
     status.textContent = "共 " + found.length + " 个型号 / 系列，已显示 " + Math.min(found.length,limit) + " 个";
     if (!found.length) status.textContent = "没有匹配的型号，请调整关键词或器件类型。";
     rows.replaceChildren();
@@ -161,7 +161,7 @@ function datasheets() {
   let limit = 20;
   function render() {
     const missing = state.value === "missing";
-    const hits = products.filter(p => Boolean(p.datasheetUrl) !== missing && (!maker.value || p.brand === maker.value) && p.model.toLowerCase().includes(keyword.value.trim().toLowerCase()));
+    const hits = products.filter(p => Boolean(p.datasheetUrl) !== missing && (!maker.value || p.brand === maker.value) && matchesCatalogTerm(p,keyword.value.trim().toLowerCase()));
     count.textContent = hits.length ? hits.length + (missing ? " 个型号待补规格书，可打开原厂型号页核对" : " 个型号有原厂规格书") : "没有匹配的规格书，可尝试系列名或联系芯聚。";
     rows.replaceChildren();
     for (const p of hits.slice(0,limit)) {
@@ -287,15 +287,18 @@ function orderingCatalog(p) {
   const pageSize = 50;
   function render() {
     if (!ready) return;
-    const term = input.value.trim().toLowerCase().replaceAll(".","");
-    const hits = codes.filter(code => code.includes(term));
+    const query = input.value.trim().toLowerCase();
+    const term = p.brand === "SiTime" ? query.replaceAll(".","") : query;
+    const normalize = code => (p.brand === "SiTime" ? code.replaceAll(".","") : code).toLowerCase();
+    const exact = codes.filter(code => normalize(code) === term);
+    const hits = exact.length ? exact : codes.filter(code => normalize(code).includes(term));
     const pages = Math.max(1,Math.ceil(hits.length/pageSize));
     page = Math.min(page,pages);
     count.textContent = hits.length ? hits.length.toLocaleString("zh-CN") + " 条订购料号" : "没有匹配的订购料号，请调整关键词。";
     list.replaceChildren();
     for (const code of hits.slice((page-1)*pageSize,page*pageSize)) {
       const row = el("div","","doc-row");
-      const a = link(code.toUpperCase(),"https://www.sitime.com/parts/" + code);
+      const a = link(p.brand === "SiTime" ? code.toUpperCase() : code,orderingSource(p,code));
       a.target = "_blank";
       a.rel = "noopener noreferrer";
       row.append(a,link("选型与采购",catalogUrl([],code),"doc"));
@@ -309,7 +312,9 @@ function orderingCatalog(p) {
     retry.hidden = true;
     previous.disabled = next.disabled = true;
     try {
-      codes = await loadOrderingCodes(p.model.toLowerCase());
+      const listed = p.codes || [];
+      const indexed = p.orderableCount > listed.length ? await loadOrderingCodes(p.model.toLowerCase()) : [];
+      codes = [...indexed, ...listed];
       ready = true;
       render();
     } catch {

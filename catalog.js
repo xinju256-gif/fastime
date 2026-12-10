@@ -1,3 +1,4 @@
+import { publishedParts } from "./data/published-parts.js";
 import { officialProducts } from "./data/official-products.js";
 
 // Entries represent product families. Exact orderable suffixes and specifications
@@ -19,4 +20,25 @@ const officialByModel = new Map(officialProducts.map(product => [product.model.t
 export const products = [
   ...featured.map(product => ({ ...product, ...officialByModel.get(product.model.toUpperCase()) })),
   ...officialProducts.filter(product => !featuredModels.has(product.model.toUpperCase())),
-];
+].map(product => {
+  const codes = publishedParts[product.brand]?.[product.model];
+  return codes?.length ? { ...product, codes, orderableCount: (product.orderableCount || 0) + codes.length } : product;
+});
+
+export const partFamilies = new Map();
+for (const product of products) {
+  for (const code of product.codes || []) partFamilies.set(code.toUpperCase(), { code, family: product });
+}
+
+export function orderingSource(product, code) {
+  if (product?.brand === "Taitien") return product.datasheetUrl || product.url;
+  if (product?.brand === "Microchip") {
+    return "https://www.microchipdirect.com/product/" + code.split("/").map(encodeURIComponent).join("/");
+  }
+  return "https://www.sitime.com/parts/" + encodeURIComponent(code.toLowerCase().replaceAll(".",""));
+}
+
+export function matchesCatalogTerm(product, term) {
+  if (product.model.toLowerCase().includes(term) || product.aliases?.some(name => name.toLowerCase().includes(term))) return true;
+  return term.length >= 3 && product.codes?.some(code => code.toLowerCase().includes(term));
+}
