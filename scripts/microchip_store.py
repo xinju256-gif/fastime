@@ -3,6 +3,8 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path
 from time import sleep
+from threading import Event
+from urllib.error import HTTPError
 from urllib.parse import quote, unquote, urlencode
 from xml.etree import ElementTree
 from urllib.request import urlopen
@@ -33,6 +35,10 @@ def page(start, refresh):
             tmp.write_text(json.dumps(page_data))
             tmp.replace(path)
             return page_data
+        except HTTPError as error:
+            if error.code == 403 or attempt == 2:
+                raise
+            sleep(2 ** attempt)
         except (OSError, ValueError, KeyError):
             if attempt == 2:
                 raise
@@ -44,11 +50,18 @@ def collect(refresh=False):
     total = page(0, refresh)["total"]
     if not 0 < total < 1000000:
         raise ValueError("unexpected catalog size")
+    blocked = Event()
     def fetch(start):
+        if (CACHE / f"{start}.json").exists() and not refresh:
+            return None
+        if blocked.is_set():
+            return [start, "deferred after manufacturer access denial"]
         try:
             page(start, refresh)
             return None
         except Exception as exc:
+            if isinstance(exc, HTTPError) and exc.code == 403:
+                blocked.set()
             return [start, str(exc)]
     failures = []
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -80,10 +93,13 @@ def lookup_parts(models):
                     candidates.add(code)
     directory = merchant / "parts"
     directory.mkdir(exist_ok=True)
+    blocked = Event()
     def lookup(code):
         path = directory / (quote(code, safe="") + ".json")
         if path.exists():
             return None
+        if blocked.is_set():
+            return [code, "deferred after manufacturer access denial"]
         query = urlencode({"CPN": code, "exact": "true"})
         for attempt in range(3):
             try:
@@ -98,6 +114,9 @@ def lookup_parts(models):
                 tmp.replace(path)
                 return None
             except (OSError, ValueError) as exc:
+                if isinstance(exc, HTTPError) and exc.code == 403:
+                    blocked.set()
+                    return [code, str(exc)]
                 if attempt == 2:
                     return [code, str(exc)]
                 sleep(2 ** attempt)

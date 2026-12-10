@@ -8274,7 +8274,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl79124",
     "summary": "Microchip ZL79124",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.microchip.com/en-us/product/zl79124#Documentation"
   },
   {
     "model": "ZL792388",
@@ -8282,7 +8283,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl792388",
     "summary": "Microchip ZL792388",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.microchip.com/en-us/product/zl792388#Documentation"
   },
   {
     "model": "ZL792588",
@@ -8290,7 +8292,8 @@ export const officialProducts = [
     "type": "时钟器件",
     "url": "https://www.microchip.com/en-us/product/zl792588",
     "summary": "Microchip ZL792588",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetRequestUrl": "https://www.microchip.com/en-us/product/zl792588#Documentation"
   },
   {
     "model": "ZL80032",
@@ -10695,10 +10698,21 @@ export const officialProducts = [
   {
     "model": "MD-990-0011",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-990-0011",
+    "url": "https://www.microchip.com/en-us/product/md-990-0011",
     "summary": "Microchip Timing Module for Data Center Servers",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-990-0011-A_R2_140426_Phase_out.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-990-0011-A_R2_140426_Phase_out.pdf",
+        "title": "MD-990-0011-A (PhaseOut)"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FTD/ProductDocuments/DataSheets/MD-990-0011-B-Microchip-Timing-Module-for-Data-Center-Servers-DS00006363.pdf",
+        "title": "MD-990-0011-B - Microchip Timing Module for Data Center Servers"
+      }
+    ]
   },
   {
     "model": "OX-176",
@@ -10928,10 +10942,41 @@ export const officialProducts = [
   {
     "model": "OX-401",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/OX-401",
+    "url": "https://www.microchip.com/en-us/product/ox-401",
     "summary": "Standard OCXO",
     "type": "OCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-4011-EAE-0580-10M000.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-400.pdf",
+        "title": "OX-400"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-4011-EAE-0580-10M000.pdf",
+        "title": "OX-4011-EAE-0580-10M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-4011-EAE-0580-20M000.pdf",
+        "title": "OX-4011-EAE-0580-20M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-4011-EAE-0580-24M576.pdf",
+        "title": "OX-4011-EAE-0580-24M576"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-4011-EAE-0580-25M000.pdf",
+        "title": "OX-4011-EAE-0580-25M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-401-9016-20M000.pdf",
+        "title": "OX-401-9016-20M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-401-9015-98M304.pdf",
+        "title": "OX-401-9015-98M304"
+      }
+    ]
   },
   {
     "model": "VX-706",
@@ -11107,18 +11152,68 @@ export const officialProducts = [
   {
     "model": "OX-221",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/OX-221",
+    "url": "https://www.microchip.com/en-us/product/ox-221",
     "summary": "High Stability OCXO for 5G",
     "type": "OCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-221.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-221.pdf",
+        "title": "OX-221.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-221-0105-20M000.pdf",
+        "title": "OX-221-0105-20M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-221-9133-24M576.pdf",
+        "title": "OX-221-9133-24M576"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-221-9100-20M000.pdf",
+        "title": "OX-221-9100-20M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-221-9101-24M576.pdf",
+        "title": "OX-221-9101-24M576"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-221-9102-49M152.pdf",
+        "title": "OX-221-9102-49M152"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-2211-EAE-1090-10M0000000.pdf",
+        "title": "OX-2211-EAE-1090-10M0000000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-2211-EAE-1090-20M00.pdf",
+        "title": "OX-2211-EAE-1090-20M00"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-2211-EAE-5000-10M0000000.pdf",
+        "title": "OX-2211-EAE-5000-10M0000000"
+      }
+    ]
   },
   {
     "model": "MD-012",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-012",
+    "url": "https://www.microchip.com/en-us/product/md-012",
     "summary": "PPS Disciplined Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-012.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-012.pdf",
+        "title": "MD-012"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-01X-Seies-Evaluation-Kit.pdf",
+        "title": "MD-01X Series Evaluation Kit"
+      }
+    ]
   },
   {
     "model": "OX-400",
@@ -11222,10 +11317,21 @@ export const officialProducts = [
   {
     "model": "MD-176",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-176",
+    "url": "https://www.microchip.com/en-us/product/md-176",
     "summary": "High Stability PPS Disciplined Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-176.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-17X_Series_Eval_Kit.pdf",
+        "title": "MD-17X Series Eval Kit"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-176.pdf",
+        "title": "MD-176"
+      }
+    ]
   },
   {
     "model": "DOC200103-2205",
@@ -11284,10 +11390,21 @@ export const officialProducts = [
   {
     "model": "DOC207753-5115",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/DOC207753-5115",
+    "url": "https://www.microchip.com/en-us/product/doc207753-5115",
     "summary": "Hi-Rel Crystal Oscillator Vectron 5115 Space VCXO DOC207753-5115",
     "type": "VCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753.pdf",
+        "title": "DOC207753 - Hybrid VCXO Hi-Rel Standard, ACMOS/Sinewave Output"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753-CMOS-SINE-Hybrid-VCXO-DS00006027.pdf",
+        "title": "DOC207753 SINE Hybrid VCXO Hi-Rel Standard"
+      }
+    ]
   },
   {
     "model": "OS-68338-1101",
@@ -11463,10 +11580,21 @@ export const officialProducts = [
   {
     "model": "MD-178",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-178",
+    "url": "https://www.microchip.com/en-us/product/md-178",
     "summary": "Low Phase Noise GNSS Disciplined Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-178.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-17X_Series_Eval_Kit.pdf",
+        "title": "MD-17X Series Eval Kit"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-178.pdf",
+        "title": "MD-178"
+      }
+    ]
   },
   {
     "model": "DOC207975-1720",
@@ -11624,10 +11752,33 @@ export const officialProducts = [
   {
     "model": "OX-601",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/OX-601",
+    "url": "https://www.microchip.com/en-us/product/ox-601",
     "summary": "small factor OCXO",
     "type": "OCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-601.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-601.pdf",
+        "title": "OX-601"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-6011-EAE-1080-10M000.pdf",
+        "title": "OX-6011-EAE-1080-10M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-6011-EAE-1080-20M000.pdf",
+        "title": "OX-6011-EAE-1080-20M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-6011-EAE-1080-24M576.pdf",
+        "title": "OX-6011-EAE-1080-24M576"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-6011-EAE-1080-25M000.pdf",
+        "title": "OX-6011-EAE-1080-25M000"
+      }
+    ]
   },
   {
     "model": "HM-4201-RTCM",
@@ -11758,10 +11909,21 @@ export const officialProducts = [
   {
     "model": "MD-013",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-013",
+    "url": "https://www.microchip.com/en-us/product/md-013",
     "summary": "GNSS PPS Disciplined Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-013.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-013.pdf",
+        "title": "MD-013"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-01X-Seies-Evaluation-Kit.pdf",
+        "title": "MD-01X Series Evaluation Kit"
+      }
+    ]
   },
   {
     "model": "OS-68338-1111",
@@ -11901,10 +12063,21 @@ export const officialProducts = [
   {
     "model": "MD-175",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-175",
+    "url": "https://www.microchip.com/en-us/product/md-175",
     "summary": "High Stability GNSS Disciplined Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-175.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-17X_Series_Eval_Kit.pdf",
+        "title": "MD-17X Series Eval Kit"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-175.pdf",
+        "title": "MD-175"
+      }
+    ]
   },
   {
     "model": "DOC203679-1216",
@@ -12062,10 +12235,21 @@ export const officialProducts = [
   {
     "model": "MD-015",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-015",
+    "url": "https://www.microchip.com/en-us/product/md-015",
     "summary": "GNSS Disciplined Atomic Oscillator Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-015-DS00005668.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-01X-Seies-Evaluation-Kit.pdf",
+        "title": "MD-01X Series Evaluation Kit"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-015-DS00005668.pdf",
+        "title": "MD-015"
+      }
+    ]
   },
   {
     "model": "M55310-28B",
@@ -12233,18 +12417,56 @@ export const officialProducts = [
   {
     "model": "TX-709",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/TX-709",
+    "url": "https://www.microchip.com/en-us/product/tx-709",
     "summary": "High Shock / Low g-Sensitivity",
     "type": "TCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-709.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-709.pdf",
+        "title": "TX-709"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/TX-70X-Eval-Board.pdf",
+        "title": "TX-70X Eval Board"
+      }
+    ]
   },
   {
     "model": "OX-502",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/OX-502",
+    "url": "https://www.microchip.com/en-us/product/ox-502",
     "summary": "Small Form Factor OCXO",
     "type": "OCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-502.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-502.pdf",
+        "title": "OX-502.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-5021-EAE-1080-10M000.pdf",
+        "title": "OX-5021-EAE-1080-10M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-5021-EAE-1080-12M800.pdf",
+        "title": "OX-5021-EAE-1080-12M800"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-5021-EAE-1080-20M000.pdf",
+        "title": "OX-5021-EAE-1080-20M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-5021-EAE-1080-24M576.pdf",
+        "title": "OX-5021-EAE-1080-24M576"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-5021-EAE-1080-25M000.pdf",
+        "title": "OX-5021-EAE-1080-25M000"
+      }
+    ]
   },
   {
     "model": "PX-340",
@@ -12320,10 +12542,21 @@ export const officialProducts = [
   {
     "model": "LM-010",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/LM-010",
+    "url": "https://www.microchip.com/en-us/product/lm-010",
     "summary": "Radiation Tolerant Low Earth Orbit Disciplined Oscillator Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LM-010.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LM-010.pdf",
+        "title": "LM-010"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/LM-01X-Eval-Kit.pdf",
+        "title": "LM-01X Eval Kit"
+      }
+    ]
   },
   {
     "model": "OH-172",
@@ -12346,10 +12579,21 @@ export const officialProducts = [
   {
     "model": "MD-300",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-300",
+    "url": "https://www.microchip.com/en-us/product/md-300",
     "summary": "MEMS-Based TCXO/OCXO Dual Band GNSS Disciplined Module",
     "type": "OCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-300.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-300.pdf",
+        "title": "MD-300"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-3XX-Series-Evaluation-Kit.pdf",
+        "title": "MD-3XX Series Evaluation Kit"
+      }
+    ]
   },
   {
     "model": "OH-174",
@@ -12505,10 +12749,25 @@ export const officialProducts = [
   {
     "model": "OX-228",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/OX-228",
+    "url": "https://www.microchip.com/en-us/product/ox-228",
     "summary": "High Stability OCXO",
     "type": "OCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-228.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-228.pdf",
+        "title": "OX-228.pdf"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-2281-EAE-5000-10M000.pdf",
+        "title": "OX-2281-EAE-5000-10M000"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/OX-2281-EAE-5000-20M000.pdf",
+        "title": "OX-2281-EAE-5000-20M000"
+      }
+    ]
   },
   {
     "model": "PL565-68",
@@ -12522,18 +12781,40 @@ export const officialProducts = [
   {
     "model": "MD-177",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-177",
+    "url": "https://www.microchip.com/en-us/product/md-177",
     "summary": "Low Phase Noise PPS Disciplined Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-177.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-17X_Series_Eval_Kit.pdf",
+        "title": "MD-17X Series Eval Kit"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-177.pdf",
+        "title": "MD-177"
+      }
+    ]
   },
   {
     "model": "MD-014",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/MD-014",
+    "url": "https://www.microchip.com/en-us/product/md-014",
     "summary": "Disciplined Atomic Oscillator Module",
     "type": "时钟器件",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-014-DS00005721.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-01X-Seies-Evaluation-Kit.pdf",
+        "title": "MD-01X Series Evaluation Kit"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/MD-014-DS00005721.pdf",
+        "title": "MD-014"
+      }
+    ]
   },
   {
     "model": "DOC207975-1721",
@@ -12855,18 +13136,40 @@ export const officialProducts = [
   {
     "model": "DOC207753-5111",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/DOC207753-5111",
+    "url": "https://www.microchip.com/en-us/product/doc207753-5111",
     "summary": "Hi-Rel Crystal Oscillator Vectron 5111 Space VCXO DOC207753-5111",
     "type": "VCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753.pdf",
+        "title": "DOC207753 - Hybrid VCXO Hi-Rel Standard, ACMOS/Sinewave Output"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753-CMOS-SINE-Hybrid-VCXO-DS00006027.pdf",
+        "title": "DOC207753 SINE Hybrid VCXO Hi-Rel Standard"
+      }
+    ]
   },
   {
     "model": "DOC207753-5215",
     "brand": "Microchip",
-    "url": "https://www.microchip.com/en-us/product/DOC207753-5215",
+    "url": "https://www.microchip.com/en-us/product/doc207753-5215",
     "summary": "Hi-Rel Crystal Oscillator Vectron 5215 Space VCXO DOC207753-5115",
     "type": "VCXO",
-    "level": "型号页"
+    "level": "型号页",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753.pdf",
+    "datasheets": [
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753.pdf",
+        "title": "DOC207753 - Hybrid VCXO Hi-Rel Standard, ACMOS/Sinewave Output"
+      },
+      {
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/VOP/ProductDocuments/DataSheets/DOC207753-CMOS-SINE-Hybrid-VCXO-DS00006027.pdf",
+        "title": "DOC207753 SINE Hybrid VCXO Hi-Rel Standard"
+      }
+    ]
   },
   {
     "model": "101765-320-A-N-S-SAW-Oscillators",
