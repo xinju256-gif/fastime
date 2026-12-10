@@ -118,7 +118,9 @@ for (const [key, id, title, intro, entries] of libraryGroups) {
 }
 for (const [key, , , , entries] of libraryGroups) {
   for (const [entry, , , , target] of entries) {
-    sections[key].topics.find(topic => topic.id === entry).actions = nextStep(target);
+    const topic = sections[key].topics.find(topic => topic.id === entry);
+    topic.actions = nextStep(target);
+    if (target?.startsWith("brand:")) topic.brand = target.slice(6);
   }
 }
 

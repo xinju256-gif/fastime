@@ -75,17 +75,21 @@ function categoryProducts(entry) {
 }
 
 function categoryList(entry) {
-  const items = categoryProducts(entry);
+  const items = entry.brand
+    ? products.filter(p => p.brand === entry.brand).sort((a,b) => a.model.localeCompare(b.model,"en",{numeric:true}))
+    : categoryProducts(entry);
   const box = el("section","","article-box");
-  box.append(el("h2","本分类型号与系列"));
+  box.append(el("h2",entry.brand ? entry.brand + " 完整型号目录" : "本分类型号与系列"));
   const controls = el("div","","doc-controls");
   const search = el("input");
   search.type = "search";
-  search.placeholder = "搜索本分类型号";
+  search.placeholder = entry.brand ? "搜索 " + entry.brand + " 型号或系列" : "搜索本分类型号";
   search.setAttribute("aria-label",search.placeholder);
   const maker = el("select");
-  maker.setAttribute("aria-label","筛选本分类厂商");
-  maker.append(new Option("全部厂商",""), ...[...new Set(items.map(p => p.brand))].sort().map(b => new Option(b,b)));
+  const filterKey = entry.brand ? "type" : "brand";
+  maker.setAttribute("aria-label",entry.brand ? "筛选器件类型" : "筛选本分类厂商");
+  maker.append(new Option(entry.brand ? "全部器件类型" : "全部厂商",""),
+    ...[...new Set(items.map(p => p[filterKey]))].sort().map(value => new Option(value,value)));
   controls.append(search,maker);
   const status = el("p","","doc-count");
   status.setAttribute("aria-live","polite");
@@ -95,8 +99,9 @@ function categoryList(entry) {
   let limit = 25;
   function render() {
     const term = search.value.trim().toLowerCase();
-    const found = items.filter(p => (!maker.value || maker.value === p.brand) && p.model.toLowerCase().includes(term));
-    status.textContent = "共 " + found.length + " 个型号 / 系列";
+    const found = items.filter(p => (!maker.value || maker.value === p[filterKey]) && p.model.toLowerCase().includes(term));
+    status.textContent = "共 " + found.length + " 个型号 / 系列，已显示 " + Math.min(found.length,limit) + " 个";
+    if (!found.length) status.textContent = "没有匹配的型号，请调整关键词或器件类型。";
     rows.replaceChildren();
     for (const p of found.slice(0,limit)) {
       const row = el("div","","doc-row");
@@ -125,6 +130,8 @@ function overview(entries = roots) {
     card.append(el("h2",entry.title),el("p",entry.intro));
     if (sectionKey === "products") {
       card.append(el("small",categoryProducts(entry).length + " 个型号 / 系列 →"));
+    } else if (entry.brand) {
+      card.append(el("small",products.filter(p => p.brand === entry.brand).length + " 个型号 / 系列 →"));
     } else card.append(el("small","查看详情 →"));
     grid.append(card);
   }
@@ -215,6 +222,7 @@ function inquiryForm() {
 
 function article() {
   if (children.length) overview(children);
+  if (topic.brand) return categoryList(topic);
   if (sectionKey === "products") categoryList(topic);
   if (topic.actions) {
     const actions = el("div","","guide-chips");
