@@ -30,8 +30,7 @@ const home = isInterior ? "index.html" : "";
 
 function qrCodes() {
   return `<div class="qr-grid">
-    <figure><img src="assets/wechat-sales.jpg" width="494" height="497" alt="芯聚企业微信二维码"><figcaption>企业微信</figcaption></figure>
-    <figure><img src="assets/wechat-official.jpg" width="1280" height="1280" alt="芯聚微信公众号二维码"><figcaption>微信公众号</figcaption></figure>
+    <figure><img src="assets/simacity-qr.png" width="491" height="491" alt="芯聚 SIMACITY 企业微信二维码"></figure>
   </div>`;
 }
 
