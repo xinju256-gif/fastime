@@ -1,4 +1,4 @@
-import { manufacturerNews } from "./data/manufacturer-news.js";
+const manufacturerNews = JSON.parse(document.getElementById("news-index").textContent);
 
 const view = document.getElementById("news-view");
 const query = new URLSearchParams(location.search);
@@ -18,21 +18,45 @@ function newsUrl(params) {
   const search = params.toString();
   return "news.html" + (search ? "?" + search : "");
 }
-function articlePage(item) {
+async function articlePage(item) {
   const back = new URLSearchParams(query);
   back.delete("id");
   const article = node("article",null,"article-box news-article");
   const meta = [item.brand,item.kind,item.date].filter(Boolean).join(" · ");
   article.append(node("p",meta,"news-meta"),node("h1",item.title));
-  const paragraphs = item.body?.length ? item.body : [item.summary].filter(Boolean);
-  for (const text of paragraphs) article.append(node("p",text));
+  const body = node("div");
+  const status = node("p", "正在加载正文…", "news-meta");
+  status.setAttribute("role", "status");
+  article.append(body, status);
+  async function loadBody() {
+    status.textContent = "正在加载正文…";
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch("data/news/" + item.id.slice(0, 1) + ".json", {signal: controller.signal});
+      if (!response.ok) throw new Error(response.statusText);
+      const paragraphs = (await response.json())[item.id];
+      if (!Array.isArray(paragraphs)) throw new Error("Missing article");
+      body.replaceChildren(...paragraphs.map(text => node("p", text)));
+      status.remove();
+    } catch {
+      status.textContent = "正文加载失败，可阅读原厂原文或";
+      const retry = node("button", "重新加载", "outline");
+      retry.onclick = loadBody;
+      status.append(retry);
+      body.textContent = item.summary;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
   const source = anchor("阅读原厂原文 ↗",item.url,"outline");
   source.target = "_blank";
   source.rel = "noopener noreferrer";
   const actions = node("div",null,"guide-chips");
   actions.append(source,anchor("返回新闻列表",newsUrl(back),"outline"));
   article.append(actions);
-  view.append(article);
+  view.replaceChildren(article);
+  await loadBody();
   document.title = item.title + " | FASTIME 新闻中心";
 }
 function newsArchive() {
@@ -61,7 +85,11 @@ function newsArchive() {
   const list = node("div",null,"news-list");
   const pager = node("nav",null,"guide-chips");
   pager.setAttribute("aria-label","新闻翻页");
-  view.append(header,filters,status,list,pager);
+  const tabs = node("nav", null, "guide-chips");
+  tabs.setAttribute("aria-label", "内容分类");
+  for (const kind of ["原厂新闻", "技术文章"]) {
+    tabs.append(anchor(kind, newsUrl(new URLSearchParams({kind})), "outline"));
+  }
   function render(reset = false) {
     const params = new URLSearchParams();
     const term = search.value.trim();
@@ -105,6 +133,7 @@ function newsArchive() {
   filters.addEventListener("change",()=>render(true));
   filters.addEventListener("submit",e=>{e.preventDefault();render(true);});
   render();
+  view.replaceChildren(header,tabs,filters,status,list,pager);
 }
 const selectedNews = manufacturerNews.find(item=>item.id===query.get("id"));
 if (selectedNews) articlePage(selectedNews);

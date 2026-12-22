@@ -326,3 +326,4 @@ body[data-page="contact"] { min-height: 100vh; display: flex; flex-direction: co
 .news-main article { overflow-wrap:anywhere; }
 .news-article { max-width:860px; padding:clamp(18px,4vw,44px); }
 .news-article > p { line-height:1.8; margin:1em 0; }
+.news-article > div > p { line-height:1.8; margin:1em 0; }

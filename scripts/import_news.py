@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from hashlib import sha256
 import json
+from news_index import publish_index
 from pathlib import Path
 import re
 from urllib.parse import urljoin, urlsplit, urldefrag, urlencode
@@ -218,6 +219,7 @@ def main():
         raise ValueError("one or more manufacturer archives missing")
     target.with_suffix(".tmp").write_text("export const manufacturerNews = "+json.dumps(rows,ensure_ascii=False,indent=2)+";\n")
     target.with_suffix(".tmp").replace(target)
+    publish_index(rows)
     print("Published",len(rows),flush=True)
 
 
