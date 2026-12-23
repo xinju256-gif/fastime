@@ -162,7 +162,7 @@ function renderCatalog() {
       <td><span class="tag" data-type="${product.type}">${product.type}</span></td>
       <td class="frequency">${frequency(product)}</td>
       <td>${datasheetLink(product)}</td>
-      <td><div class="row-actions"><button class="add" data-add="${product.model}" aria-label="加入清单 ${product.model}">＋ 加入清单</button><a class="doc" href="${taobao(product)}" target="_blank" rel="noopener noreferrer" aria-label="在淘宝查找 ${product.model}">淘宝 ↗</a></div></td>
+      <td><div class="row-actions"><button class="add" data-add="${product.model}" aria-label="加入清单 ${product.model}">＋ 加入清单</button><a class="doc" href="${taobao(product)}" target="_blank" rel="noopener noreferrer" aria-label="在淘宝查看 ${product.model}">淘宝 ↗</a></div></td>
     </tr>`).join("");
   get("empty-state").hidden = filtered.length > 0 || Boolean(orderableStatus);
   get("page-number").textContent = page + " / " + pages;
@@ -200,8 +200,16 @@ function applySearch(query) {
   jumpToCatalog();
 }
 
+function listing(product) {
+  const key = product.model.toUpperCase().replaceAll(".", "");
+  if (key === "SIT1602AC-22-25E-50000000" || key === "SIT1602AC-22-33E-50000000") {
+    return "https://item.taobao.com/item.htm?id=1091135854242";
+  }
+  return product.taobaoUrl;
+}
+
 function taobao(product) {
-  return product.taobaoUrl ?? "https://s.taobao.com/search?q=" + encodeURIComponent(product.brand + " " + product.model + " 晶振");
+  return listing(product) ?? "https://s.taobao.com/search?q=" + encodeURIComponent(product.brand + " " + product.model + " 晶振");
 }
 
 function saveCart() {
@@ -232,7 +240,7 @@ function showDetail(product) {
   get("detail-content").innerHTML = `
     <div class="dialog-head"><div><h2 id="detail-title">${product.model}</h2><p>${product.brand} · ${product.type}</p></div>${closeButton}</div>
     <div class="dialog-body"><p>${escapeHtml(product.summary)}</p><dl><dt>产品型号</dt><dd>${product.model}</dd><dt>频率</dt><dd>${frequency(product)}</dd><dt>规格资料</dt><dd>${datasheetLink(product)}</dd>${product.orderable && product.datasheetUrl ? `<dt>原厂订购页</dt><dd><a class="doc" href="${escapeHtml(product.url)}" target="_blank" rel="noopener noreferrer">查看原厂料号 ↗</a></dd>` : ""}</dl><p>订购前请按具体后缀核对所需频率、封装、电压及原厂规格书版本。</p></div>
-    <div class="dialog-actions">${product.orderable ? "" : `<a class="outline" href="guide.html?section=products&amp;sku=${encodeURIComponent(product.model)}">型号详情页</a>`}<a class="outline" href="guide.html?section=service&amp;topic=sample&amp;model=${encodeURIComponent(product.model)}">申请样品</a><button class="primary" data-add="${product.model}">加入采购清单</button><a class="outline" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">${product.taobaoUrl ? "淘宝商品" : "淘宝搜索"} ↗</a>${product.orderableCount ? `<button class="outline" data-browse-parts="${product.model}">查看订购料号</button>` : ""}</div>`;
+    <div class="dialog-actions">${product.orderable ? "" : `<a class="outline" href="guide.html?section=products&amp;sku=${encodeURIComponent(product.model)}">型号详情页</a>`}<a class="outline" href="guide.html?section=service&amp;topic=sample&amp;model=${encodeURIComponent(product.model)}">申请样品</a><button class="primary" data-add="${product.model}">加入采购清单</button><a class="outline" href="${taobao(product)}" target="_blank" rel="noopener noreferrer">${listing(product) ? "淘宝商品" : "淘宝搜索"} ↗</a>${product.orderableCount ? `<button class="outline" data-browse-parts="${product.model}">查看订购料号</button>` : ""}</div>`;
   get("detail-dialog").showModal();
 }
 
