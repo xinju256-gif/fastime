@@ -28,9 +28,10 @@ const isContactPage = document.body.dataset.page === "contact";
 const isInterior = Boolean(document.body.dataset.page);
 const home = isInterior ? "index.html" : "";
 
-function qrCodes() {
+function qrCodes(showOfficial = false) {
   return `<div class="qr-grid">
-    <figure><img src="assets/simacity-qr.png" width="491" height="491" alt="芯聚 SIMACITY 企业微信二维码"></figure>
+    <figure><img src="assets/simacity-qr.png" width="491" height="491" alt="芯聚 SIMACITY 企业微信二维码">${showOfficial ? "<figcaption>企业微信</figcaption>" : ""}</figure>
+    ${showOfficial ? '<figure><img src="assets/wechat-official.jpg" width="1280" height="1280" alt="芯聚微信公众号二维码"><figcaption>微信公众号</figcaption></figure>' : ""}
   </div>`;
 }
 
@@ -74,7 +75,7 @@ document.querySelector("[data-site-footer]").innerHTML = `
         <h2>技术与服务</h2>
         <a href="guide.html?section=service&topic=programming">可编程晶振烧录</a><a href="guide.html?section=solutions">应用方案</a><a href="guide.html?section=technical&topic=pdf">原厂规格书</a><a href="guide.html?section=service&topic=sample">样品申请</a><a href="guide.html?section=service&topic=invoice">开票与交付</a><a href="news.html">新闻中心</a><a href="contact.html">联系我们</a>
       </nav>
-      <div class="footer-qr"><h2>微信联系</h2>${qrCodes()}</div>
+      <div class="footer-qr"><h2>微信联系</h2>${qrCodes(true)}</div>
     </div>
     <div class="wrap footer-bottom"><span>© ${contact.company} · fastime.com.cn</span><a href="#top">返回顶部 ↑</a></div>
   </footer>

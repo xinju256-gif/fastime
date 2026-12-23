@@ -204,7 +204,8 @@ dialog::backdrop { background: #0c172998; }
 .qr-grid { display: grid; grid-template-columns: minmax(0, 200px); }
 .qr-grid figure { margin: 0; text-align: center; }
 .qr-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; padding: 5px; background: white; border: 1px solid var(--line); border-radius: 6px; }
-.footer-qr .qr-grid { max-width: 155px; }
+.footer-qr .qr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 294px; }
+.footer-qr figcaption { margin-top: 6px; font-size: 14px; }
 
 .quick-actions { position: fixed; z-index: 2; top: 45%; right: 8px; background: white; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 4px 18px #0c17291b; display: grid; overflow: hidden; }
 .quick-actions > * { width: 61px; min-height: 55px; display: grid; justify-items: center; align-content: center; gap: 3px; background: white; color: inherit; border: 0; font-size: 10px; }
