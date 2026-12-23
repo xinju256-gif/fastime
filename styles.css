@@ -201,10 +201,11 @@ dialog::backdrop { background: #0c172998; }
 .contact-methods { display: grid; align-content: start; gap: 9px; font-style: normal; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
 .contact-methods > * { display: flex; gap: 7px; align-items: start; }
 .contact-methods .icon { width: 16px; height: 16px; margin-top: 2px; }
-.qr-grid { display: grid; grid-template-columns: minmax(0, 200px); }
+.qr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; max-width: 420px; }
 .qr-grid figure { margin: 0; text-align: center; }
 .qr-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; padding: 5px; background: white; border: 1px solid var(--line); border-radius: 6px; }
-.footer-qr .qr-grid { max-width: 155px; }
+.qr-grid figcaption { margin-top: 6px; font-size: 12px; }
+.footer-qr .qr-grid { max-width: 245px; }
 
 .quick-actions { position: fixed; z-index: 2; top: 45%; right: 8px; background: white; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 4px 18px #0c17291b; display: grid; overflow: hidden; }
 .quick-actions > * { width: 61px; min-height: 55px; display: grid; justify-items: center; align-content: center; gap: 3px; background: white; color: inherit; border: 0; font-size: 10px; }
@@ -212,7 +213,7 @@ dialog::backdrop { background: #0c172998; }
 .quick-actions .icon { color: var(--accent-dark); }
 .quick-actions > :hover { background: #fff2f0; }
 .contact-dialog-body { display: grid; gap: 15px; }
-.contact-dialog-body .qr-grid { width: 100%; justify-content: center; }
+.contact-dialog-body .qr-grid { max-width: 330px; width: 100%; justify-self: center; }
 .contact-dialog-body .contact-methods { border-top: 1px solid var(--line); padding-top: 12px; }
 body[data-page="contact"] { min-height: 100vh; display: flex; flex-direction: column; }
 .contact-main { flex: 1; }
@@ -222,6 +223,7 @@ body[data-page="contact"] { min-height: 100vh; display: flex; flex-direction: co
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 34px 0 40px; }
 .contact-panel { padding: 23px; background: white; border: 1px solid var(--line); border-radius: 8px; }
 .contact-panel h2 { font-size: 21px; margin: 0 0 14px; }
+.contact-panel .qr-grid { max-width: 365px; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 .contact-actions .primary, .contact-actions .outline { text-align: center; }
 
